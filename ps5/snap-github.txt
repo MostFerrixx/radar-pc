@@ -11,12 +11,9 @@ release 2.5 | Y2JB-P2JB V2.5 | 2026-05-25
 release 2.5.1 | Y2JB-P2JB V2.5.1 | 2026-05-25
 release 2.5.2 | Y2JB-P2JB V2.5.2 - Y2JB 1.3 PROT_EXEC fix | 2026-05-25
 release 2.6 | Y2JB-P2JB V2.6 - Y2JB 1.5 support | 2026-05-25
-repo AdrianoRFJunior/radar-ps5 | RADAR BF 2026 - Monitoramento em Tempo Real PS5 e DualSense
-repo Amjz03/capture-menu | A PS5-style Create button for Windows: save recent gameplay, screenshot and record with Alt + C or your controller. Built on OBS.
-repo BlackBearRevived/ps5-fsr4 | AMD FSR 4.1.1 upscaling for PS5 homebrew, with a Vulkan SDK and interactive showcase.
-repo BlackBearRevived/ps5-helixsr | Native PlayStation 5 homebrew runtime and showcase for HelixSR on Vulkan compute
-repo C0rn3j/PS5 | PS5 related stuff
-repo Crypto90/PSRemotePlayTogether | Play your games together, from anywhere. Share your PS5 or PS4, a game on your computer, or your Xbox: friends join with a link, in the app or a web browser, and play along with their own controllers.
+repo Curt-Park/remoteplay-60fps | PS5 Remote Play at 60 fps on Mac (built on chiaki-ng)
+repo Daaboulex/playstation-tools | pst - command-line tool for jailbroken PS4 and PS5 consoles: status, payloads, game dumps, fake packages and saves
+repo Darkatek7/PS5SD | stable-diffusion.cpp on the PS5 GPU — native title with ggml-vulkan on RADV, image API, web UI and TV dashboard
 repo EchoStretch/BD-JB-Relapse | BD-JB Relapse for 13.42 and below by zecoxao, EchoStretch and Claude
 repo EchoStretch/BackPork | Lets you sideload system libraries into PS5 games
 repo EchoStretch/Byepervisor | A PS5 hypervisor exploit for 1.xx-2xx firmwares.
@@ -56,12 +53,12 @@ repo EchoStretch/echostretch.github.io |
 repo EchoStretch/etaHEN-Plugins | etaHEN Plugin SDK used to generate Plugins to be used with the Toolbox's Plugins Menu
 repo EchoStretch/frame4 | 
 repo EchoStretch/ftps5-payload | 
+repo EchoStretch/ftpsrv | An FTP server for jailbroken PS4s and PS5s
 repo EchoStretch/kstuff | 
 repo EchoStretch/kstuff-lite | 
 repo EchoStretch/kstuff-toggle | 
 repo EchoStretch/mast1c0re | Develop payloads that can be executed on the PlayStation 4 or PlayStation 5 through a game save file.
 repo EchoStretch/mp4rw | 
-repo EchoStretch/pacbrew-repo | A PacBrew package repository for jailbroken PS5s
 repo EchoStretch/pkg_pfs_tool | PKG/PFS unpacker for PS4
 repo EchoStretch/ps4-app-dumper | Payload to dump/decrypt applications on the PlayStation 4
 repo EchoStretch/ps4-app2usb | Payload for 'Unofficial' external drive support for the PlayStation 4
@@ -99,6 +96,7 @@ repo EchoStretch/ps5-pup-decrypt | ps5 pup decrypt by asking nicely ps5 to do it
 repo EchoStretch/ps5Spoofer | PS5 Spoofer
 repo EchoStretch/ps5debug-NG | PS5 debugger payload — userland TCP wire-protocol server hosted inside SceShellCore. GPL-3.
 repo EchoStretch/remote_lua_loader | 
+repo EchoStretch/sdk | An SDK for PS5 payloads that uses dynamic linking
 repo EchoStretch/umtx2 | A webkit-based kernel exploit and jailbreak for PS5
 repo Gezine/ArtemisLuaLoader | Run arbitrary lua script from savedata
 repo Gezine/BD-JB5 | BD-JB for PS5
@@ -106,47 +104,50 @@ repo Gezine/CivSwitch | Nintendo Switch userland code execution using Civilizati
 repo Gezine/Luac0re | Luac0re is a mast1c0re variation that uses Lua scripting for easier exploit development.
 repo Gezine/PS4-P3Rfix | PS4 Persona 3 Reload patch file that enables 60fps and disables motion blur.
 repo Gezine/Y2JB | Y2JB is userland code execution using PS5 Youtube app
-repo HabibUrRehmanBhattii/gta6-waypoint-teleport | Verified Teleport-to-Waypoint for GTA VI on PS5 (PPSA38500 01.002.001): memory map, method, standalone reader
-repo IsaacCR2/bb-ps5-watch | 
-repo NicolasGSilva/gsnes | GSNES — Console SNES Portátil (WebAssembly Snes9x 2010 + Perfis + Capas Automáticas + 5 Interfaces Selecionáveis: Aurora 360, Switch, PS5, Steam Deck e Xbox Series)
-repo Ninnix/q36 | Qwen3.8-27B and Qwen3.6-35B-A3B local inference engine for Vulkan and Metal
-repo Richie133/SeekerPS5 | Soulseek p2p for ps5
+repo HSgod/ps5-fpsunlocker-gta6 | Unlock FPS on Grand Theft Auto VI for jailbroken PS5 [.elf]
+repo Hirofukushu/leonida-companion | Compagnon de progression GTA VI — iPad, PS5, anti-spoiler.
+repo KakaoXI/PlayroomNative | Experimental native Windows port of Astro's Playroom (PS5, PPSA01325): AnyPS5 relinking, Kestrel evaluation, build tools and preliminary patches. No game files included.
+repo MajoIreina/RelayPlayer | Windows PS5 遥控游玩播放器。基于 chiaki-ng、egui/eframe 等开源项目，首次使用自动准备串流组件，无需采集卡。
+repo ManjarosV/ps5-interface | Launcher de PC com interface estilo PS5, controlado por controle.
+repo N0CR-Y/DualSensePilot | PS5 DualSense controller customization and emulation tool for Windows (adaptive triggers, lightbar, ViGEm, HidHide)
+repo NotHGM/gta6-hash-database | GTA 6 (GTA VI) hash database: 1.1M joaat hashes with names, the PS5 story save decoded (stats, items, vehicles, missions, save keys), radio songs. Searchable TSV + lookup tool.
+repo PhialsBasement/gta6-mnk-mod | Mouse & keyboard for GTA VI on PS5 (chiaki-ng Remote Play): virtual DualSense, memory patches for linear aim, F-key cheats
+repo Piggywu981/ps5-ground-up-port | Ground-up reconstruction research: running a retail PS5 title natively on PC from decrypted code
+repo RDX-Sci01/PLDMGR_JSON | Custom Payload Repositories for PS5 Payload Manager
 repo Samuel-SSLabs/Port-Integration | Buscador e catálogo unificado de ports nativos, decompilações e recompilações estáticas de consoles para PC (PS5, PS4, Switch, Xbox 360, N64 e clássicos), com rastreamento em tempo real de releases do
-repo Samuel12233665/ps5-slim-tracker | 
+repo SoulWolf-1902/Mundoogaming | Mundogaming es una pagina para que puedas comprar videojuegos de diferentes plataformas como PC, PS5, XBOX
+repo Vibe-Code-Jesus/PS5Browser-Releases | A PS5 web browser with tabbed browsing, a download manager, archive extraction, supported exFAT conversion, TorBox integration, media playback, CAPTCHA tools and in-app updates.
 repo VictorTroici/ps5-price-tracker | 
-repo X1NONs/PrefBar | Standalone PS5 Performance Overlay
-repo ZiZc3/VI-Patch | VI patches for PS5
-repo amam335345/darugoro-site | PS5コントローラーでDAWを操作するMacアプリ / Control your DAW from the sofa with a PS5 DualSense controller — a free Mac app for Logic Pro.
+repo alexmoncho/PS5Find | 
+repo amirhossein-khadem/ps5-tools-feed | Public release catalog for PS5 Account Tools and FC27 Squad Updater.
 repo autthaponkan-git/ps5-stock-watcher | 
-repo axfuury/PS5-Payload-Hub | 
+repo axotk1k1/PSSaveCloud | PSSaveCloud — self-hosted WebDAV save backup, sync & transfer dashboard for jailbroken PS5 (EN/RU)
 repo boykopovar/AnyPS5 | Tool for automatic PS5 executables porting to Linux and Windows
-repo bulinatu/Veyla | Play your PS5 on your Windows PC with almost no lag: sharp DLSS upscaling, smooth frame generation, full controller support and one-click updates. No console mods, no extra accounts.
-repo coru182/PS5-KBM-Bridge | Mouse and keyboard support for unsupported PS5 games
-repo cybervisi0n/ps5-mesa | mesa3d for PS5
-repo cybervisi0n/ps5-mesa-radv | PS5 Mesa with RADV and Zink
+repo brijoe/PsRift | 掌机优先的 PS5 串流客户端，支持 Android 和 SteamOS，提供简洁直观的界面、原生手柄操作及中英文支持。
 repo dante0747/gamebeeper.gg | All the games worth watching. One signal. — a fast, open-source video game news aggregator.
-repo evertec82/AstroHybrid-VR | Experimental same-frame stereo PC VR mod for Astro Bot (PS5), based on AstroHybrid and OpenXR.
+repo darkxex/ps5-homebrew-catalog | https://discord.gg/Drx8tsqq3B - https://ProsperoStore.net
+repo f00275912-maker/ps5-new | 
 repo fabricioluna/ps5vem | 
-repo grimmtroll2285-dot/CALLiONE | 🎮 One PS5. One dashboard. System FPKGs, Kraken & ShadowMount — together in CALLiONE. By SirenaGoloviy.
+repo galejaygranary/PS5-GTAVI-Emulation | An experimental PlayStation 5 emulation project focused on exploring the possibility of running Grand Theft Auto VI on Windows-based PCs.
 repo grzegorz2047/TrinityXSX | Play Xbox Series X|S and DRM-free PC/GOG games on PlayStation 5 — all-in-one game library with on-console GOG installer, DualSense controls, Touchpad menu, FPS HUD, Frame Generation, and Web Companion
 repo ilgartastepe/ps5-takip | 
 repo javierrl24-spec/ps5-monitor | 
-repo leonho/AnyPS5 | Tool for automatic PS5 executables porting to Linux and Windows
-repo lingchenfs1/yuanwan | 自研 PS5 远程游玩：家庭网关 + 自研传输协议 YWP，稳定第一，不走 PSN 转发
-repo metalwatch-vi/metalwatch-vi.github.io | Independent Apple Silicon (macOS / Metal / ARM64) compatibility & hardware tracker for next-gen console builds
+repo kytyplaystation5/kytyps5-emu | kytyps5-emulator tracks PlayStation 5 translation builds and Rockstar engine compatibility, documenting GTA V gameplay passes, PSSR-to-DLSS hooks, and Arc B580 
+repo midnon80-create/ps5-thai-translator | PS5 Remote Play for Android TV with live English-to-Thai subtitle translation (based on chiaki-ng)
 repo murilosalviati/htpc-launcher | Gamepad-driven TV launcher for Ubuntu/GNOME (Wayland). Big tiles for applications; Guide button returns home and resumes apps instead of reopening them; Start+Select+L1+R1 closes any app. Clock, Wi-Fi
+repo niakw/ProsperoEden-Encore | ProsperoEden Encore experimental Switch 1 + 2 (NS1/NS2) emulator PS5 FW 13.60. Audited Eden Vulkan/OpenGL, per-core JIT, FSR, DualSense TV-first UI, 31 languages, multiplayer lobby, per-game profiles,
+repo niakw/jailbreak-ps5-ressources | 
+repo niakw/nanoDNS-Encore | Hardened nanoDNS alternative for PS5 firmware 13.60. 1719 mandatory DNS rules, Control D and AdGuard DNS failover, improved shutdown and power-on reliability. User-tested on 13.60.
 repo nunesmi/radar-ps5 | 
-repo onigamark/ps5-tracker | PS5 stock & deal alerts for Canadian retailers
-repo pavelcanton/dualsense-bridge | Open-source MIT Sony DualSense PC bridge for Windows: USB-C/DS5Dongle auto-yield, live WASAPI & BT 0x32 haptics, racing telemetry, DSX UDP 6969, Mod Hub & 9-tab Web UI
-repo permanasyidikf-sys/gta-6-vice-city-ps5-remote-play-60fps-letalan | Gta 6 Vice City Ps5 Remote Play 60Fps Letalan delivers remote play streaming configuration.
-repo quer3q/kraken-mount | Minimalist PS5 game mounter supporting PKG, folder dumps, zstd and lz4
-repo rdna2-commons/rdna2-commons | RDNA2 Commons: an open hybrid runtime and recompiler for Xbox Series X|S and PS5 titles on PC, with shared tests checked on real hardware. No game data, ever.
-repo rfarkv/ps5-personal-payloads-catalog | 
-repo scorpion511/scorp | PS4-PS5 HACK ALL IN 1
-repo settlementwaybreak/GTAVI-PS5-Compatibility | A compatibility research project investigating PlayStation 5 game execution and potential support for Grand Theft Auto VI on PC platforms.
+repo quer3q/ps5-dump-forge | A toolkit for working with PS5 game dumps. Cross-platform - including the PS5 itself.
+repo qwecvw/ps5-unix | PS5 FW 14.23 Linux research - WebKit Canvas UAF exploit (CVE-2026-43720)
+repo raphaelbara01-hub/ps5bot | 
+repo rdiol12/PS5Library | Native PS5Library console storefront. Frontend source and automated ELF builds.
+repo satorusensei-lang/ps5-inspired-ui-for-optimize-games-frame-drops-and-stutters | 
 repo shadowvivecoding-prog/ps5-stock-bot | 
-repo simnJS/AnyPS5 | Tool for automatic PS5 executables porting to Linux and Windows
-repo tvman78/Kizuna | Kizuna - PlayStation (PS1-PS5) game launcher and gamer community | Tv Man & FKOAC
+repo strongt1me/ps5-cooling-system-center-pro | Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)
+repo suckerpunchjj/PX360 | Xbox 360 emulator for PS5 homebrew, based on PS5X360 1.2.0.
+repo veyra-nr-video/Veyra-NRVideo | veyra-nrvideo runs a DirectX 12 neural rendering and capture graph with Moonlight/Sunshine and PS5 streaming, nine manual colour controls, OBS Virtual Camera, and MP4/MKV export queues.
 repo victormfsilva/ps5-chile-monitor | Monitor de promoções de PS5 no Chile com alerta no Telegram
-repo wololo-wololo/VIcky-Blue | PS5 translation layer, forked from KytyPS5 (GPL-2.0)
+repo xsensenmannx/PS5PRoAgent | Android-App (Kivy/Python) zur Preis- und Verfügbarkeitsüberwachung der PlayStation 5 Pro 2 TB in 42 Shops – mit Radar-UI, Alarmen und Hintergrund-Scan.
 repo yorulmazsinan/couchsubs | PS5 oyun altyazılarını anlık Türkçeye çevirip TV'de oyunun üstünde gösterir / Real-time translated PS5 subtitles on your TV
