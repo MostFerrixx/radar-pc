@@ -1,14 +1,14 @@
 {
- "fecha": "2026-12-02",
- "generado_utc": "2026-12-02T04:36:09+00:00",
+ "fecha": "2026-12-03",
+ "generado_utc": "2026-12-03T09:09:57+00:00",
  "para": "Radar iPhone: conviene comprarlo aca o alla",
  "sales_tax_supuesto": 0.07,
  "sales_tax_nota": "Florida, el estado donde suele comprar. Es un supuesto fijo, no un dato consultado.",
  "hist_dias": 180,
  "dolar": {
   "ok": true,
-  "valor": 1031.93,
-  "fecha": "2026-12-02",
+  "valor": 1024.61,
+  "fecha": "2026-12-03",
   "fuente": "mindicador.cl",
   "error": null
  },
@@ -26,20 +26,16 @@
      "usa_apple": null,
      "chile_apple": null,
      "chile_retail": {
-      "producto": "Apple iPhone 17 Pro Max (256 GB / Deep Blue)",
+      "producto": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
       "precio": 1241991,
       "tienda": "Lider",
-      "url": "https://www.lider.cl/ip/iPhone-17-Pro-Max-5G-256GB-Azul/00019595063912",
-      "n_tiendas": 4,
+      "url": "https://www.lider.cl/ip/iPhone-17-Pro-Max-5G-256GB-Naranja/00019595063892",
+      "n_tiendas": 5,
       "historial": {
        "serie": [
         [
-         "2026-06-05",
-         1329990
-        ],
-        [
          "2026-06-06",
-         1329990
+         1369990
         ],
         [
          "2026-06-07",
@@ -51,19 +47,19 @@
         ],
         [
          "2026-06-09",
-         1329990
+         1369990
         ],
         [
          "2026-06-10",
-         1329990
+         1369990
         ],
         [
          "2026-06-11",
-         1329990
+         1369990
         ],
         [
          "2026-06-12",
-         1429990
+         1379990
         ],
         [
          "2026-06-13",
@@ -175,51 +171,51 @@
         ],
         [
          "2026-07-10",
-         1379990
+         1369990
         ],
         [
          "2026-07-11",
-         1379990
+         1369990
         ],
         [
          "2026-07-12",
-         1379990
+         1369990
         ],
         [
          "2026-07-13",
-         1379990
+         1369990
         ],
         [
          "2026-07-14",
-         1379990
+         1369990
         ],
         [
          "2026-07-15",
-         1379990
+         1369990
         ],
         [
          "2026-07-16",
-         1379990
+         1369990
         ],
         [
          "2026-07-17",
-         1379990
+         1369990
         ],
         [
          "2026-07-18",
-         1379990
+         1369990
         ],
         [
          "2026-07-19",
-         1379990
+         1369990
         ],
         [
          "2026-07-20",
-         1379990
+         1369990
         ],
         [
          "2026-07-21",
-         1379990
+         1369990
         ],
         [
          "2026-07-22",
@@ -331,7 +327,7 @@
         ],
         [
          "2026-08-18",
-         1369990
+         999990
         ],
         [
          "2026-08-19",
@@ -407,7 +403,7 @@
         ],
         [
          "2026-09-06",
-         1379990
+         1399990
         ],
         [
          "2026-09-07",
@@ -623,15 +619,15 @@
         ],
         [
          "2026-10-30",
-         1399990
+         1349990
         ],
         [
          "2026-10-31",
-         1399990
+         1349990
         ],
         [
          "2026-11-01",
-         1399990
+         1349990
         ],
         [
          "2026-11-02",
@@ -643,103 +639,103 @@
         ],
         [
          "2026-11-04",
-         1349990
+         1099900
         ],
         [
          "2026-11-05",
-         1319990
+         1099900
         ],
         [
          "2026-11-06",
-         1319990
+         1139900
         ],
         [
          "2026-11-07",
-         1319990
+         1139900
         ],
         [
          "2026-11-08",
-         1319990
+         1139900
         ],
         [
          "2026-11-09",
-         1329990
+         1119900
         ],
         [
          "2026-11-10",
-         1329990
+         1119900
         ],
         [
          "2026-11-11",
-         1329990
+         1099900
         ],
         [
          "2026-11-12",
-         1329990
+         1099900
         ],
         [
          "2026-11-13",
-         1329990
+         1099900
         ],
         [
          "2026-11-14",
-         1329990
+         1049900
         ],
         [
          "2026-11-15",
-         1329990
+         999900
         ],
         [
          "2026-11-16",
-         1241991
+         999900
         ],
         [
          "2026-11-17",
-         1241991
+         999900
         ],
         [
          "2026-11-18",
-         1241991
+         999900
         ],
         [
          "2026-11-19",
-         1241991
+         999900
         ],
         [
          "2026-11-20",
-         1241991
+         999900
         ],
         [
          "2026-11-21",
-         1241991
+         999900
         ],
         [
          "2026-11-22",
-         1241991
+         999900
         ],
         [
          "2026-11-23",
-         1241991
+         999900
         ],
         [
          "2026-11-24",
-         1241991
+         999900
         ],
         [
          "2026-11-25",
-         1241991
+         999900
         ],
         [
          "2026-11-26",
-         1241991
+         999900
         ],
         [
          "2026-11-27",
-         1241991
+         999900
         ],
         [
          "2026-11-28",
-         1241991
+         999900
         ],
         [
          "2026-11-29",
@@ -747,7 +743,7 @@
         ],
         [
          "2026-11-30",
-         1241991
+         1399990
         ],
         [
          "2026-12-01",
@@ -755,12 +751,16 @@
         ],
         [
          "2026-12-02",
-         1249990
+         1241991
+        ],
+        [
+         "2026-12-03",
+         1399990
         ]
        ],
        "minimo": {
-        "precio": 1199990,
-        "fecha": "2026-10-05"
+        "precio": 999900,
+        "fecha": "2026-11-15"
        },
        "dias": 181,
        "tiendas": [
@@ -768,14 +768,18 @@
         "Apple Store",
         "Centrale",
         "Digitek",
+        "Electronica Budini",
         "Falabella",
         "Hites",
+        "KDTEC",
         "Lider",
         "MacOnline",
         "Mercado Libre",
         "Paris",
         "Ripley",
-        "Travel Tienda"
+        "Tecnomas.cl",
+        "Travel Tienda",
+        "Wei"
        ],
        "error": null
       }
@@ -792,14 +796,6 @@
       "n_tiendas": 3,
       "historial": {
        "serie": [
-        [
-         "2026-06-05",
-         1669990
-        ],
-        [
-         "2026-06-06",
-         1649990
-        ],
         [
          "2026-06-07",
          1649990
@@ -1514,6 +1510,10 @@
         ],
         [
          "2026-12-02",
+         1322991
+        ],
+        [
+         "2026-12-03",
          1599990
         ]
        ],
@@ -1521,7 +1521,7 @@
         "precio": 1322991,
         "fecha": "2026-12-01"
        },
-       "dias": 181,
+       "dias": 180,
        "tiendas": [
         "Apple Store",
         "Centrale",
@@ -1548,14 +1548,6 @@
       "n_tiendas": 2,
       "historial": {
        "serie": [
-        [
-         "2026-06-05",
-         2038162
-        ],
-        [
-         "2026-06-06",
-         2027510
-        ],
         [
          "2026-06-07",
          2027510
@@ -2263,13 +2255,17 @@
         [
          "2026-12-02",
          1899990
+        ],
+        [
+         "2026-12-03",
+         1899990
         ]
        ],
        "minimo": {
         "precio": 1869990,
         "fecha": "2026-08-28"
        },
-       "dias": 179,
+       "dias": 178,
        "tiendas": [
         "Apple Store",
         "Centrale",
@@ -2285,23 +2281,33 @@
     "apple_us": {
      "ok": false,
      "metodo": null,
-     "error": "descontinuado: la pagina responde (734870 bytes) pero ya no trae el catalogo de este modelo",
+     "error": "descontinuado: la pagina responde (735006 bytes) pero ya no trae el catalogo de este modelo",
      "url": "https://www.apple.com/shop/buy-iphone/iphone-17-pro"
     },
     "apple_cl": {
      "ok": false,
      "metodo": null,
-     "error": "descontinuado: la pagina responde (473621 bytes) pero ya no trae el catalogo de este modelo",
+     "error": "descontinuado: la pagina responde (473441 bytes) pero ya no trae el catalogo de este modelo",
      "url": "https://www.apple.com/cl/shop/buy-iphone/iphone-17-pro"
     },
     "solotodo": {
      "ok": true,
      "error": null,
      "url": "https://publicapi.solotodo.com/categories/6/browse/?search=iphone%2017%20pro%20max&ordering=offer_price_usd&page_size=60",
-     "n_descartados": 47
+     "n_descartados": 81
     }
    },
    "descartados": [
+    {
+     "nombre": "Apple iPhone 15 Pro Max (256 GB / Black Titanium)",
+     "precio": 698240,
+     "motivo": "no es iPhone 17 Pro Max"
+    },
+    {
+     "nombre": "Apple iPhone 15 Pro Max (256 GB / Blue Titanium)",
+     "precio": 774240,
+     "motivo": "no es iPhone 17 Pro Max"
+    },
     {
      "nombre": "Apple iPhone 15 Pro Max (256 GB / White Titanium)",
      "precio": 849990,
@@ -2319,7 +2325,7 @@
     },
     {
      "nombre": "Apple iPhone 17 Pro Max (2 TB / Cosmic Orange)",
-     "precio": 2449990,
+     "precio": 1849990,
      "motivo": "capacidad fuera del radar"
     },
     {
@@ -2333,40 +2339,28 @@
      "motivo": "capacidad fuera del radar"
     },
     {
-     "nombre": "Apple iPhone 17 Pro Max (256 GB / Deep Blue)",
-     "precio": 899900,
-     "tienda": "Claro",
-     "motivo": "tienda vetada (claro): no vende el equipo nuevo suelto"
+     "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
+     "precio": 129990,
+     "tienda": "Movistar One",
+     "motivo": "tienda vetada (movistar): no vende el equipo nuevo suelto"
     },
     {
-     "nombre": "Apple iPhone 17 Pro Max (256 GB / Deep Blue)",
-     "precio": 899900,
-     "tienda": "Claro",
-     "motivo": "tienda vetada (claro): no vende el equipo nuevo suelto"
+     "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
+     "precio": 129990,
+     "tienda": "Movistar One",
+     "motivo": "tienda vetada (movistar): no vende el equipo nuevo suelto"
     },
     {
-     "nombre": "Apple iPhone 17 Pro Max (256 GB / Deep Blue)",
-     "precio": 899900,
-     "tienda": "Claro",
-     "motivo": "tienda vetada (claro): no vende el equipo nuevo suelto"
+     "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
+     "precio": 129990,
+     "tienda": "Movistar One",
+     "motivo": "tienda vetada (movistar): no vende el equipo nuevo suelto"
     },
     {
-     "nombre": "Apple iPhone 17 Pro Max (256 GB / Deep Blue)",
-     "precio": 1469990,
-     "tienda": "Entel",
-     "motivo": "tienda vetada (entel): no vende el equipo nuevo suelto"
-    },
-    {
-     "nombre": "Apple iPhone 17 Pro Max (256 GB / Deep Blue)",
-     "precio": 1469990,
-     "tienda": "Entel",
-     "motivo": "tienda vetada (entel): no vende el equipo nuevo suelto"
-    },
-    {
-     "nombre": "Apple iPhone 17 Pro Max (256 GB / Deep Blue)",
-     "precio": 1469990,
-     "tienda": "Entel",
-     "motivo": "tienda vetada (entel): no vende el equipo nuevo suelto"
+     "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
+     "precio": 129990,
+     "tienda": "Movistar One",
+     "motivo": "tienda vetada (movistar): no vende el equipo nuevo suelto"
     }
    ]
   },
@@ -2711,6 +2705,10 @@
         ],
         [
          "2026-12-02",
+         1359991
+        ],
+        [
+         "2026-12-03",
          1549990
         ]
        ],
@@ -2718,7 +2716,7 @@
         "precio": 1359991,
         "fecha": "2026-11-27"
        },
-       "dias": 82,
+       "dias": 83,
        "tiendas": [
         "ABC",
         "Apple Store",
@@ -3072,13 +3070,17 @@
         [
          "2026-12-02",
          1849990
+        ],
+        [
+         "2026-12-03",
+         1849990
         ]
        ],
        "minimo": {
         "precio": 1849990,
         "fecha": "2026-11-26"
        },
-       "dias": 82,
+       "dias": 83,
        "tiendas": [
         "Apple Store",
         "Falabella",
@@ -3095,11 +3097,11 @@
      "usa_apple": 1899,
      "chile_apple": 2479990,
      "chile_retail": {
-      "producto": "Apple iPhone 18 Pro Max (1 TB / Burgundy) [MJY04BE/A]",
+      "producto": "Apple iPhone 18 Pro Max (1 TB / Black) [MJXX4BE/A]",
       "precio": 2399990,
       "tienda": "Falabella",
-      "url": "https://www.falabella.com/falabella-cl/product/17776877/iphone-18-pro-max-256gb-burgundy/17776885",
-      "n_tiendas": 4,
+      "url": "https://www.falabella.com/falabella-cl/product/17776877/iphone-18-pro-max-256gb-burgundy/17776883",
+      "n_tiendas": 3,
       "historial": {
        "serie": [
         [
@@ -3416,22 +3418,26 @@
         ],
         [
          "2026-11-30",
-         2399990
+         2449990
         ],
         [
          "2026-12-01",
-         2399990
+         2449990
         ],
         [
          "2026-12-02",
+         2399990
+        ],
+        [
+         "2026-12-03",
          2399990
         ]
        ],
        "minimo": {
         "precio": 2399990,
-        "fecha": "2026-11-30"
+        "fecha": "2026-12-02"
        },
-       "dias": 81,
+       "dias": 82,
        "tiendas": [
         "Apple Store",
         "Falabella",
@@ -3460,47 +3466,57 @@
      "ok": true,
      "error": null,
      "url": "https://publicapi.solotodo.com/categories/6/browse/?search=iphone%2018%20pro%20max&ordering=offer_price_usd&page_size=60",
-     "n_descartados": 54
+     "n_descartados": 76
     }
    },
    "descartados": [
-    {
-     "nombre": "Apple iPhone 16 Pro Max (256 GB / Black Titanium)",
-     "precio": 829990,
-     "motivo": "no es iPhone 18 Pro Max"
-    },
     {
      "nombre": "Apple iPhone 16 Pro Max (256 GB / Desert Titanium)",
      "precio": 829990,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
+     "nombre": "Apple iPhone 16 Pro Max (256 GB / Black Titanium)",
+     "precio": 829990,
+     "motivo": "no es iPhone 18 Pro Max"
+    },
+    {
+     "nombre": "Apple iPhone 16 Pro Max (256 GB / Natural Titanium)",
+     "precio": 949990,
+     "motivo": "no es iPhone 18 Pro Max"
+    },
+    {
      "nombre": "Apple iPhone 16 Pro Max (256 GB / White Titanium)",
-     "precio": 1019990,
+     "precio": 949990,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
      "nombre": "Apple iPhone 16 Pro Max (512 GB / Natural Titanium)",
-     "precio": 1199990,
+     "precio": 999990,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
      "nombre": "Apple iPhone 16 Pro Max (512 GB / White Titanium)",
-     "precio": 1199990,
+     "precio": 999990,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
      "nombre": "Apple iPhone 16 Pro Max (512 GB / Black Titanium)",
-     "precio": 1199990,
+     "precio": 999990,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
      "nombre": "Apple iPhone 16 Pro Max (512 GB / Desert Titanium)",
-     "precio": 1199990,
+     "precio": 999990,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
      "nombre": "Apple iPhone 16 Pro Max (1 TB / White Titanium)",
+     "precio": 1299990,
+     "motivo": "no es iPhone 18 Pro Max"
+    },
+    {
+     "nombre": "Apple iPhone 16 Pro Max (1 TB / Desert Titanium)",
      "precio": 1299990,
      "motivo": "no es iPhone 18 Pro Max"
     },
@@ -3512,16 +3528,6 @@
     {
      "nombre": "Apple iPhone 16 Pro Max (1 TB / Natural Titanium)",
      "precio": 1299990,
-     "motivo": "no es iPhone 18 Pro Max"
-    },
-    {
-     "nombre": "Apple iPhone 17 Pro Max (256 GB / Deep Blue)",
-     "precio": 1241991,
-     "motivo": "no es iPhone 18 Pro Max"
-    },
-    {
-     "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
-     "precio": 1241991,
      "motivo": "no es iPhone 18 Pro Max"
     }
    ]

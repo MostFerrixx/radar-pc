@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-02",
- "generado_utc": "2026-12-02T04:36:03+00:00",
+ "fecha": "2026-12-03",
+ "generado_utc": "2026-12-03T09:09:00+00:00",
  "fuente": "SoloTodo publicapi, via GitHub Actions",
- "dolar_referencia": 1035.47,
+ "dolar_referencia": 1027.95,
  "consultas_total": 20,
  "consultas_ok": 19,
  "errores": {
@@ -136,15 +136,6 @@
      "n_tiendas": 1
     },
     {
-     "product_id": 269746,
-     "nombre": "ASUS TUF Gaming GeForce RTX 5090 32GB GDDR7 OC Edition [TUF-RTX5090-O32G-GAMING / 90YV0LY0-MVAA00]",
-     "precio_lista": 6737248,
-     "precio": 6737248,
-     "tienda": "Winpy",
-     "url": "https://www.winpy.cl/venta/tarjeta-grafica-asus-tuf-gaming-geforce-rtx-5090-oc-de-32gb-gddr7/",
-     "n_tiendas": 1
-    },
-    {
      "product_id": 273551,
      "nombre": "Gigabyte GeForce RTX 5090 WINDFORCE OC 32G [GV-N5090WF3OC-32GD]",
      "precio_lista": 8443904,
@@ -161,6 +152,15 @@
      "tienda": "PC Factory",
      "url": "https://www.pcfactory.cl/producto/56654-asus-tarjeta-de-video-nvidia-geforce-rtx-5090-oc-32gb-rog-astral",
      "n_tiendas": 1
+    },
+    {
+     "product_id": 268124,
+     "nombre": "MSI GeForce RTX 5090 32G VENTUS 3X OC [G5090-32V3C]",
+     "precio_lista": 9767990,
+     "precio": 9767990,
+     "tienda": "SIPO",
+     "url": "https://sipoonline.cl/tarjeta-de-video-msi-rtx-5090-32g-ventus-3x-oc-gddr7-pcie-50",
+     "n_tiendas": 1
     }
    ],
    "descartados": []
@@ -170,21 +170,21 @@
    "elegido": {
     "product_id": 276343,
     "nombre": "ASUS Prime Radeon RX 9070 XT OC Edition 16GB [PRIME-RX9070XT-O16G / 90YV0L71-M0AA00 / 90YV0L71-MVAA00]",
-    "precio_lista": 999870,
-    "precio": 999870,
-    "tienda": "MyShop",
-    "url": "https://myshop.cl/producto/asus-s-tvideo-prime-rx-9070xt-nvidia-rx-9070xt-gddr7-gaming-16gb-p36707",
-    "n_tiendas": 17
+    "precio_lista": 994990,
+    "precio": 994990,
+    "tienda": "KDTEC",
+    "url": "https://kdtec.cl/producto/prime-rx9070xt-o16g/",
+    "n_tiendas": 15
    },
    "candidatos": [
     {
      "product_id": 276343,
      "nombre": "ASUS Prime Radeon RX 9070 XT OC Edition 16GB [PRIME-RX9070XT-O16G / 90YV0L71-M0AA00 / 90YV0L71-MVAA00]",
-     "precio_lista": 999870,
-     "precio": 999870,
-     "tienda": "MyShop",
-     "url": "https://myshop.cl/producto/asus-s-tvideo-prime-rx-9070xt-nvidia-rx-9070xt-gddr7-gaming-16gb-p36707",
-     "n_tiendas": 17
+     "precio_lista": 994990,
+     "precio": 994990,
+     "tienda": "KDTEC",
+     "url": "https://kdtec.cl/producto/prime-rx9070xt-o16g/",
+     "n_tiendas": 15
     },
     {
      "product_id": 360798,
@@ -202,7 +202,7 @@
      "precio": 1037990,
      "tienda": "MyShop",
      "url": "https://myshop.cl/producto/radeon-rx-9070-xt-gaming-oc-16g-p37440",
-     "n_tiendas": 1
+     "n_tiendas": 2
     },
     {
      "product_id": 404222,
@@ -224,7 +224,7 @@
     "precio": 503405,
     "tienda": "Nuevatec",
     "url": "https://nuevatec.cl/amd-ryzen-7-9800x3d-100-100001084wof/",
-    "n_tiendas": 23
+    "n_tiendas": 24
    },
    "candidatos": [
     {
@@ -233,7 +233,7 @@
      "precio": 503405,
      "tienda": "Nuevatec",
      "url": "https://nuevatec.cl/amd-ryzen-7-9800x3d-100-100001084wof/",
-     "n_tiendas": 23
+     "n_tiendas": 24
     }
    ],
    "descartados": []
@@ -243,18 +243,18 @@
    "elegido": {
     "product_id": 252399,
     "nombre": "AMD Ryzen 7 9700X [100-100001404WOF]",
-    "precio": 339990,
-    "tienda": "Xtreme Components",
-    "url": "https://xtremecomponents.cl/product/amd-ryzen-7-9700x/",
+    "precio": 354900,
+    "tienda": "Infor-Ingen",
+    "url": "https://store.infor-ingen.com/producto/cpu-amd-ryzen-7-9700x-3-8-ghz/",
     "n_tiendas": 21
    },
    "candidatos": [
     {
      "product_id": 252399,
      "nombre": "AMD Ryzen 7 9700X [100-100001404WOF]",
-     "precio": 339990,
-     "tienda": "Xtreme Components",
-     "url": "https://xtremecomponents.cl/product/amd-ryzen-7-9700x/",
+     "precio": 354900,
+     "tienda": "Infor-Ingen",
+     "url": "https://store.infor-ingen.com/producto/cpu-amd-ryzen-7-9700x-3-8-ghz/",
      "n_tiendas": 21
     }
    ],
@@ -290,7 +290,7 @@
     "precio": 339980,
     "tienda": "Campcom",
     "url": "https://campcom.cl/producto/procesador-amd-ryzen-7-7800x3d-tray",
-    "n_tiendas": 3
+    "n_tiendas": 4
    },
    "candidatos": [
     {
@@ -299,7 +299,7 @@
      "precio": 339980,
      "tienda": "Campcom",
      "url": "https://campcom.cl/producto/procesador-amd-ryzen-7-7800x3d-tray",
-     "n_tiendas": 3
+     "n_tiendas": 4
     }
    ],
    "descartados": []
@@ -335,15 +335,6 @@
      "n_tiendas": 2
     },
     {
-     "product_id": 381169,
-     "nombre": "MSI B850M GAMING PLUS WIFI6E",
-     "precio_lista": 201380,
-     "precio": 201380,
-     "tienda": "SIPO",
-     "url": "https://sipoonline.cl/placa-madre-msi-b850m-gaming-plus-wifi6e-amd-am5-ddr5-matx",
-     "n_tiendas": 2
-    },
-    {
      "product_id": 368576,
      "nombre": "MSI PRO B850-S WIFI6E",
      "precio_lista": 205971,
@@ -351,6 +342,15 @@
      "tienda": "Thundertech",
      "url": "https://www.thundertech.cl/msi-pro-b850-s-wifi6e-am5-ddr5",
      "n_tiendas": 3
+    },
+    {
+     "product_id": 265419,
+     "nombre": "Gigabyte B850 EAGLE WIFI6E",
+     "precio_lista": 214990,
+     "precio": 214990,
+     "tienda": "DazBog Store",
+     "url": "https://www.dazbogstore.cl/product/gigabyte-b850-eagle-wifi6e/",
+     "n_tiendas": 2
     }
    ],
    "descartados": [
@@ -360,23 +360,23 @@
      "motivo": "dice 'ASRock'"
     },
     {
+     "nombre": "Gigabyte B850M D3HP",
+     "precio": 144990,
+     "motivo": "no dice 'WIFI'"
+    },
+    {
      "nombre": "ASRock B850M Pro-A",
      "precio": 159900,
      "motivo": "no dice 'WIFI'"
     },
     {
-     "nombre": "Gigabyte B850M D3HP",
-     "precio": 166990,
-     "motivo": "no dice 'WIFI'"
+     "nombre": "ASRock B850M Pro-A WiFi",
+     "precio": 169990,
+     "motivo": "dice 'ASRock'"
     },
     {
      "nombre": "ASRock B850M-X WiFi R2.0",
      "precio": 168990,
-     "motivo": "dice 'ASRock'"
-    },
-    {
-     "nombre": "ASRock B850M Pro-A WiFi",
-     "precio": 169990,
      "motivo": "dice 'ASRock'"
     },
     {
@@ -406,7 +406,7 @@
     },
     {
      "nombre": "ASRock B850M Steel Legend WiFi",
-     "precio": 218980,
+     "precio": 219900,
      "motivo": "dice 'ASRock'"
     },
     {
@@ -415,12 +415,17 @@
      "motivo": "dice 'ASRock'"
     },
     {
-     "nombre": "ASRock B850 Riptide WiFi",
-     "precio": 269900,
+     "nombre": "ASRock Phantom Gaming B850 RIPTIDE WIFI",
+     "precio": 262590,
      "motivo": "dice 'ASRock'"
     },
     {
      "nombre": "ASRock B850 Steel Legend WiFi",
+     "precio": 269900,
+     "motivo": "dice 'ASRock'"
+    },
+    {
+     "nombre": "ASRock B850 Riptide WiFi",
      "precio": 269900,
      "motivo": "dice 'ASRock'"
     }
@@ -619,8 +624,8 @@
     {
      "product_id": 265390,
      "nombre": "Kingston Fury Beast KF560C30BBEK2-64 (2 x 32 GB | DIMM DDR5-6000)",
-     "precio_lista": 1739756,
-     "precio": 1739756,
+     "precio_lista": 1733960,
+     "precio": 1733960,
      "tienda": "NotebookStore",
      "url": "https://notebookstore.cl/64gb-6000mts-ddr5-cl30-dimm-kit-of-2-fury-beast-2",
      "n_tiendas": 6
@@ -644,12 +649,7 @@
     },
     {
      "nombre": "Kingston Fury Beast KF556C36BBE-64 (1 x 64 GB | DIMM DDR5-5600)",
-     "precio": 1288100,
-     "motivo": "no dice '2 x 32 GB'"
-    },
-    {
-     "nombre": "Kingston KTD-PE432/64G (1 x 64GB | DIMM DDR4-3200 ECC Full buffer)",
-     "precio": 1414568,
+     "precio": 1279000,
      "motivo": "no dice '2 x 32 GB'"
     },
     {
@@ -659,7 +659,7 @@
     },
     {
      "nombre": "Kingston KTD-PE556D4-64G (1 x 64 GB | DIMM DDR5-5600 ECC)",
-     "precio": 2300100,
+     "precio": 2283900,
      "motivo": "no dice '2 x 32 GB'"
     },
     {
@@ -706,7 +706,7 @@
      "precio": 1359800,
      "tienda": "Sandos",
      "url": "https://sandos.cl/p/kingston-fury-beast-black-32gb-5600mhz-ddr5-amd-ex-p10742",
-     "n_tiendas": 11,
+     "n_tiendas": 12,
      "cantidad": 2,
      "precio_unitario": 679900
     },
@@ -717,26 +717,26 @@
      "precio": 1387940,
      "tienda": "Centrale",
      "url": "https://centrale.cl/producto/memoria-ram-32gb-ddr5-5600mt-s-cl36-kingston-fury-beast-rgb/",
-     "n_tiendas": 6,
+     "n_tiendas": 5,
      "cantidad": 2,
      "precio_unitario": 693970
     },
     {
      "product_id": 265496,
      "nombre": "2 x Kingston KCP556UD8-32 (1 x 32 GB | DIMM DDR5-5600)",
-     "precio_lista": 1395000,
-     "precio": 1395000,
-     "tienda": "PC Express",
-     "url": "https://tienda.pc-express.cl/21005-memoria-udimm-kingston-ddr5-32gb-5600-p-n-kcp556ud8-32",
-     "n_tiendas": 8,
+     "precio_lista": 1399980,
+     "precio": 1399980,
+     "tienda": "Cintegral",
+     "url": "https://cintegral.cl/producto/memoria-kingston-ddr5-udimm-32gb-5600mt-2/",
+     "n_tiendas": 10,
      "cantidad": 2,
-     "precio_unitario": 697500
+     "precio_unitario": 699990
     }
    ],
    "descartados": [
     {
      "nombre": "A-DATA AD5S480032G-S (1 x 32 GB | SO-DIMM DDR5-4800)",
-     "precio": 540990,
+     "precio": 538990,
      "motivo": "dice 'SO-DIMM'"
     },
     {
@@ -841,17 +841,17 @@
     },
     {
      "nombre": "Kingston KTL-TS556E-32G (1 x 32 GB | DIMM DDR5-5600 ECC)",
-     "precio": 1157258,
+     "precio": 1153394,
      "motivo": "dice 'ECC'"
     },
     {
      "nombre": "Kingston KTH-PL564D8-32G (1 x 32 GB | DIMM DDR5-6400 ECC)",
-     "precio": 1167968,
+     "precio": 1153394,
      "motivo": "dice 'ECC'"
     },
     {
      "nombre": "Kingston KTH-PL556E-32G (1 x 32 GB | DIMM DDR5-5600 ECC)",
-     "precio": 1234538,
+     "precio": 1230674,
      "motivo": "dice 'ECC'"
     },
     {
@@ -887,21 +887,21 @@
    "elegido": {
     "product_id": 253374,
     "nombre": "Kingston NV3 2 TB (SNV3S/2000G)",
-    "precio_lista": 308990,
-    "precio": 308990,
-    "tienda": "Notebooksya!",
-    "url": "https://notebooksya.cl/producto/2000g-nv3-m-2-2280-nvme-ssd-up-to-6000-mb-s/",
-    "n_tiendas": 19
+    "precio_lista": 299990,
+    "precio": 299990,
+    "tienda": "MyShop",
+    "url": "https://myshop.cl/producto/ssd-m2-2280-open-box-2-tb-kingston-nv3-nvme-pcie-40-x4-snv3s2000g-p47193",
+    "n_tiendas": 21
    },
    "candidatos": [
     {
      "product_id": 253374,
      "nombre": "Kingston NV3 2 TB (SNV3S/2000G)",
-     "precio_lista": 308990,
-     "precio": 308990,
-     "tienda": "Notebooksya!",
-     "url": "https://notebooksya.cl/producto/2000g-nv3-m-2-2280-nvme-ssd-up-to-6000-mb-s/",
-     "n_tiendas": 19
+     "precio_lista": 299990,
+     "precio": 299990,
+     "tienda": "MyShop",
+     "url": "https://myshop.cl/producto/ssd-m2-2280-open-box-2-tb-kingston-nv3-nvme-pcie-40-x4-snv3s2000g-p47193",
+     "n_tiendas": 21
     },
     {
      "product_id": 220675,
@@ -922,13 +922,13 @@
      "n_tiendas": 1
     },
     {
-     "product_id": 125630,
-     "nombre": "Kingston KC3000 2 TB (SKC3000D/2048G)",
-     "precio_lista": 429900,
-     "precio": 429900,
-     "tienda": "Sandos",
-     "url": "https://sandos.cl/p/kingston-2048-gb-pcie-40-nvme-m2-7000mbs-p10887",
-     "n_tiendas": 2
+     "product_id": 279707,
+     "nombre": "Kingston NV3 2 TB (SNV3SM3/2T0)",
+     "precio_lista": 429000,
+     "precio": 429000,
+     "tienda": "Nice One",
+     "url": "https://n1g.cl/computacion/3741-kingston-nv3-2tb-m2-2230-nvme-pcie-40-x4-nand-3d-6000mbs-snv3sm32t0.html",
+     "n_tiendas": 17
     }
    ],
    "descartados": [
@@ -940,6 +940,11 @@
     {
      "nombre": "A-DATA Legend 710 512 GB (ALEG-710-512GCS)",
      "precio": 89585,
+     "motivo": "no dice '2 TB'"
+    },
+    {
+     "nombre": "A-DATA Legend 860 500 GB (SLEG-860-500GCS)",
+     "precio": 95900,
      "motivo": "no dice '2 TB'"
     },
     {
@@ -1013,13 +1018,13 @@
      "motivo": "no dice '2 TB'"
     },
     {
-     "nombre": "Western Digital Green SN350 1 TB (WDS100T3G0C)",
+     "nombre": "Lexar NQ780 1 TB (LNQ780X001T-RNNNG)",
      "precio": 170990,
      "motivo": "no dice '2 TB'"
     },
     {
-     "nombre": "Lexar NQ780 1 TB (LNQ780X001T-RNNNG)",
-     "precio": 171990,
+     "nombre": "Western Digital Green SN350 1 TB (WDS100T3G0C)",
+     "precio": 170990,
      "motivo": "no dice '2 TB'"
     },
     {
@@ -1033,18 +1038,13 @@
      "motivo": "no dice '2 TB'"
     },
     {
-     "nombre": "Western Digital Blue SN5100 1 TB (WDS100T5B0E)",
-     "precio": 179990,
-     "motivo": "no dice '2 TB'"
-    },
-    {
-     "nombre": "Biwin 1 TB (X570)",
-     "precio": 187990,
-     "motivo": "no dice '2 TB'"
-    },
-    {
      "nombre": "A-DATA Legend 860 1 TB (SLEG-860-1000GCS)",
-     "precio": 189500,
+     "precio": 189049,
+     "motivo": "no dice '2 TB'"
+    },
+    {
+     "nombre": "Crucial P310 1 TB (CT1000P310SSD5)",
+     "precio": 189590,
      "motivo": "no dice '2 TB'"
     },
     {
@@ -1068,6 +1068,11 @@
      "motivo": "no dice '2 TB'"
     },
     {
+     "nombre": "Western Digital Blue SN5100 1 TB (WDS100T5B0E)",
+     "precio": 209990,
+     "motivo": "no dice '2 TB'"
+    },
+    {
      "nombre": "Hiksemi Future 1 TB (HS-SSD-FUTURES 2230 1024G)",
      "precio": 219990,
      "motivo": "no dice '2 TB'"
@@ -1083,18 +1088,23 @@
      "motivo": "marca fuera de la lista confiable"
     },
     {
+     "nombre": "Hiksemi Wave (S) 2 TB (HS-SSD-WAVE(S)/2048G)",
+     "precio": 231990,
+     "motivo": "marca fuera de la lista confiable"
+    },
+    {
      "nombre": "Netac NV7000-Q 1 TB (NT01NV7000Q-1T0-E4X)",
      "precio": 232900,
      "motivo": "no dice '2 TB'"
     },
     {
-     "nombre": "SanDisk 5100 Optimus 1 TB (SDSP51100TAN-000E0)",
-     "precio": 233472,
+     "nombre": "A-DATA XPG Gammix S70 BLADE 1 TB (AGAMMIXS70B-1T-CS)",
+     "precio": 233850,
      "motivo": "no dice '2 TB'"
     },
     {
-     "nombre": "A-DATA XPG Gammix S70 BLADE 1 TB (AGAMMIXS70B-1T-CS)",
-     "precio": 233850,
+     "nombre": "SanDisk 5100 Optimus 1 TB (SDSP51100TAN-000E0)",
+     "precio": 233990,
      "motivo": "no dice '2 TB'"
     },
     {
@@ -1108,18 +1118,18 @@
      "motivo": "marca fuera de la lista confiable"
     },
     {
-     "nombre": "Lufasnd 2 TB (NS-N02)",
-     "precio": 249990,
-     "motivo": "marca fuera de la lista confiable"
-    },
-    {
      "nombre": "A-DATA XPG Mars 970 Plus 1 TB (SMAR-970PL-1TCS)",
      "precio": 249990,
      "motivo": "no dice '2 TB'"
     },
     {
+     "nombre": "Lufasnd 2 TB (NS-N02)",
+     "precio": 249990,
+     "motivo": "marca fuera de la lista confiable"
+    },
+    {
      "nombre": "Kingston FURY Renegade G5 1 TB (SFYR2S/1T0)",
-     "precio": 255500,
+     "precio": 254990,
      "motivo": "no dice '2 TB'"
     },
     {
@@ -1193,23 +1203,23 @@
      "motivo": "marca fuera de la lista confiable"
     },
     {
-     "nombre": "KingSpec 2 TB (NE-2TB-2280)",
-     "precio": 348871,
-     "motivo": "marca fuera de la lista confiable"
-    },
-    {
      "nombre": "Kingston NV2 2 TB (SNV2S/2000G)",
      "precio": 349990,
      "motivo": "marca fuera de la lista confiable"
     },
     {
-     "nombre": "Crucial E100 2 TB (CT2000E100SSD8)",
-     "precio": 359900,
+     "nombre": "KingSpec 2 TB (NE-2TB-2280)",
+     "precio": 348871,
      "motivo": "marca fuera de la lista confiable"
     },
     {
      "nombre": "Samsung 950 Pro 2 TB (MZ-V6P2T0BW)",
      "precio": 359990,
+     "motivo": "marca fuera de la lista confiable"
+    },
+    {
+     "nombre": "Crucial E100 2 TB (CT2000E100SSD8)",
+     "precio": 359900,
      "motivo": "marca fuera de la lista confiable"
     },
     {
@@ -1228,6 +1238,11 @@
      "motivo": "marca fuera de la lista confiable"
     },
     {
+     "nombre": "Samsung PM9A1 1 TB (MZVL21T0HCLR-00A00)",
+     "precio": 399990,
+     "motivo": "no dice '2 TB'"
+    },
+    {
      "nombre": "Corsair MP600 Elite 1 TB (CSSD-F1000GBMP600ECS)",
      "precio": 399900,
      "motivo": "no dice '2 TB'"
@@ -1236,11 +1251,6 @@
      "nombre": "A-DATA XPG Gammix S70 BLADE 2 TB (AGAMMIXS70B-2T-CS)",
      "precio": 399990,
      "motivo": "marca fuera de la lista confiable"
-    },
-    {
-     "nombre": "Samsung PM9A1 1 TB (MZVL21T0HCLR-00A00)",
-     "precio": 399990,
-     "motivo": "no dice '2 TB'"
     },
     {
      "nombre": "A-DATA Legend 900 Pro 2 TB (SLEG-900P-2TCS)",
@@ -1274,7 +1284,7 @@
     },
     {
      "nombre": "Crucial P3 4 TB (CT4000P3SSD8)",
-     "precio": 571990,
+     "precio": 569990,
      "motivo": "no dice '2 TB'"
     },
     {
@@ -1410,6 +1420,11 @@
      "motivo": "no dice '2 TB'"
     },
     {
+     "nombre": "A-DATA Legend 860 500 GB (SLEG-860-500GCS)",
+     "precio": 95900,
+     "motivo": "no dice '2 TB'"
+    },
+    {
      "nombre": "Airflow Green 1 TB (1 TB SATA III M.2)",
      "precio": 138000,
      "motivo": "no dice '2 TB'"
@@ -1480,13 +1495,13 @@
      "motivo": "no dice '2 TB'"
     },
     {
-     "nombre": "Western Digital Green SN350 1 TB (WDS100T3G0C)",
+     "nombre": "Lexar NQ780 1 TB (LNQ780X001T-RNNNG)",
      "precio": 170990,
      "motivo": "no dice '2 TB'"
     },
     {
-     "nombre": "Lexar NQ780 1 TB (LNQ780X001T-RNNNG)",
-     "precio": 171990,
+     "nombre": "Western Digital Green SN350 1 TB (WDS100T3G0C)",
+     "precio": 170990,
      "motivo": "no dice '2 TB'"
     },
     {
@@ -1500,18 +1515,13 @@
      "motivo": "no dice '2 TB'"
     },
     {
-     "nombre": "Western Digital Blue SN5100 1 TB (WDS100T5B0E)",
-     "precio": 179990,
-     "motivo": "no dice '2 TB'"
-    },
-    {
-     "nombre": "Biwin 1 TB (X570)",
-     "precio": 187990,
-     "motivo": "no dice '2 TB'"
-    },
-    {
      "nombre": "A-DATA Legend 860 1 TB (SLEG-860-1000GCS)",
-     "precio": 189500,
+     "precio": 189049,
+     "motivo": "no dice '2 TB'"
+    },
+    {
+     "nombre": "Crucial P310 1 TB (CT1000P310SSD5)",
+     "precio": 189590,
      "motivo": "no dice '2 TB'"
     },
     {
@@ -1535,6 +1545,11 @@
      "motivo": "no dice '2 TB'"
     },
     {
+     "nombre": "Western Digital Blue SN5100 1 TB (WDS100T5B0E)",
+     "precio": 209990,
+     "motivo": "no dice '2 TB'"
+    },
+    {
      "nombre": "Hiksemi Future 1 TB (HS-SSD-FUTURES 2230 1024G)",
      "precio": 219990,
      "motivo": "no dice '2 TB'"
@@ -1550,18 +1565,23 @@
      "motivo": "marca fuera de la lista confiable"
     },
     {
+     "nombre": "Hiksemi Wave (S) 2 TB (HS-SSD-WAVE(S)/2048G)",
+     "precio": 231990,
+     "motivo": "marca fuera de la lista confiable"
+    },
+    {
      "nombre": "Netac NV7000-Q 1 TB (NT01NV7000Q-1T0-E4X)",
      "precio": 232900,
      "motivo": "no dice '2 TB'"
     },
     {
-     "nombre": "SanDisk 5100 Optimus 1 TB (SDSP51100TAN-000E0)",
-     "precio": 233472,
+     "nombre": "A-DATA XPG Gammix S70 BLADE 1 TB (AGAMMIXS70B-1T-CS)",
+     "precio": 233850,
      "motivo": "no dice '2 TB'"
     },
     {
-     "nombre": "A-DATA XPG Gammix S70 BLADE 1 TB (AGAMMIXS70B-1T-CS)",
-     "precio": 233850,
+     "nombre": "SanDisk 5100 Optimus 1 TB (SDSP51100TAN-000E0)",
+     "precio": 233990,
      "motivo": "no dice '2 TB'"
     },
     {
@@ -1575,18 +1595,18 @@
      "motivo": "dice 'SATA'"
     },
     {
-     "nombre": "Lufasnd 2 TB (NS-N02)",
-     "precio": 249990,
-     "motivo": "marca fuera de la lista confiable"
-    },
-    {
      "nombre": "A-DATA XPG Mars 970 Plus 1 TB (SMAR-970PL-1TCS)",
      "precio": 249990,
      "motivo": "no dice '2 TB'"
     },
     {
+     "nombre": "Lufasnd 2 TB (NS-N02)",
+     "precio": 249990,
+     "motivo": "marca fuera de la lista confiable"
+    },
+    {
      "nombre": "Kingston FURY Renegade G5 1 TB (SFYR2S/1T0)",
-     "precio": 255500,
+     "precio": 254990,
      "motivo": "no dice '2 TB'"
     },
     {
@@ -1620,6 +1640,11 @@
      "motivo": "marca fuera de la lista confiable"
     },
     {
+     "nombre": "Kingston NV3 2 TB (SNV3S/2000G)",
+     "precio": 299990,
+     "motivo": "marca fuera de la lista confiable"
+    },
+    {
      "nombre": "Western Digital Green SN350 2 TB (WDS200T3G0C)",
      "precio": 299990,
      "motivo": "marca fuera de la lista confiable"
@@ -1628,11 +1653,6 @@
      "nombre": "Corsair Force MP600 GS 1 TB (CSSD-F1000GBMP600GS)",
      "precio": 299990,
      "motivo": "no dice '2 TB'"
-    },
-    {
-     "nombre": "Kingston NV3 2 TB (SNV3S/2000G)",
-     "precio": 308990,
-     "motivo": "marca fuera de la lista confiable"
     },
     {
      "nombre": "A-DATA XPG Mars 980 Pro 1 TB (SMAR-980P-1TCI)",
@@ -1665,23 +1685,23 @@
      "motivo": "marca fuera de la lista confiable"
     },
     {
-     "nombre": "KingSpec 2 TB (NE-2TB-2280)",
-     "precio": 348871,
-     "motivo": "marca fuera de la lista confiable"
-    },
-    {
      "nombre": "Kingston NV2 2 TB (SNV2S/2000G)",
      "precio": 349990,
      "motivo": "marca fuera de la lista confiable"
     },
     {
-     "nombre": "Crucial E100 2 TB (CT2000E100SSD8)",
-     "precio": 359900,
+     "nombre": "KingSpec 2 TB (NE-2TB-2280)",
+     "precio": 348871,
      "motivo": "marca fuera de la lista confiable"
     },
     {
      "nombre": "Samsung 950 Pro 2 TB (MZ-V6P2T0BW)",
      "precio": 359990,
+     "motivo": "marca fuera de la lista confiable"
+    },
+    {
+     "nombre": "Crucial E100 2 TB (CT2000E100SSD8)",
+     "precio": 359900,
      "motivo": "marca fuera de la lista confiable"
     },
     {
@@ -1700,6 +1720,11 @@
      "motivo": "marca fuera de la lista confiable"
     },
     {
+     "nombre": "Samsung PM9A1 1 TB (MZVL21T0HCLR-00A00)",
+     "precio": 399990,
+     "motivo": "no dice '2 TB'"
+    },
+    {
      "nombre": "Corsair MP600 Elite 1 TB (CSSD-F1000GBMP600ECS)",
      "precio": 399900,
      "motivo": "no dice '2 TB'"
@@ -1708,11 +1733,6 @@
      "nombre": "A-DATA XPG Gammix S70 BLADE 2 TB (AGAMMIXS70B-2T-CS)",
      "precio": 399990,
      "motivo": "marca fuera de la lista confiable"
-    },
-    {
-     "nombre": "Samsung PM9A1 1 TB (MZVL21T0HCLR-00A00)",
-     "precio": 399990,
-     "motivo": "no dice '2 TB'"
     },
     {
      "nombre": "Samsung 980 Pro 2 TB (MZ-V8P2T0CW)",
@@ -1725,14 +1745,14 @@
      "motivo": "marca fuera de la lista confiable"
     },
     {
+     "nombre": "Kingston NV3 2 TB (SNV3SM3/2T0)",
+     "precio": 429000,
+     "motivo": "marca fuera de la lista confiable"
+    },
+    {
      "nombre": "SanDisk 8100 Optimus GX Pro 1 TB (SDSP82100TAN-000E0)",
      "precio": 429856,
      "motivo": "no dice '2 TB'"
-    },
-    {
-     "nombre": "Kingston NV3 2 TB (SNV3SM3/2T0)",
-     "precio": 429990,
-     "motivo": "marca fuera de la lista confiable"
     },
     {
      "nombre": "Kingston FURY Renegade 1 TB (SFYRS/1000G)",
@@ -1756,7 +1776,7 @@
     },
     {
      "nombre": "Crucial P3 4 TB (CT4000P3SSD8)",
-     "precio": 571990,
+     "precio": 569990,
      "motivo": "no dice '2 TB'"
     },
     {
@@ -1835,7 +1855,7 @@
     "precio": 146300,
     "tienda": "Nuevatec",
     "url": "https://nuevatec.cl/kingston-nv3-1000gb-m-2-2280-pcie-4-0-x4-nvme-snv3s-1000g/",
-    "n_tiendas": 28
+    "n_tiendas": 30
    },
    "candidatos": [
     {
@@ -1845,7 +1865,7 @@
      "precio": 146300,
      "tienda": "Nuevatec",
      "url": "https://nuevatec.cl/kingston-nv3-1000gb-m-2-2280-pcie-4-0-x4-nvme-snv3s-1000g/",
-     "n_tiendas": 28
+     "n_tiendas": 30
     },
     {
      "product_id": 279706,
@@ -1866,12 +1886,12 @@
      "n_tiendas": 3
     },
     {
-     "product_id": 406295,
-     "nombre": "Biwin 1 TB (NV3500)",
-     "precio_lista": 200890,
-     "precio": 200890,
-     "tienda": "SIPO",
-     "url": "https://sipoonline.cl/unidad-ssd-biwin-black-opal-nv3500-1tb-m2-3500mbs-pcie-4",
+     "product_id": 409069,
+     "nombre": "Crucial P310 1 TB (CT1000P310SSD5)",
+     "precio_lista": 189590,
+     "precio": 189590,
+     "tienda": "Play Factory",
+     "url": "https://playfactory.cl/crucial-p310-1tb-ssd-m-2-nvme-pcie-4-0/",
      "n_tiendas": 1
     }
    ],
@@ -1972,28 +1992,18 @@
      "motivo": "marca fuera de la lista confiable"
     },
     {
+     "nombre": "Lexar NQ780 1 TB (LNQ780X001T-RNNNG)",
+     "precio": 170990,
+     "motivo": "marca fuera de la lista confiable"
+    },
+    {
      "nombre": "Western Digital Green SN350 1 TB (WDS100T3G0C)",
      "precio": 170990,
      "motivo": "marca fuera de la lista confiable"
     },
     {
-     "nombre": "Lexar NQ780 1 TB (LNQ780X001T-RNNNG)",
-     "precio": 171990,
-     "motivo": "marca fuera de la lista confiable"
-    },
-    {
-     "nombre": "Western Digital Blue SN5100 1 TB (WDS100T5B0E)",
-     "precio": 179990,
-     "motivo": "marca fuera de la lista confiable"
-    },
-    {
-     "nombre": "Biwin 1 TB (X570)",
-     "precio": 187990,
-     "motivo": "marca fuera de la lista confiable"
-    },
-    {
      "nombre": "A-DATA Legend 860 1 TB (SLEG-860-1000GCS)",
-     "precio": 189500,
+     "precio": 189049,
      "motivo": "marca fuera de la lista confiable"
     },
     {
@@ -2009,6 +2019,11 @@
     {
      "nombre": "SanDisk SSD Plus 1 TB (SDSSDA-1T00-G28)",
      "precio": 209760,
+     "motivo": "marca fuera de la lista confiable"
+    },
+    {
+     "nombre": "Western Digital Blue SN5100 1 TB (WDS100T5B0E)",
+     "precio": 209990,
      "motivo": "marca fuera de la lista confiable"
     },
     {
@@ -2032,13 +2047,13 @@
      "motivo": "marca fuera de la lista confiable"
     },
     {
-     "nombre": "SanDisk 5100 Optimus 1 TB (SDSP51100TAN-000E0)",
-     "precio": 233472,
+     "nombre": "A-DATA XPG Gammix S70 BLADE 1 TB (AGAMMIXS70B-1T-CS)",
+     "precio": 233850,
      "motivo": "marca fuera de la lista confiable"
     },
     {
-     "nombre": "A-DATA XPG Gammix S70 BLADE 1 TB (AGAMMIXS70B-1T-CS)",
-     "precio": 233850,
+     "nombre": "SanDisk 5100 Optimus 1 TB (SDSP51100TAN-000E0)",
+     "precio": 233990,
      "motivo": "marca fuera de la lista confiable"
     },
     {
@@ -2048,7 +2063,7 @@
     },
     {
      "nombre": "Kingston FURY Renegade G5 1 TB (SFYR2S/1T0)",
-     "precio": 255500,
+     "precio": 254990,
      "motivo": "marca fuera de la lista confiable"
     },
     {
@@ -2102,7 +2117,7 @@
     "precio": 74900,
     "tienda": "PC Express",
     "url": "https://tienda.pc-express.cl/21671-fuente-de-poder-xpg-kyber-ii-850w-80-gold-p-n-15260423",
-    "n_tiendas": 6
+    "n_tiendas": 8
    },
    "candidatos": [
     {
@@ -2112,7 +2127,7 @@
      "precio": 74900,
      "tienda": "PC Express",
      "url": "https://tienda.pc-express.cl/21671-fuente-de-poder-xpg-kyber-ii-850w-80-gold-p-n-15260423",
-     "n_tiendas": 6
+     "n_tiendas": 8
     },
     {
      "product_id": 394045,
@@ -2121,7 +2136,7 @@
      "precio": 74990,
      "tienda": "OPC Store",
      "url": "https://www.opcstore.cl/products/fuente-de-poder-msi-mag-a850gn-pcie5-850w-80-plus-gold-atx-3-1-pcie-5-1",
-     "n_tiendas": 7
+     "n_tiendas": 8
     },
     {
      "product_id": 253170,
@@ -2199,14 +2214,14 @@
      "motivo": "marca vetada (Segotep)"
     },
     {
-     "nombre": "Antec CSK 850 PRO ATX3.1 (0-761345-20069-1) (850 W)",
-     "precio": 79990,
-     "motivo": "no dice 'Gold'"
-    },
-    {
      "nombre": "Apevia ATX-PM850W (850 W)",
      "precio": 79990,
      "motivo": "marca fuera de la lista confiable"
+    },
+    {
+     "nombre": "Antec CSK 850 PRO ATX3.1 (0-761345-20069-1) (850 W)",
+     "precio": 79990,
+     "motivo": "no dice 'Gold'"
     },
     {
      "nombre": "Ocypus Delta P850S (DELTA-P850S-BDFBK026X-CL) (850 W)",
@@ -2226,11 +2241,6 @@
     {
      "nombre": "Gamemax GS-850G BK (850 W)",
      "precio": 85900,
-     "motivo": "no dice 'Gold'"
-    },
-    {
-     "nombre": "Thermalright TR-SP850-W (850 W)",
-     "precio": 89900,
      "motivo": "no dice 'Gold'"
     },
     {
@@ -2305,7 +2315,7 @@
     },
     {
      "nombre": "Cooler Master Elite Platinum 850 - W/O AC cord (MPE-85F1-AFP-C3B0CNP) (850 W)",
-     "precio": 140060,
+     "precio": 139903,
      "motivo": "no dice 'Gold'"
     },
     {
@@ -2317,6 +2327,11 @@
      "nombre": "Gigabyte Aorus GP-AE850PM PG5 ICE (850 W)",
      "precio": 149990,
      "motivo": "no dice 'Gold'"
+    },
+    {
+     "nombre": "Thermaltake Toughpower GF A3 850W Gold (PS-TPD-0850FNFAGT-H) (850 W)",
+     "precio": 159900,
+     "motivo": "marca fuera de la lista confiable"
     }
    ]
   },
@@ -2348,7 +2363,7 @@
      "precio": 49900,
      "tienda": "RS Tech",
      "url": "https://rstech.cl/producto/cooler-cpu-thermalright-peerless-assassin-120-digital-black-argb/",
-     "n_tiendas": 4
+     "n_tiendas": 5
     },
     {
      "product_id": 390011,
@@ -2357,7 +2372,7 @@
      "precio": 57980,
      "tienda": "MegaDrive",
      "url": "https://megadrivestore.cl/refrigeracion-por-aire/1110-thermalright-peerless-assassin-120-vision-argb-black.html",
-     "n_tiendas": 3
+     "n_tiendas": 5
     }
    ],
    "descartados": [
@@ -2367,22 +2382,22 @@
      "motivo": "no dice 'ARGB'"
     },
     {
-     "nombre": "Thermalright Peerless Assassin 120 SE BLACK",
-     "precio": 38750,
-     "motivo": "no dice 'ARGB'"
-    },
-    {
      "nombre": "Thermalright Peerless Assassin 120 SE ARGB White",
      "precio": 38900,
      "motivo": "dice 'White'"
     },
     {
-     "nombre": "Thermalright Peerless Assassin 120 SE Extrem",
-     "precio": 39990,
+     "nombre": "Thermalright Peerless Assassin 120 SE BLACK",
+     "precio": 38750,
      "motivo": "no dice 'ARGB'"
     },
     {
      "nombre": "Thermalright Peerless Assassin 120 Black",
+     "precio": 39990,
+     "motivo": "no dice 'ARGB'"
+    },
+    {
+     "nombre": "Thermalright Peerless Assassin 120 SE Extrem",
      "precio": 39990,
      "motivo": "no dice 'ARGB'"
     },
@@ -2402,14 +2417,14 @@
      "motivo": "no dice 'Peerless Assassin 120'"
     },
     {
-     "nombre": "Thermalright Peerless Assassin 120 SE V2",
-     "precio": 44990,
-     "motivo": "no dice 'ARGB'"
-    },
-    {
      "nombre": "Thermalright Peerless Assassin 140 SE",
      "precio": 44900,
      "motivo": "no dice 'Peerless Assassin 120'"
+    },
+    {
+     "nombre": "Thermalright Peerless Assassin 120 SE V2",
+     "precio": 44990,
+     "motivo": "no dice 'ARGB'"
     },
     {
      "nombre": "Thermalright Peerless Assassin 120 White",
@@ -2438,7 +2453,7 @@
     },
     {
      "nombre": "Thermalright Peerless Assassin 120 Digital White",
-     "precio": 54990,
+     "precio": 52064,
      "motivo": "no dice 'ARGB'"
     },
     {
