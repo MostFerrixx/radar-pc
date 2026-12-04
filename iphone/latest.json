@@ -1,14 +1,14 @@
 {
- "fecha": "2026-12-03",
- "generado_utc": "2026-12-03T09:09:57+00:00",
+ "fecha": "2026-12-04",
+ "generado_utc": "2026-12-04T16:01:57+00:00",
  "para": "Radar iPhone: conviene comprarlo aca o alla",
  "sales_tax_supuesto": 0.07,
  "sales_tax_nota": "Florida, el estado donde suele comprar. Es un supuesto fijo, no un dato consultado.",
  "hist_dias": 180,
  "dolar": {
   "ok": true,
-  "valor": 1024.61,
-  "fecha": "2026-12-03",
+  "valor": 1026.1,
+  "fecha": "2026-12-04",
   "fuente": "mindicador.cl",
   "error": null
  },
@@ -34,12 +34,8 @@
       "historial": {
        "serie": [
         [
-         "2026-06-06",
-         1369990
-        ],
-        [
          "2026-06-07",
-         1329990
+         1369990
         ],
         [
          "2026-06-08",
@@ -755,7 +751,11 @@
         ],
         [
          "2026-12-03",
-         1399990
+         1241991
+        ],
+        [
+         "2026-12-04",
+         1241991
         ]
        ],
        "minimo": {
@@ -789,20 +789,20 @@
      "usa_apple": null,
      "chile_apple": null,
      "chile_retail": {
-      "producto": "Apple iPhone 17 Pro Max (512 GB / Deep Blue)",
-      "precio": 1322991,
+      "producto": "Apple iPhone 17 Pro Max (512 GB / Cosmic Orange)",
+      "precio": 1469990,
       "tienda": "Lider",
-      "url": "https://www.lider.cl/ip/iPhone-17-Pro-Max-5G-512GB-Azul/00019595063972",
+      "url": "https://www.lider.cl/ip/iPhone-17-Pro-Max-5G-512GB-Naranja/00019595063952",
       "n_tiendas": 3,
       "historial": {
        "serie": [
         [
          "2026-06-07",
-         1649990
+         1699990
         ],
         [
          "2026-06-08",
-         1649990
+         1699990
         ],
         [
          "2026-06-09",
@@ -818,15 +818,15 @@
         ],
         [
          "2026-06-12",
-         1699990
+         1519990
         ],
         [
          "2026-06-13",
-         1699990
+         1519990
         ],
         [
          "2026-06-14",
-         1699990
+         1519990
         ],
         [
          "2026-06-15",
@@ -866,11 +866,11 @@
         ],
         [
          "2026-06-24",
-         1669990
+         1519990
         ],
         [
          "2026-06-25",
-         1669990
+         1519990
         ],
         [
          "2026-06-26",
@@ -886,91 +886,91 @@
         ],
         [
          "2026-06-29",
-         1519990
+         1699990
         ],
         [
          "2026-06-30",
-         1519990
+         1699990
         ],
         [
          "2026-07-01",
-         1519990
+         1699990
         ],
         [
          "2026-07-02",
-         1519990
+         1699990
         ],
         [
          "2026-07-03",
-         1519990
+         1699990
         ],
         [
          "2026-07-04",
-         1519990
+         1699990
         ],
         [
          "2026-07-05",
-         1519990
+         1699990
         ],
         [
          "2026-07-06",
-         1519990
+         1699990
         ],
         [
          "2026-07-07",
-         1519990
+         1699990
         ],
         [
          "2026-07-08",
-         1649990
+         1699990
         ],
         [
          "2026-07-09",
-         1649990
+         1699990
         ],
         [
          "2026-07-10",
-         1649990
+         1699990
         ],
         [
          "2026-07-11",
-         1649990
+         1699990
         ],
         [
          "2026-07-12",
-         1649990
+         1699990
         ],
         [
          "2026-07-13",
-         1649990
+         1699990
         ],
         [
          "2026-07-14",
-         1649990
+         1699990
         ],
         [
          "2026-07-15",
-         1649990
+         1699990
         ],
         [
          "2026-07-16",
-         1649990
+         1699990
         ],
         [
          "2026-07-17",
-         1649990
+         1699990
         ],
         [
          "2026-07-18",
-         1649990
+         1699990
         ],
         [
          "2026-07-19",
-         1649990
+         1699990
         ],
         [
          "2026-07-20",
-         1649990
+         1699990
         ],
         [
          "2026-07-21",
@@ -978,303 +978,303 @@
         ],
         [
          "2026-07-22",
-         1669990
+         1699990
         ],
         [
          "2026-07-23",
-         1519990
+         1699990
         ],
         [
          "2026-07-24",
-         1519990
+         1699990
         ],
         [
          "2026-07-25",
-         1519990
+         1699990
         ],
         [
          "2026-07-26",
-         1519990
+         1699990
         ],
         [
          "2026-07-27",
-         1519990
+         1699990
         ],
         [
          "2026-07-28",
-         1519990
+         1699990
         ],
         [
          "2026-07-29",
-         1519990
+         1699990
         ],
         [
          "2026-07-30",
-         1519990
+         1679990
         ],
         [
          "2026-07-31",
-         1519990
+         1699990
         ],
         [
          "2026-08-01",
-         1519990
+         1699990
         ],
         [
          "2026-08-02",
-         1519990
+         1699990
         ],
         [
          "2026-08-03",
-         1519990
+         1699990
         ],
         [
          "2026-08-04",
-         1669990
+         1699990
         ],
         [
          "2026-08-05",
-         1669990
+         1699990
         ],
         [
          "2026-08-06",
-         1669990
+         1699990
         ],
         [
          "2026-08-07",
-         1669990
+         1734737
         ],
         [
          "2026-08-08",
-         1669990
+         1659990
         ],
         [
          "2026-08-09",
-         1669990
+         1659990
         ],
         [
          "2026-08-10",
-         1669990
+         1809990
         ],
         [
          "2026-08-11",
-         1669990
+         1735276
         ],
         [
          "2026-08-12",
-         1669990
+         1735276
         ],
         [
          "2026-08-13",
-         1669990
+         1699990
         ],
         [
          "2026-08-14",
-         1669990
+         1699990
         ],
         [
          "2026-08-15",
-         1669990
+         1699990
         ],
         [
          "2026-08-16",
-         1669990
+         1699990
         ],
         [
          "2026-08-17",
-         1669990
+         1699990
         ],
         [
          "2026-08-18",
-         1669990
+         1699990
         ],
         [
          "2026-08-19",
-         1669990
+         1699990
         ],
         [
          "2026-08-20",
-         1669990
+         1699990
         ],
         [
          "2026-08-21",
-         1669990
+         1699990
         ],
         [
          "2026-08-22",
-         1669990
+         1699990
         ],
         [
          "2026-08-23",
-         1669990
+         1699990
         ],
         [
          "2026-08-24",
-         1669990
+         1699990
         ],
         [
          "2026-08-25",
-         1669990
+         1699990
         ],
         [
          "2026-08-26",
-         1669990
+         1699990
         ],
         [
          "2026-08-27",
-         1669990
+         1699990
         ],
         [
          "2026-08-28",
-         1669990
+         1659990
         ],
         [
          "2026-08-29",
-         1669990
+         1699990
         ],
         [
          "2026-08-30",
-         1669990
+         1699990
         ],
         [
          "2026-08-31",
-         1669990
+         1699990
         ],
         [
          "2026-09-01",
-         1669990
+         1699990
         ],
         [
          "2026-09-02",
-         1669990
+         1699990
         ],
         [
          "2026-09-03",
-         1669990
+         1699990
         ],
         [
          "2026-09-04",
-         1669990
+         1469990
         ],
         [
          "2026-09-05",
-         1669990
+         1469990
         ],
         [
          "2026-09-06",
-         1669990
+         1469990
         ],
         [
          "2026-09-07",
-         1669990
+         1469990
         ],
         [
          "2026-09-08",
-         1669990
+         1469990
         ],
         [
          "2026-09-09",
-         1669990
+         1699990
         ],
         [
          "2026-09-10",
-         1669990
+         1699990
         ],
         [
          "2026-09-11",
-         1669990
+         1699990
         ],
         [
          "2026-09-12",
-         1669990
+         1659990
         ],
         [
          "2026-09-13",
-         1669990
+         1659990
         ],
         [
          "2026-09-14",
-         1669990
+         1659990
         ],
         [
          "2026-09-15",
-         1669990
+         1659990
         ],
         [
          "2026-09-16",
-         1669990
+         1659990
         ],
         [
          "2026-09-17",
-         1669990
+         1659990
         ],
         [
          "2026-09-18",
-         1669990
+         1659990
         ],
         [
          "2026-09-19",
-         1669990
+         1659990
         ],
         [
          "2026-09-20",
-         1669990
+         1659990
         ],
         [
          "2026-09-21",
-         1669990
+         1659990
         ],
         [
          "2026-09-22",
-         1669990
+         1659990
         ],
         [
          "2026-09-23",
-         1669990
+         1659990
         ],
         [
          "2026-09-24",
-         1669990
+         1659990
         ],
         [
          "2026-09-25",
-         1669990
+         1659990
         ],
         [
          "2026-09-26",
-         1669990
+         1659990
         ],
         [
          "2026-09-27",
-         1669990
+         1659990
         ],
         [
          "2026-09-28",
-         1669990
+         1659990
         ],
         [
          "2026-09-29",
-         1669990
+         1659990
         ],
         [
          "2026-09-30",
-         1669990
+         1659990
         ],
         [
          "2026-10-01",
-         1669990
+         1699990
         ],
         [
          "2026-10-02",
-         1669990
+         1699990
         ],
         [
          "2026-10-03",
-         1669990
+         1699990
         ],
         [
          "2026-10-04",
-         1669990
+         1699990
         ],
         [
          "2026-10-05",
@@ -1282,19 +1282,19 @@
         ],
         [
          "2026-10-06",
-         1599990
+         1549990
         ],
         [
          "2026-10-07",
-         1599990
+         1619990
         ],
         [
          "2026-10-08",
-         1599990
+         1619990
         ],
         [
          "2026-10-09",
-         1599990
+         1619990
         ],
         [
          "2026-10-10",
@@ -1306,203 +1306,203 @@
         ],
         [
          "2026-10-12",
-         1599990
+         1619990
         ],
         [
          "2026-10-13",
-         1599990
+         1699990
         ],
         [
          "2026-10-14",
-         1549990
+         1699990
         ],
         [
          "2026-10-15",
-         1549990
+         1699990
         ],
         [
          "2026-10-16",
-         1549990
+         1699990
         ],
         [
          "2026-10-17",
-         1549990
+         1699990
         ],
         [
          "2026-10-18",
-         1549990
+         1699990
         ],
         [
          "2026-10-19",
-         1549990
+         1699990
         ],
         [
          "2026-10-20",
-         1549990
+         1669990
         ],
         [
          "2026-10-21",
-         1549990
+         1669990
         ],
         [
          "2026-10-22",
-         1549990
+         1669990
         ],
         [
          "2026-10-23",
-         1549990
+         1669990
         ],
         [
          "2026-10-24",
-         1549990
+         1669990
         ],
         [
          "2026-10-25",
-         1549990
+         1669990
         ],
         [
          "2026-10-26",
-         1549990
+         1669990
         ],
         [
          "2026-10-27",
-         1549990
+         1649990
         ],
         [
          "2026-10-28",
-         1549990
+         1649990
         ],
         [
          "2026-10-29",
-         1549990
+         1649990
         ],
         [
          "2026-10-30",
-         1549990
+         1649990
         ],
         [
          "2026-10-31",
-         1549990
+         1649990
         ],
         [
          "2026-11-01",
-         1549990
+         1649990
         ],
         [
          "2026-11-02",
-         1549990
+         1649990
         ],
         [
          "2026-11-03",
-         1549990
+         1499990
         ],
         [
          "2026-11-04",
-         1519990
+         1499990
         ],
         [
          "2026-11-05",
-         1519990
+         1499990
         ],
         [
          "2026-11-06",
-         1519990
+         1499990
         ],
         [
          "2026-11-07",
-         1519990
+         1499990
         ],
         [
          "2026-11-08",
-         1519990
+         1499990
         ],
         [
          "2026-11-09",
-         1519990
+         1649990
         ],
         [
          "2026-11-10",
-         1549990
+         1649990
         ],
         [
          "2026-11-11",
-         1549990
+         1649990
         ],
         [
          "2026-11-12",
-         1549990
+         1649990
         ],
         [
          "2026-11-13",
-         1549990
+         1649990
         ],
         [
          "2026-11-14",
-         1549990
+         1649990
         ],
         [
          "2026-11-15",
-         1549990
+         1649990
         ],
         [
          "2026-11-16",
-         1549990
+         1649990
         ],
         [
          "2026-11-17",
-         1549990
+         1649990
         ],
         [
          "2026-11-18",
-         1549990
+         1649990
         ],
         [
          "2026-11-19",
-         1549990
+         1649990
         ],
         [
          "2026-11-20",
-         1549990
+         1649990
         ],
         [
          "2026-11-21",
-         1549990
+         1649990
         ],
         [
          "2026-11-22",
-         1549990
+         1649990
         ],
         [
          "2026-11-23",
-         1549990
+         1649990
         ],
         [
          "2026-11-24",
-         1549990
+         1649990
         ],
         [
          "2026-11-25",
-         1519990
+         1469990
         ],
         [
          "2026-11-26",
-         1519990
+         1469990
         ],
         [
          "2026-11-27",
-         1549990
+         1599990
         ],
         [
          "2026-11-28",
-         1549990
+         1599990
         ],
         [
          "2026-11-29",
-         1549990
+         1599990
         ],
         [
          "2026-11-30",
-         1549990
+         1599990
         ],
         [
          "2026-12-01",
@@ -1514,23 +1514,25 @@
         ],
         [
          "2026-12-03",
-         1599990
+         1469990
+        ],
+        [
+         "2026-12-04",
+         1469990
         ]
        ],
        "minimo": {
         "precio": 1322991,
         "fecha": "2026-12-01"
        },
-       "dias": 180,
+       "dias": 181,
        "tiendas": [
         "Apple Store",
         "Centrale",
         "Falabella",
-        "Hites",
         "Lider",
         "MacOnline",
         "Mercado Libre",
-        "PC Factory",
         "Ripley"
        ],
        "error": null
@@ -1548,10 +1550,6 @@
       "n_tiendas": 2,
       "historial": {
        "serie": [
-        [
-         "2026-06-07",
-         2027510
-        ],
         [
          "2026-06-08",
          2027510
@@ -2259,6 +2257,10 @@
         [
          "2026-12-03",
          1899990
+        ],
+        [
+         "2026-12-04",
+         1899990
         ]
        ],
        "minimo": {
@@ -2281,20 +2283,20 @@
     "apple_us": {
      "ok": false,
      "metodo": null,
-     "error": "descontinuado: la pagina responde (735006 bytes) pero ya no trae el catalogo de este modelo",
+     "error": "descontinuado: la pagina responde (734907 bytes) pero ya no trae el catalogo de este modelo",
      "url": "https://www.apple.com/shop/buy-iphone/iphone-17-pro"
     },
     "apple_cl": {
      "ok": false,
      "metodo": null,
-     "error": "descontinuado: la pagina responde (473441 bytes) pero ya no trae el catalogo de este modelo",
+     "error": "descontinuado: la pagina responde (473477 bytes) pero ya no trae el catalogo de este modelo",
      "url": "https://www.apple.com/cl/shop/buy-iphone/iphone-17-pro"
     },
     "solotodo": {
      "ok": true,
      "error": null,
      "url": "https://publicapi.solotodo.com/categories/6/browse/?search=iphone%2017%20pro%20max&ordering=offer_price_usd&page_size=60",
-     "n_descartados": 81
+     "n_descartados": 89
     }
    },
    "descartados": [
@@ -2304,33 +2306,8 @@
      "motivo": "no es iPhone 17 Pro Max"
     },
     {
-     "nombre": "Apple iPhone 15 Pro Max (256 GB / Blue Titanium)",
-     "precio": 774240,
-     "motivo": "no es iPhone 17 Pro Max"
-    },
-    {
-     "nombre": "Apple iPhone 15 Pro Max (256 GB / White Titanium)",
-     "precio": 849990,
-     "motivo": "no es iPhone 17 Pro Max"
-    },
-    {
-     "nombre": "Apple iPhone 15 Pro Max (256 GB / Natural Titanium)",
-     "precio": 849990,
-     "motivo": "no es iPhone 17 Pro Max"
-    },
-    {
-     "nombre": "Apple iPhone 15 Pro Max (512 GB / Blue Titanium)",
-     "precio": 899990,
-     "motivo": "no es iPhone 17 Pro Max"
-    },
-    {
      "nombre": "Apple iPhone 17 Pro Max (2 TB / Cosmic Orange)",
-     "precio": 1849990,
-     "motivo": "capacidad fuera del radar"
-    },
-    {
-     "nombre": "Apple iPhone 17 Pro Max (2 TB / Silver)",
-     "precio": 2579990,
+     "precio": 2449990,
      "motivo": "capacidad fuera del radar"
     },
     {
@@ -2339,10 +2316,9 @@
      "motivo": "capacidad fuera del radar"
     },
     {
-     "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
-     "precio": 129990,
-     "tienda": "Movistar One",
-     "motivo": "tienda vetada (movistar): no vende el equipo nuevo suelto"
+     "nombre": "Apple iPhone 17 Pro Max (2 TB / Silver)",
+     "precio": 2579990,
+     "motivo": "capacidad fuera del radar"
     },
     {
      "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
@@ -2359,6 +2335,36 @@
     {
      "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
      "precio": 129990,
+     "tienda": "Movistar One",
+     "motivo": "tienda vetada (movistar): no vende el equipo nuevo suelto"
+    },
+    {
+     "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
+     "precio": 129990,
+     "tienda": "Movistar One",
+     "motivo": "tienda vetada (movistar): no vende el equipo nuevo suelto"
+    },
+    {
+     "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
+     "precio": 149990,
+     "tienda": "Movistar One",
+     "motivo": "tienda vetada (movistar): no vende el equipo nuevo suelto"
+    },
+    {
+     "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
+     "precio": 149990,
+     "tienda": "Movistar One",
+     "motivo": "tienda vetada (movistar): no vende el equipo nuevo suelto"
+    },
+    {
+     "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
+     "precio": 149990,
+     "tienda": "Movistar One",
+     "motivo": "tienda vetada (movistar): no vende el equipo nuevo suelto"
+    },
+    {
+     "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
+     "precio": 149990,
      "tienda": "Movistar One",
      "motivo": "tienda vetada (movistar): no vende el equipo nuevo suelto"
     }
@@ -2372,13 +2378,17 @@
      "usa_apple": 1299,
      "chile_apple": 1699990,
      "chile_retail": {
-      "producto": "Apple iPhone 18 Pro Max (256 GB / Black) [MJXN4BE/A]",
-      "precio": 1359991,
-      "tienda": "Lider",
-      "url": "https://www.lider.cl/ip/iPhone-18-Pro-Max-256GB-Black/00019595140954",
-      "n_tiendas": 6,
+      "producto": "Apple iPhone 18 Pro Max (256 GB / Glacier) [MJXR4BE/A]",
+      "precio": 1499990,
+      "tienda": "Hites",
+      "url": "https://www.hites.com/iphone-18-pro-max-apple-5g-256-gb-celeste-982580001.html",
+      "n_tiendas": 9,
       "historial": {
        "serie": [
+        [
+         "2026-09-11",
+         1699990
+        ],
         [
          "2026-09-12",
          1679990
@@ -2409,11 +2419,11 @@
         ],
         [
          "2026-09-19",
-         1629817
+         1679990
         ],
         [
          "2026-09-20",
-         1629817
+         1679990
         ],
         [
          "2026-09-21",
@@ -2469,11 +2479,11 @@
         ],
         [
          "2026-10-04",
-         1665586
+         1679990
         ],
         [
          "2026-10-05",
-         1649990
+         1599990
         ],
         [
          "2026-10-06",
@@ -2481,55 +2491,55 @@
         ],
         [
          "2026-10-07",
-         1649990
+         1699990
         ],
         [
          "2026-10-08",
-         1649990
+         1699990
         ],
         [
          "2026-10-09",
-         1649990
+         1679990
         ],
         [
          "2026-10-10",
-         1679990
+         1699990
         ],
         [
          "2026-10-11",
-         1679990
+         1699990
         ],
         [
          "2026-10-12",
-         1679990
+         1699990
         ],
         [
          "2026-10-13",
-         1679990
+         1699990
         ],
         [
          "2026-10-14",
-         1679990
+         1699990
         ],
         [
          "2026-10-15",
-         1679990
+         1699990
         ],
         [
          "2026-10-16",
-         1665586
+         1679990
         ],
         [
          "2026-10-17",
-         1665586
+         1699990
         ],
         [
          "2026-10-18",
-         1665586
+         1699990
         ],
         [
          "2026-10-19",
-         1665586
+         1699990
         ],
         [
          "2026-10-20",
@@ -2545,15 +2555,15 @@
         ],
         [
          "2026-10-23",
-         1649990
+         1659990
         ],
         [
          "2026-10-24",
-         1649990
+         1659990
         ],
         [
          "2026-10-25",
-         1649990
+         1659990
         ],
         [
          "2026-10-26",
@@ -2565,67 +2575,67 @@
         ],
         [
          "2026-10-28",
-         1649990
+         1659990
         ],
         [
          "2026-10-29",
-         1649990
+         1659990
         ],
         [
          "2026-10-30",
-         1649990
+         1659990
         ],
         [
          "2026-10-31",
-         1649990
+         1659990
         ],
         [
          "2026-11-01",
-         1649990
+         1659990
         ],
         [
          "2026-11-02",
-         1649990
+         1659990
         ],
         [
          "2026-11-03",
-         1649990
+         1659990
         ],
         [
          "2026-11-04",
-         1649990
+         1665586
         ],
         [
          "2026-11-05",
-         1649990
+         1665586
         ],
         [
          "2026-11-06",
-         1649990
+         1665586
         ],
         [
          "2026-11-07",
-         1649990
+         1665586
         ],
         [
          "2026-11-08",
-         1649990
+         1665586
         ],
         [
          "2026-11-09",
-         1649990
+         1659990
         ],
         [
          "2026-11-10",
-         1649990
+         1659990
         ],
         [
          "2026-11-11",
-         1649990
+         1659990
         ],
         [
          "2026-11-12",
-         1484991
+         1659990
         ],
         [
          "2026-11-13",
@@ -2685,7 +2695,7 @@
         ],
         [
          "2026-11-27",
-         1359991
+         1466991
         ],
         [
          "2026-11-28",
@@ -2693,11 +2703,11 @@
         ],
         [
          "2026-11-29",
-         1549990
+         1499990
         ],
         [
          "2026-11-30",
-         1359991
+         1499990
         ],
         [
          "2026-12-01",
@@ -2709,18 +2719,23 @@
         ],
         [
          "2026-12-03",
-         1549990
+         1499990
+        ],
+        [
+         "2026-12-04",
+         1499990
         ]
        ],
        "minimo": {
         "precio": 1359991,
-        "fecha": "2026-11-27"
+        "fecha": "2026-11-28"
        },
-       "dias": 83,
+       "dias": 85,
        "tiendas": [
         "ABC",
         "Apple Store",
         "Falabella",
+        "Hites",
         "Lider",
         "MacOnline",
         "Mercado Libre",
@@ -3074,13 +3089,17 @@
         [
          "2026-12-03",
          1849990
+        ],
+        [
+         "2026-12-04",
+         1849990
         ]
        ],
        "minimo": {
         "precio": 1849990,
         "fecha": "2026-11-26"
        },
-       "dias": 83,
+       "dias": 84,
        "tiendas": [
         "Apple Store",
         "Falabella",
@@ -3097,11 +3116,11 @@
      "usa_apple": 1899,
      "chile_apple": 2479990,
      "chile_retail": {
-      "producto": "Apple iPhone 18 Pro Max (1 TB / Black) [MJXX4BE/A]",
+      "producto": "Apple iPhone 18 Pro Max (1 TB / Burgundy) [MJY04BE/A]",
       "precio": 2399990,
       "tienda": "Falabella",
-      "url": "https://www.falabella.com/falabella-cl/product/17776877/iphone-18-pro-max-256gb-burgundy/17776883",
-      "n_tiendas": 3,
+      "url": "https://www.falabella.com/falabella-cl/product/17776877/iphone-18-pro-max-256gb-burgundy/17776885",
+      "n_tiendas": 4,
       "historial": {
        "serie": [
         [
@@ -3418,11 +3437,11 @@
         ],
         [
          "2026-11-30",
-         2449990
+         2399990
         ],
         [
          "2026-12-01",
-         2449990
+         2399990
         ],
         [
          "2026-12-02",
@@ -3431,13 +3450,17 @@
         [
          "2026-12-03",
          2399990
+        ],
+        [
+         "2026-12-04",
+         2399990
         ]
        ],
        "minimo": {
         "precio": 2399990,
-        "fecha": "2026-12-02"
+        "fecha": "2026-11-30"
        },
-       "dias": 82,
+       "dias": 83,
        "tiendas": [
         "Apple Store",
         "Falabella",
@@ -3466,7 +3489,7 @@
      "ok": true,
      "error": null,
      "url": "https://publicapi.solotodo.com/categories/6/browse/?search=iphone%2018%20pro%20max&ordering=offer_price_usd&page_size=60",
-     "n_descartados": 76
+     "n_descartados": 75
     }
    },
    "descartados": [
@@ -3482,52 +3505,52 @@
     },
     {
      "nombre": "Apple iPhone 16 Pro Max (256 GB / Natural Titanium)",
-     "precio": 949990,
+     "precio": 959490,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
      "nombre": "Apple iPhone 16 Pro Max (256 GB / White Titanium)",
-     "precio": 949990,
-     "motivo": "no es iPhone 18 Pro Max"
-    },
-    {
-     "nombre": "Apple iPhone 16 Pro Max (512 GB / Natural Titanium)",
-     "precio": 999990,
-     "motivo": "no es iPhone 18 Pro Max"
-    },
-    {
-     "nombre": "Apple iPhone 16 Pro Max (512 GB / White Titanium)",
-     "precio": 999990,
-     "motivo": "no es iPhone 18 Pro Max"
-    },
-    {
-     "nombre": "Apple iPhone 16 Pro Max (512 GB / Black Titanium)",
-     "precio": 999990,
+     "precio": 1019990,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
      "nombre": "Apple iPhone 16 Pro Max (512 GB / Desert Titanium)",
-     "precio": 999990,
+     "precio": 1078240,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
-     "nombre": "Apple iPhone 16 Pro Max (1 TB / White Titanium)",
-     "precio": 1299990,
+     "nombre": "Apple iPhone 16 Pro Max (512 GB / Natural Titanium)",
+     "precio": 1135240,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
-     "nombre": "Apple iPhone 16 Pro Max (1 TB / Desert Titanium)",
-     "precio": 1299990,
+     "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
+     "precio": 1135240,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
-     "nombre": "Apple iPhone 16 Pro Max (1 TB / Black Titanium)",
-     "precio": 1299990,
+     "nombre": "Apple iPhone 17 Pro Max (256 GB / Deep Blue)",
+     "precio": 1249990,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
-     "nombre": "Apple iPhone 16 Pro Max (1 TB / Natural Titanium)",
-     "precio": 1299990,
+     "nombre": "Apple iPhone 17 Pro Max (256 GB / Silver)",
+     "precio": 1249990,
+     "motivo": "no es iPhone 18 Pro Max"
+    },
+    {
+     "nombre": "Apple iPhone 17 Pro Max (512 GB / Cosmic Orange)",
+     "precio": 1443990,
+     "motivo": "no es iPhone 18 Pro Max"
+    },
+    {
+     "nombre": "Apple iPhone 17 Pro Max (512 GB / Deep Blue)",
+     "precio": 1519990,
+     "motivo": "no es iPhone 18 Pro Max"
+    },
+    {
+     "nombre": "Apple iPhone 17 Pro Max (512 GB / Silver)",
+     "precio": 1599990,
      "motivo": "no es iPhone 18 Pro Max"
     }
    ]
