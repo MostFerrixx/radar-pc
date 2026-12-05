@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-04",
- "generado_utc": "2026-12-04T16:01:57+00:00",
+ "fecha": "2026-12-05",
+ "generado_utc": "2026-12-05T16:25:49+00:00",
  "para": "Radar iPhone: conviene comprarlo aca o alla",
  "sales_tax_supuesto": 0.07,
  "sales_tax_nota": "Florida, el estado donde suele comprar. Es un supuesto fijo, no un dato consultado.",
@@ -27,19 +27,15 @@
      "chile_apple": null,
      "chile_retail": {
       "producto": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
-      "precio": 1241991,
+      "precio": 1349990,
       "tienda": "Lider",
       "url": "https://www.lider.cl/ip/iPhone-17-Pro-Max-5G-256GB-Naranja/00019595063892",
-      "n_tiendas": 5,
+      "n_tiendas": 4,
       "historial": {
        "serie": [
         [
-         "2026-06-07",
-         1369990
-        ],
-        [
          "2026-06-08",
-         1329990
+         1369990
         ],
         [
          "2026-06-09",
@@ -756,6 +752,10 @@
         [
          "2026-12-04",
          1241991
+        ],
+        [
+         "2026-12-05",
+         1349990
         ]
        ],
        "minimo": {
@@ -767,7 +767,6 @@
         "ABC",
         "Apple Store",
         "Centrale",
-        "Digitek",
         "Electronica Budini",
         "Falabella",
         "Hites",
@@ -796,10 +795,6 @@
       "n_tiendas": 3,
       "historial": {
        "serie": [
-        [
-         "2026-06-07",
-         1699990
-        ],
         [
          "2026-06-08",
          1699990
@@ -1519,6 +1514,10 @@
         [
          "2026-12-04",
          1469990
+        ],
+        [
+         "2026-12-05",
+         1469990
         ]
        ],
        "minimo": {
@@ -1550,10 +1549,6 @@
       "n_tiendas": 2,
       "historial": {
        "serie": [
-        [
-         "2026-06-08",
-         2027510
-        ],
         [
          "2026-06-09",
          2027510
@@ -2261,6 +2256,10 @@
         [
          "2026-12-04",
          1899990
+        ],
+        [
+         "2026-12-05",
+         1899990
         ]
        ],
        "minimo": {
@@ -2283,26 +2282,36 @@
     "apple_us": {
      "ok": false,
      "metodo": null,
-     "error": "descontinuado: la pagina responde (734907 bytes) pero ya no trae el catalogo de este modelo",
+     "error": "descontinuado: la pagina responde (735161 bytes) pero ya no trae el catalogo de este modelo",
      "url": "https://www.apple.com/shop/buy-iphone/iphone-17-pro"
     },
     "apple_cl": {
      "ok": false,
      "metodo": null,
-     "error": "descontinuado: la pagina responde (473477 bytes) pero ya no trae el catalogo de este modelo",
+     "error": "descontinuado: la pagina responde (475179 bytes) pero ya no trae el catalogo de este modelo",
      "url": "https://www.apple.com/cl/shop/buy-iphone/iphone-17-pro"
     },
     "solotodo": {
      "ok": true,
      "error": null,
      "url": "https://publicapi.solotodo.com/categories/6/browse/?search=iphone%2017%20pro%20max&ordering=offer_price_usd&page_size=60",
-     "n_descartados": 89
+     "n_descartados": 79
     }
    },
    "descartados": [
     {
-     "nombre": "Apple iPhone 15 Pro Max (256 GB / Black Titanium)",
+     "nombre": "Apple iPhone 15 Pro Max (256 GB / Blue Titanium)",
      "precio": 698240,
+     "motivo": "no es iPhone 17 Pro Max"
+    },
+    {
+     "nombre": "Apple iPhone 15 Pro Max (256 GB / White Titanium)",
+     "precio": 849990,
+     "motivo": "no es iPhone 17 Pro Max"
+    },
+    {
+     "nombre": "Apple iPhone 15 Pro Max (256 GB / Natural Titanium)",
+     "precio": 849990,
      "motivo": "no es iPhone 17 Pro Max"
     },
     {
@@ -2341,18 +2350,6 @@
     {
      "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
      "precio": 129990,
-     "tienda": "Movistar One",
-     "motivo": "tienda vetada (movistar): no vende el equipo nuevo suelto"
-    },
-    {
-     "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
-     "precio": 149990,
-     "tienda": "Movistar One",
-     "motivo": "tienda vetada (movistar): no vende el equipo nuevo suelto"
-    },
-    {
-     "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
-     "precio": 149990,
      "tienda": "Movistar One",
      "motivo": "tienda vetada (movistar): no vende el equipo nuevo suelto"
     },
@@ -2724,13 +2721,17 @@
         [
          "2026-12-04",
          1499990
+        ],
+        [
+         "2026-12-05",
+         1499990
         ]
        ],
        "minimo": {
         "precio": 1359991,
         "fecha": "2026-11-28"
        },
-       "dias": 85,
+       "dias": 86,
        "tiendas": [
         "ABC",
         "Apple Store",
@@ -3093,13 +3094,17 @@
         [
          "2026-12-04",
          1849990
+        ],
+        [
+         "2026-12-05",
+         1849990
         ]
        ],
        "minimo": {
         "precio": 1849990,
         "fecha": "2026-11-26"
        },
-       "dias": 84,
+       "dias": 85,
        "tiendas": [
         "Apple Store",
         "Falabella",
@@ -3116,11 +3121,11 @@
      "usa_apple": 1899,
      "chile_apple": 2479990,
      "chile_retail": {
-      "producto": "Apple iPhone 18 Pro Max (1 TB / Burgundy) [MJY04BE/A]",
+      "producto": "Apple iPhone 18 Pro Max (1 TB / Black) [MJXX4BE/A]",
       "precio": 2399990,
       "tienda": "Falabella",
-      "url": "https://www.falabella.com/falabella-cl/product/17776877/iphone-18-pro-max-256gb-burgundy/17776885",
-      "n_tiendas": 4,
+      "url": "https://www.falabella.com/falabella-cl/product/17776877/iphone-18-pro-max-256gb-burgundy/17776883",
+      "n_tiendas": 3,
       "historial": {
        "serie": [
         [
@@ -3437,11 +3442,11 @@
         ],
         [
          "2026-11-30",
-         2399990
+         2449990
         ],
         [
          "2026-12-01",
-         2399990
+         2449990
         ],
         [
          "2026-12-02",
@@ -3454,13 +3459,17 @@
         [
          "2026-12-04",
          2399990
+        ],
+        [
+         "2026-12-05",
+         2399990
         ]
        ],
        "minimo": {
         "precio": 2399990,
-        "fecha": "2026-11-30"
+        "fecha": "2026-12-02"
        },
-       "dias": 83,
+       "dias": 84,
        "tiendas": [
         "Apple Store",
         "Falabella",
@@ -3489,7 +3498,7 @@
      "ok": true,
      "error": null,
      "url": "https://publicapi.solotodo.com/categories/6/browse/?search=iphone%2018%20pro%20max&ordering=offer_price_usd&page_size=60",
-     "n_descartados": 75
+     "n_descartados": 83
     }
    },
    "descartados": [
@@ -3505,52 +3514,52 @@
     },
     {
      "nombre": "Apple iPhone 16 Pro Max (256 GB / Natural Titanium)",
-     "precio": 959490,
+     "precio": 949990,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
      "nombre": "Apple iPhone 16 Pro Max (256 GB / White Titanium)",
-     "precio": 1019990,
-     "motivo": "no es iPhone 18 Pro Max"
-    },
-    {
-     "nombre": "Apple iPhone 16 Pro Max (512 GB / Desert Titanium)",
-     "precio": 1078240,
+     "precio": 949990,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
      "nombre": "Apple iPhone 16 Pro Max (512 GB / Natural Titanium)",
-     "precio": 1135240,
+     "precio": 999990,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
-     "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
-     "precio": 1135240,
+     "nombre": "Apple iPhone 16 Pro Max (512 GB / White Titanium)",
+     "precio": 999990,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
-     "nombre": "Apple iPhone 17 Pro Max (256 GB / Deep Blue)",
-     "precio": 1249990,
+     "nombre": "Apple iPhone 16 Pro Max (512 GB / Black Titanium)",
+     "precio": 999990,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
-     "nombre": "Apple iPhone 17 Pro Max (256 GB / Silver)",
-     "precio": 1249990,
+     "nombre": "Apple iPhone 16 Pro Max (512 GB / Desert Titanium)",
+     "precio": 999990,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
-     "nombre": "Apple iPhone 17 Pro Max (512 GB / Cosmic Orange)",
-     "precio": 1443990,
+     "nombre": "Apple iPhone 16 Pro Max (1 TB / White Titanium)",
+     "precio": 1299990,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
-     "nombre": "Apple iPhone 17 Pro Max (512 GB / Deep Blue)",
-     "precio": 1519990,
+     "nombre": "Apple iPhone 16 Pro Max (1 TB / Desert Titanium)",
+     "precio": 1299990,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
-     "nombre": "Apple iPhone 17 Pro Max (512 GB / Silver)",
-     "precio": 1599990,
+     "nombre": "Apple iPhone 16 Pro Max (1 TB / Black Titanium)",
+     "precio": 1299990,
+     "motivo": "no es iPhone 18 Pro Max"
+    },
+    {
+     "nombre": "Apple iPhone 16 Pro Max (1 TB / Natural Titanium)",
+     "precio": 1299990,
      "motivo": "no es iPhone 18 Pro Max"
     }
    ]
