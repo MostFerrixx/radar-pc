@@ -1,0 +1,134 @@
+{
+ "fecha": "2026-12-06",
+ "generado_utc": "2026-12-06T16:26:29+00:00",
+ "para": "tarea semanal 'Radar PS5 Jailbreak (13.40)' de Claude",
+ "linea_base": {
+  "firmware_del_usuario": "13.40",
+  "ultimo_firmware_conocido": "13.60 (24-jul-2026)",
+  "kernel_publico_hasta": "12.40 / 12.70 (P2JB parchado en 13.00)",
+  "userland_que_sirve_en_13_40": [
+   "LuaC0re",
+   "Y2JB",
+   "WebKit/Slopkit",
+   "BD-JB5 (hasta 13.42)"
+  ]
+ },
+ "fuentes_ok": 2,
+ "fuentes_total": 2,
+ "hay_cambios": true,
+ "fuentes": {
+  "github": {
+   "titulo": "GitHub - repos y releases del scene PS5",
+   "ver_en": "https://github.com/Gezine",
+   "ok": true,
+   "partes_ok": [
+    "users/Gezine/repos?per_page=100&sort=pushed",
+    "users/EchoStretch/repos?per_page=100&sort=pushed",
+    "repos/Gezine/Y2JB/releases?per_page=10",
+    "repos/Gezine/BD-JB5/releases?per_page=10",
+    "repos/matem6/P2JB-Y2JB-Porting/releases?per_page=10",
+    "search/repositories?q=ps5+%28exploit+OR+kernel+OR+jailbreak%29&sort=updated&order=desc&per_page=50"
+   ],
+   "primera_vez": false,
+   "lineas": 155,
+   "cambio": true,
+   "lineas_nuevas": [
+    "repo Bobas81/Dashboard-F1-2025 | Dashboard F1 2025 PS5",
+    "repo CarlosNacher/ps5-tracker | WebAPP to follow prices of PS5 and send alerts to Telegram",
+    "repo FatBrother1/gamesub4deck | GTA6 实时字幕 HUD（PeaSyo 串流 / Steam Deck）：本地音频指纹识别 + CDP 注入，无游戏改动",
+    "repo Gabaniasty/sidesave | GTA 6 Unlocks: edit your GTA VI story save on PS5 or PS5 Pro from a Windows PC. No jailbreak, one-click installer, only a spare save is touched. Free and open source (GPL-3.0), based on Save Garage by",
+    "repo J0811/ps5-manager-on-openwrt | ",
+    "repo Kernelkatio/ps5-webkitt-1422 | ",
+    "repo Mhkyy/AmericasGame-PS5-to-PC-Save-Converter | ",
+    "repo Mohamedgawad1/PS5-COMPLETION-PLATFORM | COMPLETION PROGRESS ",
+    "repo Mohamedgawad1/ps5-dashboard | ",
+    "repo Naivelk/ps5Plus | ",
+    "repo Oliv3rmoon/Datura | N° 07 · Datura 2.0: Moonbeam · Moonlight 4K/120 FPS PC-to-PS5 game streaming client (built on BlackBearReloaded's ProsperoLight). A Nightshade app.",
+    "repo Oliv3rmoon/Dulcamara | N° 02 · Dulcamara 3.0: Nocturne · 17-engine RPG, visual novel, interactive fiction & Infinity Engine hub for PS5 homebrew. A Nightshade app.",
+    "repo Oliv3rmoon/Mandrake | N° 06 · Mandrake 2.0: Sovereign · PS1 emulator for PS5 (SwanStation & Beetle PSX, built on darkxex's SwanStationPS5). A Nightshade app.",
+    "repo Oliv3rmoon/Petunia | N° 08 · Petunia 1.0: Resonance · Native PS5 internet radio client powered by Radio Browser (built on ProsperoRadio by BlackBearReloaded & bornaradusin). A Nightshade app.",
+    "repo Oliv3rmoon/Physalis | N° 05 · Physalis 2.0: Lantern · Native PS5 IPTV, MPEG-2 & Plex client (built on ProsperoTV by BlackBearReloaded & ThatGuyKalvin). A Nightshade app.",
+    "repo Oliv3rmoon/Solanum | N° 04 · Solanum 1.0: Herbarium · Open-source PS5 homebrew store for 155 SHA-256-pinned apps and the Project Quicksilver Nightshade family.",
+    "repo OpenCloudGaming/OpenNOW-PS5 | Experimental native PS5 GeForce NOW client: a working, console-tested prototype with hardware decoding and GPU presentation.",
+    "repo SomeoneIsWorking/astrobot-decomp | Astro Bot (PS5) reverse engineering: symbol map, notes and tools",
+    "repo TarrasqueOfTyr/novenc | Lightweight one-shot PS5 payload to disable continuous background gameplay recording",
+    "repo airkingbr/ps5-payloads | Custom PS5 payloads repository (kstuff-ng)",
+    "repo barquillo/payload-repo | repository for payload manager ps5 ",
+    "repo bawertl/bawertL-Zelda-OoTR-PS5-Cheat-Menu | Custom in-game cheat menu for Zelda Ocarina of Time Remake on PS5 – Longshot Oberon.",
+    "repo cobanov/PS5LM | llama.cpp on a jailbroken PS5: run any GGUF model natively on the console, starting with Qwen 3.8",
+    "repo faospark/RomSagaMinstrelTweaks | BepInEx 6 mod for Romancing SaGa: Minstrel Song Remastered to display PlayStation (PS4/PS5), Nintendo Switch, or Xbox button prompts",
+    "repo forpix/hdr-tv-peak-nits-reference | Open JSON/CSV dataset of 74 gaming TV & monitor 10% HDR peak brightness nits, HGiG paths, PS5 0-31 PQ clicks, Switch 2 (21.0.0+), GTA 6 & RTX HDR formulas — powering hdrcalibrator.com",
+    "repo gowithme-club/ps5-playtime-tracker | PS5 playtime and trophy tracker for jailbroken consoles: hours played, sessions and trophies in PS5 and PS4 games, synced to your gowithme.club profile. No PSN required.",
+    "repo laurengnagle/ec422_ps5_Nagle | ",
+    "repo manoma080/fallout2-ce-ps5 | Native PlayStation 5 homebrew port of Fallout 2 Community Edition",
+    "repo o1298098/remote-play | browser-based remote play for Playstation",
+    "repo samrtauet-sketch/pc-gaming-evolutif | Configurateur PC gaming AM4 vs PS5",
+    "repo scarletnx/xspe | Meta-recompiler in CLISP",
+    "repo sportback57k/Nexus-Mod-Menu | Nexus Mod Menu : éditeur de sauvegardes GTA VI (PS5) pour Mac et Windows — téléchargements",
+    "repo thaunknownartist/ps5-1300-holy-grail | Just a simple guide to help make life easier",
+    "repo thevrus/couchjet | Free, open-source PS5 and PS4 Remote Play client for Mac, iPad, Android and Android TV. Written in Rust. Frame generation turns 30 fps games into 60.",
+    "repo xFederiko11/gta-6 | GTA 6 Italia | Guide e tutorial, trofei PS5, platino, trucchi, segreti, collezionabili, missioni e aggiornamenti su Grand Theft Auto VI."
+   ],
+   "lineas_quitadas": [
+    "repo BugTracker-BH/ProjectEclipse---PS5-build | ",
+    "repo Dang3rZone/Haul | See every game on every drive of your jailbroken PS5 and move them safely between internal storage, M.2 and USB",
+    "repo Darkatek7/PS5SD | stable-diffusion.cpp on the PS5 GPU — native title with ggml-vulkan on RADV, image API, web UI and TV dashboard",
+    "repo Darkatek7/ProsperoSunshine | Native Sunshine-compatible Moonlight game-stream host for the PS5",
+    "repo DemonBeater97/CAO | Competitive Audio Optimizer – besser hören in Shootern. Sound & Grafik für PC, PS5 und Xbox.",
+    "repo Djlover007/Fox-PS5 | ",
+    "repo RDX-Sci01/PLDMGR_JSON | Custom Payload Repositories for PS5 Payload Manager",
+    "repo Ridagames/PS-PKG-FREEDOM-HUB | A cross-platform GUI tool to join split PlayStation PKG files (PS3, PS4, PS5) with SHA-256 integrity verification.",
+    "repo TimTini/Veyra-NRVideo | Windows video enhancement and PS5 capture. Reviewed source edition based on Likely7 Veyra 2.2.1.",
+    "repo Vov4k957/ps5-telegram-monitor | ps5-telegram-monitor",
+    "repo WeebaGames/gta6-dublagem-ptbr | Dublagem do jogo GTA 6 para português Brasil PS5.",
+    "repo XavyProd-Git/pkg-mutant-shop | A homebrew package manager and store front-end for a jailbroken PlayStation 5 and PlayStation 4 - from the console, a PC, or your phone.",
+    "repo andriygriniava-commits/PS5DubApp | ",
+    "repo brunoserra123/controle-ps5-slim | Site simples para controlar pagamentos mensais e comprovantes do PS5 Slim",
+    "repo chiyehwu/checking-ps5 | PS5 Slim / PS5 Pro / PS5 GTA6 DualSense 跨平台庫存與價格監控機器人",
+    "repo chuanzhuo/w | 专业手柄/主机修复与改装 Switch PS5 Xbox SteamDeck 电玩掌机 电玩设备 改装 维修 保养 w.carlzeng.com",
+    "repo darkxex/ps5-homebrew-catalog | https://discord.gg/Drx8tsqq3B - https://ProsperoStore.net",
+    "repo dhverso/star-ocean-5-ps4-ptbr | Tradução PT-BR de fã do Star Ocean: Integrity and Faithlessness (recompilação PS4RT no PC, e PS4/PS5 versão europeia CUSA03219). Patch xdelta com instalador para Windows e Linux.",
+    "repo earthonion/garlic-worker | Help decrypt, encrypt, and resign PS4/PS5 saves",
+    "repo elcalabazo2003-hub/TiendaPS5Pasto | Venta de Ps5 en la ciudad de Pasto-Nariño-Colombia",
+    "repo erri10/ps5 | Looking for a ps5",
+    "repo felixhilck/ps5-monitor | ",
+    "repo geodox/ps5-discord-ng | Native Discord enabler for Jailbroken PS5s",
+    "repo ilyasturki/universe | A Linux game launcher you drive with a controller. Steam, GOG, Epic, itch.io and emulators in one library, styled like a PS5 or a Switch 2.",
+    "repo leetlamer/PStube | PStube v.1.1.0 brings ad-free YouTube to the PS5 home screen with 4K HDR10 video, synced YouTube watch history, comments and TV remote controls. Requires a compatible homebrew-enabled PS5 and native a",
+    "repo leolobato/playden-ps5 | Play your Steam library's Windows games on a jailbroken PS5.",
+    "repo lvndry/ps5-firmware-pin | Keep a jailbroken PS5 on the firmware you want. Stop forced updates from wiping your jailbreak. Tested on 13.60 (Relapse).",
+    "repo niakw/nanoFIREWALL-Encore | nanoFirewall Encore — Native firewall for jailbroken PlayStation 5 (PS5, FW 13.60): IPv4/IPv6 IPFW filtering, Internet isolation, allowlists, blocklists, route protection & nanoDNS support.",
+    "repo rotlform/Grand-Theft-Auto-6-PS5-editor-by-Malik | A simple to use editor made for Grand Theft Auto 6 story saves for Ps5 consoles",
+    "repo sharpemu/sharpemu | An experimental PlayStation 5 emulator for Windows and Linux"
+   ],
+   "menciones_13x_o_superior": [
+    "repo EchoStretch/BD-JB-Relapse | BD-JB Relapse for 13.42 and below by zecoxao, EchoStretch and Claude",
+    "repo niakw/ProsperoEden-Encore | ProsperoEden Encore experimental Switch 1 + 2 (NS1/NS2) emulator PS5 FW 13.60 Audited Eden Vulkan/OpenGL, per-core JIT, FSR, DualSense TV-first UI, 31 languages, multiplayer lobby, per-game profiles, "
+   ],
+   "candidatos_kernel_13x": [
+    "repo EchoStretch/BD-JB-Relapse | BD-JB Relapse for 13.42 and below by zecoxao, EchoStretch and Claude"
+   ],
+   "pista_firmware_kernel_mas_alto": {
+    "firmware": "4.51",
+    "linea": "repo EchoStretch/PS5-IPV6-Kernel-Exploit | An experimental webkit-based kernel exploit (Arb. R/W) for the PS5 on <= 4.51FW"
+   }
+  },
+  "wololo": {
+   "titulo": "Wololo - PS5 Jailbreak and Custom Firmware",
+   "ver_en": "https://wololo.net/ps5-jailbreak-and-custom-firmware/",
+   "ok": true,
+   "url_usada": "https://wololo.net/ps5-jailbreak-and-custom-firmware/",
+   "primera_vez": false,
+   "lineas": 323,
+   "cambio": false,
+   "lineas_nuevas": [],
+   "lineas_quitadas": [],
+   "menciones_13x_o_superior": [],
+   "candidatos_kernel_13x": [],
+   "pista_firmware_kernel_mas_alto": {
+    "firmware": "7.61",
+    "linea": "For PS5 Firmware up to 7.61 (23.01-07.61.00) , the (usermode only) bd-jb exploit works and allows some limited native execution. That exploit isn’t a Kernel exploit and doesn’t constitute a Jailbreak, but lets you run some native code on the PS5. Details here ."
+   }
+  }
+ }
+}
