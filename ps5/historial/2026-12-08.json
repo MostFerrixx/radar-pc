@@ -1,0 +1,137 @@
+{
+ "fecha": "2026-12-08",
+ "generado_utc": "2026-12-08T19:35:54+00:00",
+ "para": "tarea semanal 'Radar PS5 Jailbreak (13.40)' de Claude",
+ "linea_base": {
+  "firmware_del_usuario": "13.40",
+  "ultimo_firmware_conocido": "13.60 (24-jul-2026)",
+  "kernel_publico_hasta": "12.40 / 12.70 (P2JB parchado en 13.00)",
+  "userland_que_sirve_en_13_40": [
+   "LuaC0re",
+   "Y2JB",
+   "WebKit/Slopkit",
+   "BD-JB5 (hasta 13.42)"
+  ]
+ },
+ "fuentes_ok": 2,
+ "fuentes_total": 2,
+ "hay_cambios": true,
+ "fuentes": {
+  "github": {
+   "titulo": "GitHub - repos y releases del scene PS5",
+   "ver_en": "https://github.com/Gezine",
+   "ok": true,
+   "partes_ok": [
+    "users/Gezine/repos?per_page=100&sort=pushed",
+    "users/EchoStretch/repos?per_page=100&sort=pushed",
+    "repos/Gezine/Y2JB/releases?per_page=10",
+    "repos/Gezine/BD-JB5/releases?per_page=10",
+    "repos/matem6/P2JB-Y2JB-Porting/releases?per_page=10",
+    "search/repositories?q=ps5+%28exploit+OR+kernel+OR+jailbreak%29&sort=updated&order=desc&per_page=50"
+   ],
+   "primera_vez": false,
+   "lineas": 155,
+   "cambio": true,
+   "lineas_nuevas": [
+    "repo Bobic1983/nhl27-savegame-editor | Windows editor for NHL 27 Franchise Mode saves (PC version, PS5 saves too). Use at your own risk.",
+    "repo BugTracker-BH/ProjectEclipse-PS5-iOS | ",
+    "repo ChronoRixun/show26-pc | MLB The Show 26 on PC, with a local stand-in for the online card mode. Bring your own game. ",
+    "repo DiegoAmaxmandro/ps5-stock-alert | Automated PS5 stock monitoring",
+    "repo Edigax/relapse-host-autoload | PS5 relapse exploit host (FW 7.00–13.60). One button: jailbreak + PS5 WebKit Autoloader auto-installer, then nothing else.",
+    "repo HermesSub/hermessub.github.io | App dịch game PS5 (không cần hack), PC, macOS & Smart TV thời gian thực. Phụ đề chuẩn xưng hô nhân vật và lồng tiếng AI đa giọng đọc. Miễn phí 100%.",
+    "repo Nadhir-BM/DualStream | 🎮 Play your PS5 and PS4 on Mac — Native macOS Remote Play client (Swift/SwiftUI), optimized for Apple Silicon.",
+    "repo Naivelk/ps5Plus | ",
+    "repo Planetaalternator/PS5-GTAVI-Emulation | An experimental PlayStation 5 emulation project focused on exploring the possibility of running Grand Theft Auto VI on Windows-based PCs.",
+    "repo Sebii1998/Console-FrameGen | Play 30 FPS console games at 60, 90 or 120+ FPS on Windows. Connect a Nintendo Switch, Switch 2, Xbox or PS5 via HDMI capture, Xbox streaming or PS5 Remote Play. Built on Veyra with frame generation, ",
+    "repo Zubastic/PS5-Sync-Clock | Payload for sync time with NTP support",
+    "repo aldoleonard/paddock | Platform booking unit konsol gaming lounge (PS4/PS5/VIP), live floor-plan interaktif, kasir POS, open-tab F&B, saldo paket jam, dan mini-turnamen bracket otomatis.",
+    "repo alexmoncho/PS5Find | ",
+    "repo alyelshaeb/ps5-qnb-hybrid-monitor | 24/7 Hybrid PS5 Slim Disc 1TB & QNB Egypt Triple Zero Monitor (Antigravity + GitHub Actions)",
+    "repo astkxfour/magpie-catalog | Hand-picked list of PS5 payloads with descriptions and categories, refreshed every 6 hours. Used by Magpie.",
+    "repo avoidik/ps5-payloads | ",
+    "repo boykopovar/AnyPS5 | Tool for automatic PS5 executables porting to Linux and Windows",
+    "repo codevski/aur-ps5upload-bin | AUR package for PS5Upload (ps5upload-bin), auto-updated from upstream releases",
+    "repo devXpro/homie-ps5 | Homie plugin: control a PlayStation 5 over Remote Play (wake, rest mode, buttons, typing, launch, screenshots)",
+    "repo dsancalm/ps5-force-120hz | Payload ELF independiente para PS5 (jailbreak) que solo fuerza 120Hz en juegos. Fork reducido de ps-patch-system (Apache-2.0).",
+    "repo gokatku/0x80a40401 | Ошибка Xbox 0x80a40401: живой статус публичных DNS из Москвы, скрипты проверки перехвата UDP/53 и IPv6, реестр провайдеров РФ.",
+    "repo jstrdev/ps5directo | Gestor de archivos para PS5 con jailbreak: descarga, convierte y envía en un solo paso. Biblioteca, copias de seguridad y diagnóstico. / File manager for jailbroken PS5: download, convert and send in ",
+    "repo krisgfx9/Wireless-Device-Battery-Monitor | Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsa",
+    "repo markinhodel77-crypto/lomasgamer | Hardware • PC Armadas • Juegos PS4 & PS5",
+    "repo mauristone/PS5-monitor | ",
+    "repo nexgen999/PS5-Fedora_Emu-Center | PS5-Fedora_Emu-Center",
+    "repo noan511ee-dot/PBOX-PS4 | PBOX is an independent cloud-gaming homebrew project: PBOX provides an Xbox Cloud Gaming client for PS4 and PS5, while PBOX-NOW is a community-made PS4 client for NVIDIA GeForce NOW. Unofficial and no",
+    "repo ozzinvincible/oyuncevirmen | Oyunları Türkçe oyna: İngilizce yazıları ekrandan okuyup anında Türkçe altyazı yapan ücretsiz Windows uygulaması. PC ve PS5 Remote Play. Altyazı yetmedi mi? Bedava Türkçe dublaj!",
+    "repo pearlxcore/PS5PKGTool | A Windows app for managing your PS5 dump and image collection, reading PS5 packages, and building or converting images.",
+    "repo raphaelbara01-hub/ps5bot | ",
+    "repo samuelevans921/elden-ring | Top Elden Ring Gameplay Enhancement Suite 2026: ESP & No Recoil",
+    "repo scorpion511/PS5-PISCES | PS5 WEBKIT OFFLINE",
+    "repo sherkovpt/Prospero-SK-LSFG | 2x LSFG frame generation for GTA VI on PS5, with an in-game menu, status bar and PS Patch System XML patches",
+    "repo speed-y/nuvio-pro-ps5 | ",
+    "repo strongt1me/ps5-cooling-system-center-pro | Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+    "repo strongt1me/ps5-payload-source | Source for itsPLK's PS5 Payload Manager with the payloads by strongt1me"
+   ],
+   "lineas_quitadas": [
+    "repo Cr3D0o/Elvora | PS5 and Xbox compatibility work for Apple silicon: a native SwiftUI launcher, the ARCANE Rust engine, read-only Xbox tools and an optional labelled VIctory/Wine play path.",
+    "repo Dandanthecamper/temps-live | PS5 payload: live CPU and SoC temperatures page (port 9123)",
+    "repo InterestingMods/viceonline-server | Experimental self-hosted ViceOnline server for LeonidaLoader v0.6.1 - X25519 ECDH, ChaCha20-Poly1305, PS5 tested",
+    "repo Jessie-Liu731/ec522_ps5_liu | ",
+    "repo KernelHysteria/PS5-Payload-USB-Builder | Desktop GUI to pick PS5 payloads from GitHub/Gitea releases, order them with delays, and export a folder containing the files",
+    "repo Mvth1s/hors-pc | Catalogue des exclus PS5 et Switch/Switch 2 absentes du PC, avec prix les plus bas en France. Mise à jour hebdo via GitHub Actions, données IGDB, site statique sur GitHub Pages.",
+    "repo NotHGM/save-garage | Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
+    "repo Olioli62/PS5-Watch-Pro-2 | ",
+    "repo OoPLUGoO/PLUG-PS5-LiteJB-Offline | เจลเบรค แบบ Office 3.00 -13.60",
+    "repo Ps5Homs/ps5homs | ",
+    "repo SHARKSIT/RunPayload | Combine multiple PS5 payloads into a single ELF NoNotify ",
+    "repo SpiderNic96/ps5-scene-wire | ",
+    "repo aserect/HRS | HRS: a PS5 and Switch style home screen and game frontend for Android handhelds, with direct Switch game launching and auto-updates.",
+    "repo bawertl/bawertL-Zelda-OoTR-PS5-Cheat-Menu | Custom in-game cheat menu for Zelda Ocarina of Time Remake on PS5 – Longshot Oberon.",
+    "repo bornaradusin/PC5 | A launcher for PC games on a jailbroken PS5, built on prospero-win (Wine, DXVK, VKD3D-Proton). Install games from USB with automatic covers, pick them from a carousel, and use the DualSense: vibration",
+    "repo c8dhjp4tyv-bit/android_external_mesa3d | Mesa with RADV for Android x86_64 (LineageOS PS5 port)",
+    "repo c8dhjp4tyv-bit/ps5-lineageos | https://t.me/lineage_prospero Unofficial LineageOS 24 Android TV port for the Sony PlayStation 5 Slim (prospero).",
+    "repo chiccomartinellicifola-cmd/ps5-stock-monitor | ps5-stock-monitor",
+    "repo eoholte/ec422_ps5_Holte | ",
+    "repo erri10/ps5 | Looking for a ps5",
+    "repo eseiker/ps5-bootc | bootc images (Bazzite, Aurora, Bluefin, ...) for the PlayStation 5",
+    "repo hadobedo/ps5-freesync-vrr-unlock | Unlocks PS5 VRR for FreeSync monitors over HDMI 2.0(b) + VRR on FW 5.00 and older.",
+    "repo igorwojda/gha-ps5-payload-dev-toolchain | GitHub Action that installs and caches the PS5 payload SDK and LLVM pinned by ps5-payload-dev-toolchain, and sets PS5_PAYLOAD_SDK for the job",
+    "repo igorwojda/ps5-payload-dev-toolchain | One shared, version-pinned install of the PS5 payload SDK and LLVM for every PS5 payload project, with a Gradle-style wrapper",
+    "repo jamesryan84/ec422_ps5_Ryan | ",
+    "repo louro2023/HLDRIVE | Gerenciador homebrew de arquivos para PS5 com Google Drive publico, downloads para o console e interface web. Versao experimental.",
+    "repo lzamoraf04/ec422_ps5_LiamZamoraFields | ",
+    "repo marcinsiwak/ps5-vod-fetcher | ",
+    "repo metalwatch-vi/metalwatch-vi.github.io | Independent Apple Silicon (M1–M6) & PS5 compatibility tracker for VI / Leonida console builds — Native Metal, ARM64 AOT, CrossOver/D3DMetal & audited Mac benchmarks.",
+    "repo niakw/ProsperoEden-Encore | ProsperoEden Encore experimental Switch 1 + 2 (NS1/NS2) emulator PS5 FW 13.60 Audited Eden Vulkan/OpenGL, per-core JIT, FSR, DualSense TV-first UI, 31 languages, multiplayer lobby, per-game profiles, "
+   ],
+   "menciones_13x_o_superior": [
+    "repo EchoStretch/BD-JB-Relapse | BD-JB Relapse for 13.42 and below by zecoxao, EchoStretch and Claude",
+    "repo Edigax/relapse-host-autoload | PS5 relapse exploit host (FW 7.00–13.60). One button: jailbreak + PS5 WebKit Autoloader auto-installer, then nothing else.",
+    "repo thenayr/vivr | VIVR - VR for VI: play the game in PS VR2 on a jailbroken PS5 / PS5 Pro (FW 13.60). Stereo 3D at 90 Hz, head tracking, eye-tracked foveated sharpening, in-game menu, flight stick and G29 wheel support"
+   ],
+   "candidatos_kernel_13x": [
+    "repo EchoStretch/BD-JB-Relapse | BD-JB Relapse for 13.42 and below by zecoxao, EchoStretch and Claude",
+    "repo Edigax/relapse-host-autoload | PS5 relapse exploit host (FW 7.00–13.60). One button: jailbreak + PS5 WebKit Autoloader auto-installer, then nothing else."
+   ],
+   "pista_firmware_kernel_mas_alto": {
+    "firmware": "4.51",
+    "linea": "repo EchoStretch/PS5-IPV6-Kernel-Exploit | An experimental webkit-based kernel exploit (Arb. R/W) for the PS5 on <= 4.51FW"
+   }
+  },
+  "wololo": {
+   "titulo": "Wololo - PS5 Jailbreak and Custom Firmware",
+   "ver_en": "https://wololo.net/ps5-jailbreak-and-custom-firmware/",
+   "ok": true,
+   "url_usada": "https://wololo.net/ps5-jailbreak-and-custom-firmware/",
+   "primera_vez": false,
+   "lineas": 321,
+   "cambio": false,
+   "lineas_nuevas": [],
+   "lineas_quitadas": [],
+   "menciones_13x_o_superior": [],
+   "candidatos_kernel_13x": [],
+   "pista_firmware_kernel_mas_alto": {
+    "firmware": "7.61",
+    "linea": "For PS5 Firmware up to 7.61 (23.01-07.61.00) , the (usermode only) bd-jb exploit works and allows some limited native execution. That exploit isn’t a Kernel exploit and doesn’t constitute a Jailbreak, but lets you run some native code on the PS5. Details here ."
+   }
+  }
+ }
+}
