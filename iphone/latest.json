@@ -1,14 +1,14 @@
 {
- "fecha": "2026-12-08",
- "generado_utc": "2026-12-08T19:36:08+00:00",
+ "fecha": "2026-12-09",
+ "generado_utc": "2026-12-09T22:31:43+00:00",
  "para": "Radar iPhone: conviene comprarlo aca o alla",
  "sales_tax_supuesto": 0.07,
  "sales_tax_nota": "Florida, el estado donde suele comprar. Es un supuesto fijo, no un dato consultado.",
  "hist_dias": 180,
  "dolar": {
   "ok": true,
-  "valor": 1035.9,
-  "fecha": "2026-12-07",
+  "valor": 1028.39,
+  "fecha": "2026-12-09",
   "fuente": "mindicador.cl",
   "error": null
  },
@@ -33,14 +33,6 @@
       "n_tiendas": 5,
       "historial": {
        "serie": [
-        [
-         "2026-06-11",
-         1379990
-        ],
-        [
-         "2026-06-12",
-         1379990
-        ],
         [
          "2026-06-13",
          1379990
@@ -756,13 +748,17 @@
         [
          "2026-12-08",
          1349990
+        ],
+        [
+         "2026-12-09",
+         1349990
         ]
        ],
        "minimo": {
         "precio": 999900,
         "fecha": "2026-11-15"
        },
-       "dias": 181,
+       "dias": 180,
        "tiendas": [
         "ABC",
         "Apple Store",
@@ -795,14 +791,6 @@
       "n_tiendas": 3,
       "historial": {
        "serie": [
-        [
-         "2026-06-11",
-         1699990
-        ],
-        [
-         "2026-06-12",
-         1519990
-        ],
         [
          "2026-06-13",
          1519990
@@ -1518,13 +1506,17 @@
         [
          "2026-12-08",
          1469990
+        ],
+        [
+         "2026-12-09",
+         1469990
         ]
        ],
        "minimo": {
         "precio": 1322991,
         "fecha": "2026-12-01"
        },
-       "dias": 181,
+       "dias": 180,
        "tiendas": [
         "Apple Store",
         "Centrale",
@@ -1549,10 +1541,6 @@
       "n_tiendas": 2,
       "historial": {
        "serie": [
-        [
-         "2026-06-12",
-         2027510
-        ],
         [
          "2026-06-13",
          2027510
@@ -2260,6 +2248,10 @@
         [
          "2026-12-08",
          1963461
+        ],
+        [
+         "2026-12-09",
+         1963461
         ]
        ],
        "minimo": {
@@ -2282,20 +2274,20 @@
     "apple_us": {
      "ok": false,
      "metodo": null,
-     "error": "descontinuado: la pagina responde (735249 bytes) pero ya no trae el catalogo de este modelo",
+     "error": "descontinuado: la pagina responde (760671 bytes) pero ya no trae el catalogo de este modelo",
      "url": "https://www.apple.com/shop/buy-iphone/iphone-17-pro"
     },
     "apple_cl": {
      "ok": false,
      "metodo": null,
-     "error": "descontinuado: la pagina responde (475141 bytes) pero ya no trae el catalogo de este modelo",
+     "error": "descontinuado: la pagina responde (493872 bytes) pero ya no trae el catalogo de este modelo",
      "url": "https://www.apple.com/cl/shop/buy-iphone/iphone-17-pro"
     },
     "solotodo": {
      "ok": true,
      "error": null,
      "url": "https://publicapi.solotodo.com/categories/6/browse/?search=iphone%2017%20pro%20max&ordering=offer_price_usd&page_size=60",
-     "n_descartados": 81
+     "n_descartados": 93
     }
    },
    "descartados": [
@@ -2320,12 +2312,12 @@
      "motivo": "capacidad fuera del radar"
     },
     {
-     "nombre": "Apple iPhone 17 Pro Max (2 TB / Silver)",
+     "nombre": "Apple iPhone 17 Pro Max (2 TB / Deep Blue)",
      "precio": 2579990,
      "motivo": "capacidad fuera del radar"
     },
     {
-     "nombre": "Apple iPhone 17 Pro Max (2 TB / Deep Blue)",
+     "nombre": "Apple iPhone 17 Pro Max (2 TB / Silver)",
      "precio": 2579990,
      "motivo": "capacidad fuera del radar"
     },
@@ -2376,9 +2368,9 @@
      "chile_apple": 1699990,
      "chile_retail": {
       "producto": "Apple iPhone 18 Pro Max (256 GB / Glacier) [MJXR4BE/A]",
-      "precio": 1499990,
-      "tienda": "Hites",
-      "url": "https://www.hites.com/iphone-18-pro-max-apple-5g-256-gb-celeste-982580001.html",
+      "precio": 1399990,
+      "tienda": "ABC",
+      "url": "https://www.abc.cl/apple-iphone-18-pro-max-5g-256-gb-69-glaciar/29639582.html",
       "n_tiendas": 8,
       "historial": {
        "serie": [
@@ -2737,13 +2729,17 @@
         [
          "2026-12-08",
          1499990
+        ],
+        [
+         "2026-12-09",
+         1399990
         ]
        ],
        "minimo": {
         "precio": 1359991,
         "fecha": "2026-11-28"
        },
-       "dias": 89,
+       "dias": 90,
        "tiendas": [
         "ABC",
         "Apple Store",
@@ -3122,13 +3118,17 @@
         [
          "2026-12-08",
          1849990
+        ],
+        [
+         "2026-12-09",
+         1849990
         ]
        ],
        "minimo": {
         "precio": 1849990,
         "fecha": "2026-11-26"
        },
-       "dias": 88,
+       "dias": 89,
        "tiendas": [
         "Apple Store",
         "Falabella",
@@ -3145,11 +3145,11 @@
      "usa_apple": 1899,
      "chile_apple": 2479990,
      "chile_retail": {
-      "producto": "Apple iPhone 18 Pro Max (1 TB / Black) [MJXX4BE/A]",
+      "producto": "Apple iPhone 18 Pro Max (1 TB / Burgundy) [MJY04BE/A]",
       "precio": 2399990,
-      "tienda": "Falabella",
-      "url": "https://www.falabella.com/falabella-cl/product/17776877/iphone-18-pro-max-256gb-burgundy/17776883",
-      "n_tiendas": 3,
+      "tienda": "Mercado Libre",
+      "url": "https://www.mercadolibre.cl/p/MLC1077855512?pdp_filters=official_store%3Aall",
+      "n_tiendas": 4,
       "historial": {
        "serie": [
         [
@@ -3466,11 +3466,11 @@
         ],
         [
          "2026-11-30",
-         2449990
+         2399990
         ],
         [
          "2026-12-01",
-         2449990
+         2399990
         ],
         [
          "2026-12-02",
@@ -3499,13 +3499,17 @@
         [
          "2026-12-08",
          2399990
+        ],
+        [
+         "2026-12-09",
+         2399990
         ]
        ],
        "minimo": {
         "precio": 2399990,
-        "fecha": "2026-12-02"
+        "fecha": "2026-11-30"
        },
-       "dias": 87,
+       "dias": 88,
        "tiendas": [
         "Apple Store",
         "Falabella",
@@ -3534,7 +3538,7 @@
      "ok": true,
      "error": null,
      "url": "https://publicapi.solotodo.com/categories/6/browse/?search=iphone%2018%20pro%20max&ordering=offer_price_usd&page_size=60",
-     "n_descartados": 81
+     "n_descartados": 79
     }
    },
    "descartados": [
@@ -3550,7 +3554,7 @@
     },
     {
      "nombre": "Apple iPhone 16 Pro Max (256 GB / Natural Titanium)",
-     "precio": 949990,
+     "precio": 911990,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
