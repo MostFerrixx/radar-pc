@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-12",
- "generado_utc": "2026-12-12T23:10:46+00:00",
+ "fecha": "2026-12-13",
+ "generado_utc": "2026-12-13T22:55:49+00:00",
  "para": "Radar iPhone: conviene comprarlo aca o alla",
  "sales_tax_supuesto": 0.07,
  "sales_tax_nota": "Florida, el estado donde suele comprar. Es un supuesto fijo, no un dato consultado.",
@@ -33,10 +33,6 @@
       "n_tiendas": 5,
       "historial": {
        "serie": [
-        [
-         "2026-06-16",
-         1379990
-        ],
         [
          "2026-06-17",
          1379990
@@ -752,6 +748,10 @@
         [
          "2026-12-12",
          1349990
+        ],
+        [
+         "2026-12-13",
+         1349990
         ]
        ],
        "minimo": {
@@ -791,10 +791,6 @@
       "n_tiendas": 3,
       "historial": {
        "serie": [
-        [
-         "2026-06-16",
-         1699990
-        ],
         [
          "2026-06-17",
          1699990
@@ -1510,6 +1506,10 @@
         [
          "2026-12-12",
          1469990
+        ],
+        [
+         "2026-12-13",
+         1469990
         ]
        ],
        "minimo": {
@@ -1541,10 +1541,6 @@
       "n_tiendas": 2,
       "historial": {
        "serie": [
-        [
-         "2026-06-16",
-         2027510
-        ],
         [
          "2026-06-17",
          2027510
@@ -2252,6 +2248,10 @@
         [
          "2026-12-12",
          1829990
+        ],
+        [
+         "2026-12-13",
+         1829990
         ]
        ],
        "minimo": {
@@ -2274,20 +2274,20 @@
     "apple_us": {
      "ok": false,
      "metodo": null,
-     "error": "descontinuado: la pagina responde (765278 bytes) pero ya no trae el catalogo de este modelo",
+     "error": "descontinuado: la pagina responde (765234 bytes) pero ya no trae el catalogo de este modelo",
      "url": "https://www.apple.com/shop/buy-iphone/iphone-17-pro"
     },
     "apple_cl": {
      "ok": false,
      "metodo": null,
-     "error": "descontinuado: la pagina responde (506705 bytes) pero ya no trae el catalogo de este modelo",
+     "error": "descontinuado: la pagina responde (506659 bytes) pero ya no trae el catalogo de este modelo",
      "url": "https://www.apple.com/cl/shop/buy-iphone/iphone-17-pro"
     },
     "solotodo": {
      "ok": true,
      "error": null,
      "url": "https://publicapi.solotodo.com/categories/6/browse/?search=iphone%2017%20pro%20max&ordering=offer_price_usd&page_size=60",
-     "n_descartados": 95
+     "n_descartados": 96
     }
    },
    "descartados": [
@@ -2308,6 +2308,11 @@
     },
     {
      "nombre": "Apple iPhone 15 Pro Max (512 GB / Blue Titanium)",
+     "precio": 899990,
+     "motivo": "no es iPhone 17 Pro Max"
+    },
+    {
+     "nombre": "Apple iPhone 15 Pro Max (512 GB / Black Titanium)",
      "precio": 899990,
      "motivo": "no es iPhone 17 Pro Max"
     },
@@ -2347,12 +2352,6 @@
     {
      "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
      "precio": 129990,
-     "tienda": "Movistar One",
-     "motivo": "tienda vetada (movistar): no vende el equipo nuevo suelto"
-    },
-    {
-     "nombre": "Apple iPhone 17 Pro Max (256 GB / Cosmic Orange)",
-     "precio": 149990,
      "tienda": "Movistar One",
      "motivo": "tienda vetada (movistar): no vende el equipo nuevo suelto"
     }
@@ -2740,13 +2739,17 @@
         [
          "2026-12-12",
          1399990
+        ],
+        [
+         "2026-12-13",
+         1399990
         ]
        ],
        "minimo": {
         "precio": 1359991,
         "fecha": "2026-11-27"
        },
-       "dias": 92,
+       "dias": 93,
        "tiendas": [
         "ABC",
         "Apple Store",
@@ -3140,13 +3143,17 @@
         [
          "2026-12-12",
          1849990
+        ],
+        [
+         "2026-12-13",
+         1849990
         ]
        ],
        "minimo": {
         "precio": 1849990,
         "fecha": "2026-11-26"
        },
-       "dias": 92,
+       "dias": 93,
        "tiendas": [
         "Apple Store",
         "Falabella",
@@ -3167,7 +3174,7 @@
       "precio": 2379990,
       "tienda": "Mercado Libre",
       "url": "https://www.mercadolibre.cl/p/MLC1077855512?pdp_filters=official_store%3Aall",
-      "n_tiendas": 4,
+      "n_tiendas": 3,
       "historial": {
        "serie": [
         [
@@ -3533,13 +3540,17 @@
         [
          "2026-12-12",
          2379990
+        ],
+        [
+         "2026-12-13",
+         2379990
         ]
        ],
        "minimo": {
         "precio": 2379990,
         "fecha": "2026-12-12"
        },
-       "dias": 91,
+       "dias": 92,
        "tiendas": [
         "Apple Store",
         "Falabella",
@@ -3618,17 +3629,17 @@
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
+     "nombre": "Apple iPhone 16 Pro Max (1 TB / Desert Titanium)",
+     "precio": 1299990,
+     "motivo": "no es iPhone 18 Pro Max"
+    },
+    {
      "nombre": "Apple iPhone 16 Pro Max (1 TB / Black Titanium)",
      "precio": 1299990,
      "motivo": "no es iPhone 18 Pro Max"
     },
     {
      "nombre": "Apple iPhone 16 Pro Max (1 TB / Natural Titanium)",
-     "precio": 1299990,
-     "motivo": "no es iPhone 18 Pro Max"
-    },
-    {
-     "nombre": "Apple iPhone 16 Pro Max (1 TB / Desert Titanium)",
      "precio": 1299990,
      "motivo": "no es iPhone 18 Pro Max"
     }

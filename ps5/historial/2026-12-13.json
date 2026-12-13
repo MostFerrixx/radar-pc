@@ -1,0 +1,143 @@
+{
+ "fecha": "2026-12-13",
+ "generado_utc": "2026-12-13T22:55:45+00:00",
+ "para": "tarea semanal 'Radar PS5 Jailbreak (13.40)' de Claude",
+ "linea_base": {
+  "firmware_del_usuario": "13.40",
+  "ultimo_firmware_conocido": "13.60 (24-jul-2026)",
+  "kernel_publico_hasta": "12.40 / 12.70 (P2JB parchado en 13.00)",
+  "userland_que_sirve_en_13_40": [
+   "LuaC0re",
+   "Y2JB",
+   "WebKit/Slopkit",
+   "BD-JB5 (hasta 13.42)"
+  ]
+ },
+ "fuentes_ok": 2,
+ "fuentes_total": 2,
+ "hay_cambios": true,
+ "fuentes": {
+  "github": {
+   "titulo": "GitHub - repos y releases del scene PS5",
+   "ver_en": "https://github.com/Gezine",
+   "ok": true,
+   "partes_ok": [
+    "users/Gezine/repos?per_page=100&sort=pushed",
+    "users/EchoStretch/repos?per_page=100&sort=pushed",
+    "repos/Gezine/Y2JB/releases?per_page=10",
+    "repos/Gezine/BD-JB5/releases?per_page=10",
+    "repos/matem6/P2JB-Y2JB-Porting/releases?per_page=10",
+    "search/repositories?q=ps5+%28exploit+OR+kernel+OR+jailbreak%29&sort=updated&order=desc&per_page=50"
+   ],
+   "primera_vez": false,
+   "lineas": 155,
+   "cambio": true,
+   "lineas_nuevas": [
+    "repo 5l41dev/SS5 | SS5 is a PlayStation 5-inspired emulator for Steam, bringing the iconic PS5 look and feel to your Steam experience",
+    "repo Bonbrake/DualSenseMini | Tiny Windows tray app for DualSense/PS5 pads in Rust - live readout, LED/deadzone/rumble controls, Xbox 360 emulation via ViGEmBus",
+    "repo Hovborg/gta6-ps5-shooting-range-gold-macros | GTA 6 (Grand Theft Auto VI) PS5 shooting range macros for gold medals in Story Mode. Python, OpenCV and PsConnector Remote Play. Setup guides in English and Danish. Requires local reference images.",
+    "repo Ivanich41/bd-ps5-writer-pack | Готовая связка для записи Blue Ray с несколькими фильмами и меню. Протестировано на Playsation 5, вероятно будет работать и на других современных плеерах. Основная инструкция под Windows",
+    "repo JJBurtenshaw/DaytonaUSA-PS5 | Native PlayStation 5 recompilation of the classic Daytona USA arcade racing experience.",
+    "repo Naivelk/ps5Plus | ",
+    "repo NexusRisen/Vice-Custom | Vice Custom - Free GTA 6 & GTA VI Story Save Editor for Windows, macOS, Linux (openSUSE, Fedora, Ubuntu, Steam Deck) | PS5, Xbox Series X|S, VIctory & Whiplash",
+    "repo Nippon13/jeux-soufiane | Ma pile de jeux : backlog PS2/PS3/PS5/PC (site statique HTML)",
+    "repo alyelshaeb/ps5-qnb-hybrid-monitor | 24/7 Hybrid PS5 Slim Disc 1TB & QNB Egypt Triple Zero Monitor (Antigravity + GitHub Actions)",
+    "repo anasspkpolice/connect-g29-macos-emulator-xbox-ps5-free | Connect G29 for macOS – emulator Xbox and PS5 – free",
+    "repo astkxfour/magpie-catalog | Hand-picked list of PS5 payloads with descriptions and categories, refreshed every 6 hours. Used by Magpie.",
+    "repo avoidik/ps5-payloads | ",
+    "repo botukcs/gta-my-wave-ps5 | Моя волна Яндекс Музыки на станции Custom в GTA VI для PS5. Нейрорелиз.",
+    "repo cedsaill3/Launcher5 | PS5 game launcher: PS5, PS4 and Switch games (ProsperoEden), Cover Flow, themes, payloads, auto start - by cedsaill",
+    "repo codevski/aur-ps5upload-bin | AUR package for PS5Upload (ps5upload-bin), auto-updated from upstream releases",
+    "repo danielstam-pixel/PS5-finder | ",
+    "repo davidelaurino-code/PS5-mDNS | A lightweight IPv4 mDNS responder for PlayStation 5. Advertises the hostname `ps5.local` on the local network, automatically mapped to the console's active LAN IPv4 address.",
+    "repo elmonomalvad0/PortWorld-PS5 | Port World: an PS5 port of a static recompilation, aiming at 1:1 quality at 60 fps",
+    "repo faridbtw/SilkHaptic | PS5 haptics for Hollow Knight and Silksong on macOS. DualSense over USB-C and Bluetooth.",
+    "repo geodox/ps5-discord-ng | Native Discord enabler for Jailbroken PS5s",
+    "repo gokatku/0x80a40401 | Ошибка Xbox 0x80a40401: живой статус публичных DNS из Москвы, скрипты проверки перехвата UDP/53 и IPv6, реестр провайдеров РФ.",
+    "repo henrique19vls/comparador-de-preco | Comparador de preço: monitora um produto (PS5 Slim) em lojas brasileiras e avisa no celular via ntfy quando o preço cai. Roda no GitHub Actions.",
+    "repo herbertyeung/DualSense-C-SDK | Windows USB-first C SDK for Sony PS5 DualSense controller input, feedback, adaptive triggers, and audio.",
+    "repo hiddenkernellab/PLM-Repository | HiddenKernel repository for PS5 Payload Manager",
+    "repo jstrdev/ps5directo | Gestor de archivos para PS5 con jailbreak: descarga, convierte y envía en un solo paso. Biblioteca, copias de seguridad y diagnóstico. / File manager for jailbroken PS5: download, convert and send in ",
+    "repo maxjivi05/PS5-Tools | Save backup, payload manager, file manager and remote access for jailbroken PS5 consoles, with an Android companion app",
+    "repo morpheus302/PS5_Grapnel | Longshot's static recompilation, ported to the jailbroken PS5. Built on your own PC, from your own copy of the game: no game files here.",
+    "repo nefarius/PS5LM.Companion | Headless web dashboard that manages models and monitors a PS5 running PS5LM or PS5LM Plus, from any browser on your network.",
+    "repo onrdrkn/ps5-takip | ",
+    "repo phantomptr/ps5upload | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+    "repo samuelevans921/elden-ring | Top Elden Ring Gameplay Enhancement Suite 2026: ESP & No Recoil",
+    "repo sephiroth613/synra-games-catalogo | Catalogo de juegos digitales PS4 y PS5 - Synra Games",
+    "repo skbenni/NextGenM | Inoffizielles Fan-Projekt: offene Multiplayer-Plattform für GTA VI im Stil von FiveM (eigener Server + PS5-Client). Nicht mit Rockstar Games/Take-Two verbunden. Nur mit eigener, legal gekaufter Spielk",
+    "repo strongt1me/PS5-Dump-Image-Converter | Convert, unpack and verify PS5 dumps and images, build PS4 and PS5 packages, and operate the console right alongside – on Windows, Linux and macOS. Deutsch: README_DE.md",
+    "repo talhaarpag/pil-gostergesi | Kablosuz mouse, klavye, kulaklık ve PS5 kumandası için Windows görev çubuğu şarj göstergesi",
+    "repo thatboialex/ps5-payload-source | ",
+    "repo xyykx43/PS5- | ",
+    "repo yunusdemirbag/nino-game-translator | Nino Game Translator: PS5 ve Xbox oyunlarındaki İngilizce altyazı, telefon mesajı ve harita kartlarını anında Türkçeye ve Arapçaya çevirip TV'de oyunun üstünde gösterir. Mac, Windows, Linux, iPhone, A"
+   ],
+   "lineas_quitadas": [
+    "repo 0xFlan/ps5-harness | Agent harness for a jailbroken PS5 with endpoint manifests, plugins, local recon, and an opt-in LAN browser workspace.",
+    "repo Alexjustvibes/Gungame | Gritty 2v2 third-person team shooter in Godot 4 (LAN, Windows + Mac, PS5 controller)",
+    "repo C0rn3j/PS5 | PS5 related stuff",
+    "repo Ehvox/kyty-gta6-bc250-steamos | GTA VI (PS5) with KytyPS5-Native on an AMD BC-250 running stock SteamOS: measured Kyty settings, live VM flush amdgpu module port, scripts",
+    "repo Finaldarkleaf/PS5SX2-NASBridge | PS5 PS2 emulator with native SMB2/SMB3 planned",
+    "repo Flumpmeister/PS5-WebUI-Finder | Find the web interfaces running on your PS5 and jump straight into them.",
+    "repo Hefesto-Team/hefesto-dualsense4unix | O DualSense completo no Linux: gatilhos adaptativos, luz, vibração, giroscópio, áudio e até quatro jogadores.",
+    "repo HexArchy/hex-launcher | A calm, PS5-style home screen for the games of all your launchers: Steam, Epic, EA, Riot, GOG, Battle.net and Ubisoft in one library. Mouse, keyboard or gamepad. Trophies, friends, stats, store tab, M",
+    "repo IkpemosiArnold/ps5-price-tracker | Watches PS Store prices for a list of PS5 games and emails you when one goes on sale. Runs on a scheduled GitHub Action.",
+    "repo Macondo1224/ps5-dump-forge-fpk-build | 上游 ps5-dump-forge 自动构建 → Release → fpk 更新源 (GPL-3.0)",
+    "repo ManjarosV/nebula-station | Central de jogos para PC com visual de console (estilo PS5). Detecta jogos instalados e ROMs automaticamente.",
+    "repo MortalChemistDome/PS5-GTAVI-Emulation | An experimental PlayStation 5 emulation project focused on exploring the possibility of running Grand Theft Auto VI on Windows-based PCs.",
+    "repo NotHGM/save-garage | Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or ",
+    "repo PauloHenriqueJr/ps5-saveharbor | SaveHarbor: backups de saves do PS5 por USB, com painel em português e inglês",
+    "repo RedHotBallBag/suds-and-sorcery | Suds & Sorcery: a single screen bubble platformer for jailbroken PS5 (homebrew)",
+    "repo WolfModding/ps5-payloads | Fuente de payloads para PS5 Payload Manager, siempre actualizada · WolF MoDDinG 🐺",
+    "repo arisqz/PS5-GameLauncher | A fluid, PS5-style fullscreen game launcher",
+    "repo autthaponkan-git/ps5-stock-watcher | ",
+    "repo cedsaill3/Launcher5 | Launcher5 - game loader pour PS5 (Cover Flow 3D, grille, themes, multilingue) - par cedsaill",
+    "repo dante0747/gamebeeper.gg | All the games worth watching. One signal. — a fast, open-source video game news aggregator.",
+    "repo donoigabriel6-a11y/roblox-ps5 | [PPSA26384] Roblox native android client running on jailbroken PS5's, the APK file is not included.",
+    "repo enyutech/ps5-payload-repo | Automated custom repository and binary mirror for PS5 Payload Manager (pldmgr)",
+    "repo eskisanahmet948-pixel/signal-overload-news | 2026 Open Source Gaming News Aggregator: All Games Worth Watching, One Signal",
+    "repo evilbananas/FinalFantasyResonance-GamepadIconSwap | Final Fantasy Resonance mod: show PS5, PS4 or Switch button icons instead of Xbox (UE4SS).",
+    "repo hadobedo/FruitBasket | App store and SDK for the GTA VI iFruit phone (PS5)",
+    "repo hadobedo/FruitBasket-repo | Package repo for FruitBasket (PS5 GTA VI phone apps)",
+    "repo hadobedo/FruityMusic | Play that FruityMusic, white boy! FruitBasket App for playing JellyFin, Plex & Local Files via GTA VI Radio!",
+    "repo jazzbuzz/astraxo-gta6-save-editor | Astra XO: GTA VI save editor for PS5. No jailbreak. Money, weapons, cars, clothing, unlocks and Save Swap, with backup and restore.",
+    "repo jeremybosma/psfr | Native macOS PS5 Remote Play player with frame generation (30 to 60 or 120 FPS) on Apple silicon",
+    "repo jordan-schnur/outer-worlds-ps5-controller-mod | "
+   ],
+   "menciones_13x_o_superior": [
+    "repo EchoStretch/BD-JB-Relapse | BD-JB Relapse for 13.42 and below by zecoxao, EchoStretch and Claude",
+    "repo niakw/ProsperoEden-Encore | ProsperoEden Encore experimental Switch 1 + 2 (NS1/NS2) emulator PS5 FW 13.60 Audited Eden Vulkan/OpenGL, per-core JIT, FSR, DualSense TV-first UI, 31 languages, multiplayer lobby, per-game profiles, "
+   ],
+   "candidatos_kernel_13x": [
+    "repo EchoStretch/BD-JB-Relapse | BD-JB Relapse for 13.42 and below by zecoxao, EchoStretch and Claude"
+   ],
+   "pista_firmware_kernel_mas_alto": {
+    "firmware": "4.51",
+    "linea": "repo EchoStretch/PS5-IPV6-Kernel-Exploit | An experimental webkit-based kernel exploit (Arb. R/W) for the PS5 on <= 4.51FW"
+   }
+  },
+  "wololo": {
+   "titulo": "Wololo - PS5 Jailbreak and Custom Firmware",
+   "ver_en": "https://wololo.net/ps5-jailbreak-and-custom-firmware/",
+   "ok": true,
+   "url_usada": "https://wololo.net/ps5-jailbreak-and-custom-firmware/",
+   "primera_vez": false,
+   "lineas": 326,
+   "cambio": true,
+   "lineas_nuevas": [
+    "2024 Top 100 SOLO board games review",
+    "Necromolds Review: a delightful and simple wargame for families",
+    "Unsettled: What’s inside the core box (board game components)",
+    "40 Essential SOLO Board Games",
+    "40 Essential CO-OP Board Games (Best Cooperative tabletop games)"
+   ],
+   "lineas_quitadas": [],
+   "menciones_13x_o_superior": [],
+   "candidatos_kernel_13x": [],
+   "pista_firmware_kernel_mas_alto": {
+    "firmware": "7.61",
+    "linea": "For PS5 Firmware up to 7.61 (23.01-07.61.00) , the (usermode only) bd-jb exploit works and allows some limited native execution. That exploit isn’t a Kernel exploit and doesn’t constitute a Jailbreak, but lets you run some native code on the PS5. Details here ."
+   }
+  }
+ }
+}
