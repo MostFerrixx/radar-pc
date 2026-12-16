@@ -78,8 +78,6 @@ Homebrew Release: Warnel Chawpiovs v1.7.0: adds “Age of Apocalypse” expansio
 September 24, 2026
 Homebrew Release: Warnel Chawpiovs v1.6.0 (PC, Nintendo Switch, Android), adds “Next Evolution” expansion, improved support for fanmade cards
 August 31, 2026
-Homebrew Release: Warnel Chawpiovs v1.9.0: adds “Civil War” expansion and Multiplayer fixes
-November 16, 2026
 Homebrew Release: Warnel Chawpiovs v1.10.0: adds “Fear No Evil” expansion, improved Multiplayer experience
 December 7, 2026
 CHECK OUT OUR BOARD GAME SISTER BLOG:
