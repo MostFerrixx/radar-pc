@@ -1,0 +1,133 @@
+{
+ "fecha": "2026-12-24",
+ "generado_utc": "2026-12-24T14:53:56+00:00",
+ "para": "tarea semanal 'Radar PS5 Jailbreak (13.40)' de Claude",
+ "linea_base": {
+  "firmware_del_usuario": "13.40",
+  "ultimo_firmware_conocido": "13.60 (24-jul-2026)",
+  "kernel_publico_hasta": "12.40 / 12.70 (P2JB parchado en 13.00)",
+  "userland_que_sirve_en_13_40": [
+   "LuaC0re",
+   "Y2JB",
+   "WebKit/Slopkit",
+   "BD-JB5 (hasta 13.42)"
+  ]
+ },
+ "fuentes_ok": 2,
+ "fuentes_total": 2,
+ "hay_cambios": true,
+ "fuentes": {
+  "github": {
+   "titulo": "GitHub - repos y releases del scene PS5",
+   "ver_en": "https://github.com/Gezine",
+   "ok": true,
+   "partes_ok": [
+    "users/Gezine/repos?per_page=100&sort=pushed",
+    "users/EchoStretch/repos?per_page=100&sort=pushed",
+    "repos/Gezine/Y2JB/releases?per_page=10",
+    "repos/Gezine/BD-JB5/releases?per_page=10",
+    "repos/matem6/P2JB-Y2JB-Porting/releases?per_page=10",
+    "search/repositories?q=ps5+%28exploit+OR+kernel+OR+jailbreak%29&sort=updated&order=desc&per_page=50"
+   ],
+   "primera_vez": false,
+   "lineas": 156,
+   "cambio": true,
+   "lineas_nuevas": [
+    "repo APOTHEKKER/GrandTheftMenu | 🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]",
+    "repo Divingcat007/ps5-battery-tray | PS5 / G7 Pro 手柄电量显示工具",
+    "repo Gokurotto35/leonida-forge | GTA VI save editor for PS5 story saves: money, cars, guns, clothes and garages, in your browser. No jailbreak.",
+    "repo JJBurtenshaw/OdinStation-PS5 | Odin, the Sega Hikaru and Gaelco 3D arcade emulator, ported to jailbroken PS5 with Vulkan",
+    "repo KacperFR/Kacpers-PS5-Account-Activator | PS5 firmware 14.23 (ElNino) port of Epinorr/ps5-account-activator — offline Account Activator & NP Fake Signin",
+    "repo KacperFR/ps5-discord-ng-14.23 | PS5 firmware 14.23 (ElNino) port of geodox/ps5-discord-ng",
+    "repo King-Zen0/JinGu-Controller-Support | Native Xbox & PS5 DualSense controller support mod for Psychic Kung Fu Master (JinGu)",
+    "repo Midzer00/ds5-untethered | DS5 Untethered: DualSense (PS5 controller) haptic feedback and adaptive triggers over Bluetooth on Windows PC. Free and open source, no cable and no special dongle.",
+    "repo MotoSquid/PS5-Kraken-Jailbreak | Kraken — community-friendly PS5 14.00–14.10 jailbreak with the Inkjet web launcher and AniketosHEN",
+    "repo PiccadillyBlue/LocaLeShop-PS5 | ",
+    "repo RobertoTorino/bc250-windows-driver | Custom GPU driver for Windows running on a BC-250 board",
+    "repo astkxfour/magpie-catalog | Hand-picked list of PS5 payloads with descriptions and categories, refreshed every 6 hours. Used by Magpie.",
+    "repo basiliemami1-art/dualsense-studio | PS5 DualSense haptics, adaptive triggers and gyro for Windows: HD haptics from game rumble over USB or Bluetooth, smart haptics for games without DualSense support, native mode, DSU motion for emulato",
+    "repo codevski/aur-ps5upload-bin | AUR package for PS5Upload (ps5upload-bin), auto-updated from upstream releases",
+    "repo comatron/GridClash-PS5 | ",
+    "repo flamer-xo/PlayHub-PS5 | ",
+    "repo hpcsii/ps5 | ",
+    "repo joschnurr/ebusd-configuration-csv-for-TEM-PS5511SZ | ebusd-Konfiguration (CSV) für den Solar-/Pufferregler TEM PS 5511 SZ – Temperaturen, Solarpumpe, Ertrag, Umschaltventil per eBUS auslesen",
+    "repo mohamedfaisal07/ps5-rental | ",
+    "repo mr-Native/PSWloader | Native Windows 11 on PS5",
+    "repo phantomptr/ps5upload | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+    "repo renan-marcel/ps5-crash-mcp | 100% Rust PS5 crash dump & /dev/klog native MCP Streamable HTTP server (ps5-crashd.elf) + host DWARF symbolizer CLI/MCP companion",
+    "repo renan-marcel/ps5-mcp-suite | Roadmap, arquitetura e página GitHub Pages da PS5 MCP Suite (ps5launcher, ps5-screen-mcp, ps5debug-mcp, ps5-input-mcp e próximos módulos)",
+    "repo renan-marcel/ps5-perf-mcp | Native no_std Rust PS5 performance, memory, thermal & process telemetry MCP Streamable HTTP server",
+    "repo renan-marcel/ps5-visual-diff-mcp | Pure-Rust Streamable HTTP & stdio visual regression MCP server (PSNR, 8x8 SSIM, HUD ignore_rects, diff heatmaps, burst flicker, golden baselines) for PS5 MCP Suite",
+    "repo samuelevans921/elden-ring | Top Elden Ring Gameplay Enhancement Suite 2026: ESP & No Recoil",
+    "repo satyamkushwahwork/PS5-Rental-Manager | ",
+    "repo shortyzsly/GoLive | Stream from a jailbroken PS5 to Twitch, YouTube & Kick. Home screen tile, QR-code setup, ~1s latency.",
+    "repo strongt1me/ps5-cooling-system-center-pro | Fan control, temperature monitoring and system center for the jailbroken PS5 – payload with a browser app and a fullscreen controller app (DE · EN · IT · ES · FR · RU · SV)",
+    "repo tekinberkay53-pixel/LOK-X | PS5 Homebrew Game Translation Tool",
+    "repo ynix-labs/recomp-ps4-ps5 | "
+   ],
+   "lineas_quitadas": [
+    "repo BaldiTomas/willhaben-ps5-bot | ",
+    "repo Bog-soft/ps5-nivel-bateria | ",
+    "repo Finaldarkleaf/PS5SX2-NASBridge | PS5 PS2 emulator with native SMB2/SMB3 planned",
+    "repo Hiroshi2909/TrophyPop | Pop-ups de troféu inspirados no PS5 para as conquistas da Steam no Windows. C# e WPF, sem dependências de terceiros.",
+    "repo LNKtwo/lnktwo-autoloader | Offline autoloader homescreen app for PS5 firmware 14.10 — cached ElNino chain, pldmgr-ng autoload, LNKtwo payload flow. Based on amrly02/ps5-webkit-autoloader (GPL-3.0).",
+    "repo Naivelk/ps5Plus | ",
+    "repo Nicknrss/pywel-codex | Pywel Codex by Nicknrss: Crimson Desert 100% tracker with an interactive map, quest guide and achievements. Reads your save on PC; web version for phones, PS5 and Xbox.",
+    "repo RandomLuckyG/ps5-mod-env | AI-native PS5 homebrew modding, debugging & reverse-engineering studio (ps5-payload-sdk ELF daemon + Python CLI/MCP bridge + WebUI)",
+    "repo Shivu-2001/the-nitro-station-gaming-adda | A premium gaming café website and booking management system for The Nitro Station – Gaming Adda, featuring PS5 gaming, racing simulators, VR experiences, online reservations, customer profiles, and a ",
+    "repo Shivu-2001/the-nitro-station-gaming-adda1 | A premium gaming café website and booking management system for The Nitro Station – Gaming Adda, featuring PS5 gaming, racing simulators, VR experiences, online reservations, customer profiles, and a ",
+    "repo StringWoodpecker36/emullabrr | ",
+    "repo acktreptow/ps5pro | ",
+    "repo alyelshaeb/ps5-qnb-hybrid-monitor | 24/7 Hybrid PS5 Slim Disc 1TB & QNB Egypt Triple Zero Monitor (Antigravity + GitHub Actions)",
+    "repo baksas/samsung-tv-hdmi-buttons | Turn the Disney+/Netflix/Prime buttons on a Samsung TV remote into HDMI input buttons that also wake the device",
+    "repo deamos/steamos-ps5-chat | Steam OS Plugin for Connecting to the Playstation/PS5 Party system",
+    "repo earthonion/GarlicTransfer | PS5 save download and upload tool",
+    "repo f00275912-maker/ps5-new | ",
+    "repo fsmirne/ps5-payload-manager-pc | Cross-platform PC & offline SSD edition of itsPLK/ps5-payload-manager with companion PS5 USB ELF",
+    "repo hiddenkernellab/PLM-Repository | HiddenKernel repository for PS5 Payload Manager",
+    "repo jstrdev/ps5directo | Gestor de archivos para PS5 con jailbreak: descarga, convierte y envía en un solo paso. Biblioteca, copias de seguridad y diagnóstico. / File manager for jailbroken PS5: download, convert and send in ",
+    "repo kernelpanicz/FirmStation5 | \"all i want for christmas is a ps5 emulator\"",
+    "repo lucaszhongsj/ViceHUD-Native | ViceHUD Native v0.7.1 — PS5 本机离线 GTA VI 补充中文字幕与原生 HUD 增强插件源码（原作者：品技论坛 vyouweiyou）",
+    "repo mpx1314/MyGameViews | PS5/Steam 风格本地游戏库（Rust egui）：游玩/启动器/配置、作弊器同时启动、精确游玩时长统计",
+    "repo niakw/ProsperoEden-Encore | ProsperoEden Encore experimental Switch 1 + 2 (NS1/NS2) emulator PS5 FW 13.60 Audited Eden Vulkan/OpenGL, per-core JIT, FSR, DualSense TV-first UI, 31 languages, multiplayer lobby, per-game profiles, ",
+    "repo piggi0612/platini-ps5 | ",
+    "repo se7enclaude/se7en-source | se7en Source : change l'entrée de ton écran en un clic (PC ↔ PS5) par DDC/CI",
+    "repo strongt1me/ps5-medic-ui-tool | PS5 Medic: check-up, plain-language diagnosis and safe repair for jailbroken PS5 consoles",
+    "repo strongt1me/ps5-usb-formatierer | Format, check and manage USB sticks and drives directly on the PS5 (firmware 1.00–14.22) – web UI, app tile and programs for Windows and Linux",
+    "repo sysophelper-droid/ps5pcgl | Homebrew for a jailbroken PS5 that runs Windows PC games you own from Steam, Epic Games, GOG and local folders.",
+    "repo verylowpower/dongle-ds5-wake-ps5-pico-v2 | "
+   ],
+   "menciones_13x_o_superior": [
+    "repo EchoStretch/BD-JB-Relapse | BD-JB Relapse for 13.42 and below by zecoxao, EchoStretch and Claude",
+    "repo KacperFR/Kacpers-PS5-Account-Activator | PS5 firmware 14.23 (ElNino) port of Epinorr/ps5-account-activator — offline Account Activator & NP Fake Signin",
+    "repo KacperFR/ps5-discord-ng-14.23 | PS5 firmware 14.23 (ElNino) port of geodox/ps5-discord-ng",
+    "repo MotoSquid/PS5-Kraken-Jailbreak | Kraken — community-friendly PS5 14.00–14.10 jailbreak with the Inkjet web launcher and AniketosHEN"
+   ],
+   "candidatos_kernel_13x": [
+    "repo EchoStretch/BD-JB-Relapse | BD-JB Relapse for 13.42 and below by zecoxao, EchoStretch and Claude",
+    "repo MotoSquid/PS5-Kraken-Jailbreak | Kraken — community-friendly PS5 14.00–14.10 jailbreak with the Inkjet web launcher and AniketosHEN"
+   ],
+   "pista_firmware_kernel_mas_alto": {
+    "firmware": "4.51",
+    "linea": "repo EchoStretch/PS5-IPV6-Kernel-Exploit | An experimental webkit-based kernel exploit (Arb. R/W) for the PS5 on <= 4.51FW"
+   }
+  },
+  "wololo": {
+   "titulo": "Wololo - PS5 Jailbreak and Custom Firmware",
+   "ver_en": "https://wololo.net/ps5-jailbreak-and-custom-firmware/",
+   "ok": true,
+   "url_usada": "https://wololo.net/ps5-jailbreak-and-custom-firmware/",
+   "primera_vez": false,
+   "lineas": 324,
+   "cambio": false,
+   "lineas_nuevas": [],
+   "lineas_quitadas": [],
+   "menciones_13x_o_superior": [],
+   "candidatos_kernel_13x": [],
+   "pista_firmware_kernel_mas_alto": {
+    "firmware": "7.61",
+    "linea": "For PS5 Firmware up to 7.61 (23.01-07.61.00) , the (usermode only) bd-jb exploit works and allows some limited native execution. That exploit isn’t a Kernel exploit and doesn’t constitute a Jailbreak, but lets you run some native code on the PS5. Details here ."
+   }
+  }
+ }
+}
