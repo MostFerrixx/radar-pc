@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-27",
- "generado_utc": "2026-12-27T14:38:56+00:00",
+ "fecha": "2026-12-28",
+ "generado_utc": "2026-12-28T17:54:50+00:00",
  "fuente": "SoloTodo publicapi, via GitHub Actions",
- "dolar_referencia": 1013.79,
+ "dolar_referencia": 1013.83,
  "consultas_total": 20,
  "consultas_ok": 19,
  "errores": {
@@ -202,7 +202,7 @@
      "precio": 1097990,
      "tienda": "MyShop",
      "url": "https://myshop.cl/producto/asus-s-tvideo-prime-rx-9070xt-nvidia-rx-9070xt-gddr7-gaming-16gb-p36707",
-     "n_tiendas": 14
+     "n_tiendas": 12
     },
     {
      "product_id": 270043,
@@ -364,14 +364,14 @@
    ],
    "descartados": [
     {
-     "nombre": "ASRock B850M Rock WIFI",
-     "precio": 144980,
-     "motivo": "dice 'ASRock'"
-    },
-    {
      "nombre": "Gigabyte B850M D3HP",
      "precio": 144990,
      "motivo": "no dice 'WIFI'"
+    },
+    {
+     "nombre": "ASRock B850M Rock WIFI",
+     "precio": 144980,
+     "motivo": "dice 'ASRock'"
     },
     {
      "nombre": "ASRock B850M-X WiFi R2.0",
@@ -561,7 +561,7 @@
     },
     {
      "nombre": "Kingston Fury Beast KF560C30BBE-32 (1 x 32 GB | DIMM DDR5-6000)",
-     "precio": 871980,
+     "precio": 870990,
      "motivo": "no dice '2 x 16 GB'"
     },
     {
@@ -596,7 +596,7 @@
    "descartados": [
     {
      "nombre": "HP P00930-B21 (1 x 64GB | DIMM DDR4-2933 ECC Full buffer)",
-     "precio": 548990,
+     "precio": 547990,
      "motivo": "no dice '2 x 32 GB'"
     },
     {
@@ -621,7 +621,7 @@
     },
     {
      "nombre": "Kingston KTD-PE432/64G (1 x 64GB | DIMM DDR4-3200 ECC Full buffer)",
-     "precio": 1177460,
+     "precio": 1185500,
      "motivo": "no dice '2 x 32 GB'"
     },
     {
@@ -651,7 +651,7 @@
     },
     {
      "nombre": "HP P43331-B21 (1 x 64 GB | DIMM DDR5-4800 ECC)",
-     "precio": 9316990,
+     "precio": 9299990,
      "motivo": "no dice '2 x 32 GB'"
     }
    ]
@@ -699,20 +699,20 @@
      "precio": 1431592,
      "tienda": "NotebookStore",
      "url": "https://notebookstore.cl/memoria-ram-adata-premier-32gb-ddr5-5600mhz-udimm-cl46",
-     "n_tiendas": 4,
+     "n_tiendas": 5,
      "cantidad": 2,
      "precio_unitario": 715796
     },
     {
      "product_id": 276769,
      "nombre": "2 x Kingston Fury Beast RGB KF556C36BBEA-32 (1 x 32 GB | DIMM DDR5-5600)",
-     "precio_lista": 1525000,
-     "precio": 1525000,
+     "precio_lista": 1535000,
+     "precio": 1535000,
      "tienda": "PC Express",
      "url": "https://tienda.pc-express.cl/21368-memoria-kingston-fury-beast-rgb-ddr5-32gb-5600mt-s-pc5-44800-cl36-1-25v-p-n-kf556c36bbea-32",
      "n_tiendas": 14,
      "cantidad": 2,
-     "precio_unitario": 762500
+     "precio_unitario": 767500
     }
    ],
    "descartados": [
@@ -773,7 +773,7 @@
     },
     {
      "nombre": "Kingston KCP556SD8-32 (1 x 32 GB | SO-DIMM DDR5-5600)",
-     "precio": 760608,
+     "precio": 759392,
      "motivo": "dice 'SO-DIMM'"
     },
     {
@@ -793,7 +793,7 @@
     },
     {
      "nombre": "Lenovo ThinkServer 4X77A88051 (1 x 32 GB | DIMM DDR5-5600 ECC)",
-     "precio": 830990,
+     "precio": 828990,
      "motivo": "dice 'ECC'"
     },
     {
@@ -804,6 +804,11 @@
     {
      "nombre": "Kingston Fury Renegade KF568C34BBEK2-32 (2 x 16 GB | DIMM DDR5-6800)",
      "precio": 887990,
+     "motivo": "no dice '1 x 32 GB'"
+    },
+    {
+     "nombre": "Kingston Fury Renegade KF564C32RWAK2-32 (2 x 16 GB | DIMM DDR5-6400)",
+     "precio": 899000,
      "motivo": "no dice '1 x 32 GB'"
     },
     {
@@ -818,7 +823,7 @@
     },
     {
      "nombre": "Kingston KTH-PL556D8-32G (1 x 32 GB | DIMM DDR5-5600 ECC)",
-     "precio": 1139990,
+     "precio": 1137990,
      "motivo": "dice 'ECC'"
     },
     {
@@ -838,7 +843,7 @@
     },
     {
      "nombre": "Kingston KTH-PL556E-32G (1 x 32 GB | DIMM DDR5-5600 ECC)",
-     "precio": 1212352,
+     "precio": 1209920,
      "motivo": "dice 'ECC'"
     },
     {
@@ -930,6 +935,11 @@
      "motivo": "no dice '2 TB'"
     },
     {
+     "nombre": "Newgen 1 TB (NWGNV1000P30)",
+     "precio": 134900,
+     "motivo": "no dice '2 TB'"
+    },
+    {
      "nombre": "Airflow Perfect 1 TB (1 TB Gen3x4 2280)",
      "precio": 134900,
      "motivo": "no dice '2 TB'"
@@ -947,6 +957,11 @@
     {
      "nombre": "Kingston NV3 1 TB (SNV3S/1000G)",
      "precio": 146300,
+     "motivo": "no dice '2 TB'"
+    },
+    {
+     "nombre": "KingSpec 1 TB (NA900S-1TB)",
+     "precio": 149000,
      "motivo": "no dice '2 TB'"
     },
     {
@@ -981,17 +996,17 @@
     },
     {
      "nombre": "Lexar NQ780 1 TB (LNQ780X001T-RNNNG)",
-     "precio": 168990,
-     "motivo": "no dice '2 TB'"
-    },
-    {
-     "nombre": "Western Digital Green SN350 1 TB (WDS100T2G0C)",
-     "precio": 169900,
+     "precio": 167990,
      "motivo": "no dice '2 TB'"
     },
     {
      "nombre": "SanDisk SSD Plus 1 TB (SDSSDA3N-1T00-G26)",
      "precio": 169990,
+     "motivo": "no dice '2 TB'"
+    },
+    {
+     "nombre": "Western Digital Green SN350 1 TB (WDS100T2G0C)",
+     "precio": 169900,
      "motivo": "no dice '2 TB'"
     },
     {
@@ -1196,7 +1211,7 @@
     },
     {
      "nombre": "A-DATA Legend 860 2 TB (SLEG-860-2000GCS)",
-     "precio": 366900,
+     "precio": 368036,
      "motivo": "marca fuera de la lista confiable"
     },
     {
@@ -1271,7 +1286,7 @@
     },
     {
      "nombre": "Crucial P3 4 TB (CT4000P3SSD8)",
-     "precio": 561990,
+     "precio": 560990,
      "motivo": "no dice '2 TB'"
     },
     {
@@ -1422,6 +1437,11 @@
      "motivo": "no dice '2 TB'"
     },
     {
+     "nombre": "Newgen 1 TB (NWGNV1000P30)",
+     "precio": 134900,
+     "motivo": "no dice '2 TB'"
+    },
+    {
      "nombre": "Airflow Perfect 1 TB (1 TB Gen3x4 2280)",
      "precio": 134900,
      "motivo": "no dice '2 TB'"
@@ -1439,6 +1459,11 @@
     {
      "nombre": "Kingston NV3 1 TB (SNV3S/1000G)",
      "precio": 146300,
+     "motivo": "no dice '2 TB'"
+    },
+    {
+     "nombre": "KingSpec 1 TB (NA900S-1TB)",
+     "precio": 149000,
      "motivo": "no dice '2 TB'"
     },
     {
@@ -1473,17 +1498,17 @@
     },
     {
      "nombre": "Lexar NQ780 1 TB (LNQ780X001T-RNNNG)",
-     "precio": 168990,
-     "motivo": "no dice '2 TB'"
-    },
-    {
-     "nombre": "Western Digital Green SN350 1 TB (WDS100T2G0C)",
-     "precio": 169900,
+     "precio": 167990,
      "motivo": "no dice '2 TB'"
     },
     {
      "nombre": "SanDisk SSD Plus 1 TB (SDSSDA3N-1T00-G26)",
      "precio": 169990,
+     "motivo": "no dice '2 TB'"
+    },
+    {
+     "nombre": "Western Digital Green SN350 1 TB (WDS100T2G0C)",
+     "precio": 169900,
      "motivo": "no dice '2 TB'"
     },
     {
@@ -1693,7 +1718,7 @@
     },
     {
      "nombre": "A-DATA Legend 860 2 TB (SLEG-860-2000GCS)",
-     "precio": 366900,
+     "precio": 368036,
      "motivo": "marca fuera de la lista confiable"
     },
     {
@@ -1778,7 +1803,7 @@
     },
     {
      "nombre": "Crucial P3 4 TB (CT4000P3SSD8)",
-     "precio": 561990,
+     "precio": 560990,
      "motivo": "no dice '2 TB'"
     },
     {
@@ -1924,6 +1949,11 @@
      "motivo": "marca fuera de la lista confiable"
     },
     {
+     "nombre": "Newgen 1 TB (NWGNV1000P30)",
+     "precio": 134900,
+     "motivo": "marca fuera de la lista confiable"
+    },
+    {
      "nombre": "Airflow Perfect 1 TB (1 TB Gen3x4 2280)",
      "precio": 134900,
      "motivo": "marca fuera de la lista confiable"
@@ -1951,6 +1981,11 @@
     {
      "nombre": "Macrovip 1 TB (MV1TB)",
      "precio": 144900,
+     "motivo": "marca fuera de la lista confiable"
+    },
+    {
+     "nombre": "KingSpec 1 TB (NA900S-1TB)",
+     "precio": 149000,
      "motivo": "marca fuera de la lista confiable"
     },
     {
@@ -1990,17 +2025,17 @@
     },
     {
      "nombre": "Lexar NQ780 1 TB (LNQ780X001T-RNNNG)",
-     "precio": 168990,
-     "motivo": "marca fuera de la lista confiable"
-    },
-    {
-     "nombre": "Western Digital Green SN350 1 TB (WDS100T2G0C)",
-     "precio": 169900,
+     "precio": 167990,
      "motivo": "marca fuera de la lista confiable"
     },
     {
      "nombre": "SanDisk SSD Plus 1 TB (SDSSDA3N-1T00-G26)",
      "precio": 169990,
+     "motivo": "marca fuera de la lista confiable"
+    },
+    {
+     "nombre": "Western Digital Green SN350 1 TB (WDS100T2G0C)",
+     "precio": 169900,
      "motivo": "marca fuera de la lista confiable"
     },
     {
@@ -2019,13 +2054,13 @@
      "motivo": "marca fuera de la lista confiable"
     },
     {
-     "nombre": "Western Digital Blue SN5100 1 TB (WDS100T5B0E)",
-     "precio": 189900,
+     "nombre": "Lexar NQ100 1 TB (LNQ100X001T-RNNNG)",
+     "precio": 189990,
      "motivo": "marca fuera de la lista confiable"
     },
     {
-     "nombre": "Lexar NQ100 1 TB (LNQ100X001T-RNNNG)",
-     "precio": 189990,
+     "nombre": "Western Digital Blue SN5100 1 TB (WDS100T5B0E)",
+     "precio": 189900,
      "motivo": "marca fuera de la lista confiable"
     },
     {
@@ -2395,11 +2430,11 @@
     {
      "product_id": 390011,
      "nombre": "Thermalright Peerless Assassin 120 Vision ARGB - Black",
-     "precio_lista": 57890,
-     "precio": 57890,
-     "tienda": "Centrale",
-     "url": "https://centrale.cl/producto/disipador-cpu-thermalright-peerless-assassin-120-vision-argb/",
-     "n_tiendas": 5
+     "precio_lista": 57980,
+     "precio": 57980,
+     "tienda": "MegaDrive",
+     "url": "https://megadrivestore.cl/refrigeracion-por-aire/1110-thermalright-peerless-assassin-120-vision-argb-black.html",
+     "n_tiendas": 4
     }
    ],
    "descartados": [
