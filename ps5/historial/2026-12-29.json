@@ -1,0 +1,140 @@
+{
+ "fecha": "2026-12-29",
+ "generado_utc": "2026-12-29T15:50:36+00:00",
+ "para": "tarea semanal 'Radar PS5 Jailbreak (13.40)' de Claude",
+ "linea_base": {
+  "firmware_del_usuario": "13.40",
+  "ultimo_firmware_conocido": "13.60 (24-jul-2026)",
+  "kernel_publico_hasta": "12.40 / 12.70 (P2JB parchado en 13.00)",
+  "userland_que_sirve_en_13_40": [
+   "LuaC0re",
+   "Y2JB",
+   "WebKit/Slopkit",
+   "BD-JB5 (hasta 13.42)"
+  ]
+ },
+ "fuentes_ok": 2,
+ "fuentes_total": 2,
+ "hay_cambios": true,
+ "fuentes": {
+  "github": {
+   "titulo": "GitHub - repos y releases del scene PS5",
+   "ver_en": "https://github.com/Gezine",
+   "ok": true,
+   "partes_ok": [
+    "users/Gezine/repos?per_page=100&sort=pushed",
+    "users/EchoStretch/repos?per_page=100&sort=pushed",
+    "repos/Gezine/Y2JB/releases?per_page=10",
+    "repos/Gezine/BD-JB5/releases?per_page=10",
+    "repos/matem6/P2JB-Y2JB-Porting/releases?per_page=10",
+    "search/repositories?q=ps5+%28exploit+OR+kernel+OR+jailbreak%29&sort=updated&order=desc&per_page=50"
+   ],
+   "primera_vez": false,
+   "lineas": 156,
+   "cambio": true,
+   "lineas_nuevas": [
+    "repo CurtisB123/PS5-PayloadHub | Curated PS5 homebrew payload catalogue with automated release tracking and integrity checks.",
+    "repo DoctorXGR/ps3-store | ActionSTORE PS3: PS3 PSN store for PS5 (PPSA99424) — one card per game with all regional versions inside, downloads packages + RAP licences into PS5SX3, self-updates from GitHub releases",
+    "repo Gl0ttis/ps5-blu-point | PS5 DHCPv6 Pre-Authentication Remote Code Execution",
+    "repo LenonART/Todo-en-UNO | Todo en UNO by LenonART: Spotify y radio propia en la rueda de GTA VI (PS5) + ps5debug-NG, Frame Gen NEXT y Leonida en un solo ELF. Créditos a cada autor.",
+    "repo MisterTemaki/snes9xPS5 | Port of Snes9x 1.63 for PS5",
+    "repo Movinggun/ps5-native-kfc-store | Open Source Native PS5 store replacement",
+    "repo PXVLOMUSIC/partylink-ps5 | PartyLink — Native PS5 homebrew app & background daemon for PSN Voice Parties, Friends, Messaging & HD Video Clips.",
+    "repo PandaWhoCodes/dualsense-widget | Native macOS desktop widget & menu bar app showing real PS5 DualSense battery via direct IOKit HID (fixes macOS stuck-at-25% bug)",
+    "repo Portablelle/OpenNOW-PS5 | Native GeForce NOW client for PS5 (temporary home while the OpenCloudGaming org is unavailable)",
+    "repo Press5elect/Crux2 | Port of PCSX2 for PS5",
+    "repo RogerioSobrinho/PS5_SSX3 | SSX 3 for PlayStation 5 homebrew. No game data included.",
+    "repo SpiderNic96/ps5-scene-wire | ",
+    "repo abhi245y/spotless | Your music. Your console. No PSN required. Independent Spotify integration research for PS5.",
+    "repo arthur-moebios/ProsperoHub | Open-source, local-first PS5 homebrew management suite: saves, profiles, installed games, offline cheats and an informational catalog, served by a single payload ELF.",
+    "repo aryansx/bo2-ps5-patch | Black Ops 2 PS5 4K/60 1440/120 Patch",
+    "repo balliante/ps5-stock-checker | ",
+    "repo boykopovar/AnyPS5 | Tool for automatic PS5 executables porting to Linux and Windows",
+    "repo cloudx99/ps5-1422-hvdump | PS5 14.22 hypervisor full-region dumper payload (kernel R/W + DMAP)",
+    "repo darkxex/ps5-homebrew-catalog | https://discord.gg/Drx8tsqq3B - https://ProsperoStore.net",
+    "repo davilimaProgram/kstuff-p2k-updater | P2K update catalog for PS5 Payload Manager",
+    "repo hwkaghyseventh-blip/qout-don-7-library | Qout Don 7: A customizable catalog library interface for PS5 and PS4 homebrew, tools, and personal backups with multi-language support, search, category filters, and SHA-256 checks.",
+    "repo idbaliams/ps-app-ci-edition | PS App CI Edition — Native Flutter Android PlayStation Companion App for Côte d'Ivoire (PSN NPSSO sync, LAN PS5/PS4 discovery & wake, FCFA Store, Library & CI Parties).",
+    "repo iwayu24/ps5-musou-game | ",
+    "repo iwayu24/ps5-musou-game-8184 | ",
+    "repo iwayu24/ps5-musou-game-8212 | ",
+    "repo iwayu24/ps5-musou-game-8239 | ",
+    "repo iwayu24/ps5-musou-game-8294 | ",
+    "repo kerrdec97/gta6-save-transfer | One-shot PS5 payload: transfer GTA VI saves from PPSA38500 to PPSA01547. GPL-3.0, built on earthonion's garlic-worker.",
+    "repo lowbit/leonida-enhanced-edition | GTA VI fixes and quality of life payload for jailbroken PS5. Only tested, working features.",
+    "repo mauristone/PS5-monitor | ",
+    "repo meandmydawgcoco-collab/super-mario-3d-land-ps5 | Super Mario 3D Land on a jailbroken PS5 (Zakuro + PS5_Vulkan). Bring your own game: source and build scripts only.",
+    "repo nnnextra/ttpc-ps5 | True Third-Person Camera for Baldur's Gate 3 on PS5 — close over-the-shoulder camera, free look, combat camera, presets and an in-game menu for players. Also publishes a PS5 mod-menu framework and plu",
+    "repo odevnicolas/hirengine | Cheat Engine-style trainer for jailbroken PS5: search, change and freeze values in offline games, with the DualSense",
+    "repo reinkaoss/Kura-Launcher | Kura Launcher: your games as 3D cases on a jailbroken PS5. A homebrew app that looks like a theme and changes nothing about your console.",
+    "repo reyeschrisrandell-tech/OrbisHub | OrbisHub – A community-driven PS5 homebrew hub for discovering compatible payloads, apps, stores, exploits, and firmware-specific resources.",
+    "repo sephiroth613/synra-games-catalogo | Catalogo de juegos digitales PS4 y PS5 - Synra Games",
+    "repo smasher35/ps5-tracker | finds availability pf PS5 in serbia",
+    "repo triooleg/gt7 | Apex Radio — голосовой тренер, инженер и споттер для Gran Turismo 7 на PS5. Android — сервер и пульт в одном приложении. Windows, Linux и Discord. Real-time GT7 voice coaching on Android, Windows and ",
+    "repo victormfsilva/ps5-chile-monitor | Monitor de promoções de PS5 no Chile com alerta no Telegram",
+    "repo yogesh1239/ps5-120hz-patches | Scripts that let PS5 games run at 120 Hz. Tested on PS5 Pro, firmware 14.00. Bring your own game dump; no game files included."
+   ],
+   "lineas_quitadas": [
+    "repo 0xFlan/flan-mods | Open-source GTA VI story-mode trainer and declarative mod loader for PS5 (PPSA01547 01.003.001, FW 14.42)",
+    "repo 8BiTw0LF/VeyAmux-PS5 | VeyAmux on PS5",
+    "repo APOTHEKKER/GrandTheftMenu | 🌴 Grand Theft Menu – best GTA 6 MOD MENU / GTA VI CHEAT -> for PS5 & PC (XBOX)! | [386+ FEATURES!]",
+    "repo AnubisHRG/AnubisVI | A complete in-game menu for **Miami Simulator 6** story mode on a jailbroken PS5, built on the [OpenLeonidaMenu base]. It loads into the running game and draws its menu with the game's own fonts and i",
+    "repo BlackBearRevived/ps5-opengl | OpenGL 4.6 Core and GLSL 4.60 SDK for PlayStation 5 homebrew",
+    "repo BlackBeardd67/gta6-save-transfer | Reverse GTA VI save transfer payload (PPSA01547 -> PPSA38500) with PS5 14.23 CRT fix",
+    "repo BlackBeardd67/sixm-bridge-ps5-build | Build sixm-bridge-ps5.elf with PS5 14.23 CRT fix (sdk 6dfb63e)",
+    "repo BlowGuardian/PS5-Jailbreak | SMACKD PS5 14.42 EXPLOIT — PS5 WebKit jailbreak host, edited by #GetSmackd",
+    "repo Blue-Xan/asuras-wrath-ps5 | Asura's Wrath running natively on PS5: 4K 60 fps, up to 120. Bring your own disc image.",
+    "repo ChronoRixun/show26-pc | MLB The Show 26 on PC, with a local stand-in for the online card mode. Bring your own game. ",
+    "repo Daniel90mm/ps5-homebrew-kit | PS5 homebrew building blocks in C and C++: video output, DualSense haptics, microphone, GPU compute, ray marching renderer and an on-device 9B language model",
+    "repo Darkatek7/ps5-blu-point-autoloader | Boot-to-jailbreak PS5 autoloader: DHCPv6 blu-point pre-auth RCE -> Relapse -> elfldr -> pldmgr; Docker/Compose, 2.00-13.60 firmware offsets, diagnostic collector",
+    "repo Flashminat0/control-resonant-ps5-trainer | Trainer for CONTROL Resonant on a jailbroken PS5 (PPSA34547): resources and talent points from a page on your phone. Works on firmware 14.40.",
+    "repo Mortalolsay45/ps5-emulator-pc | PS5 Emulator PC 2026 — Run PS5 games and homebrew on your PC with a fast PS5 emulator for Windows — 4K upscaling, save states, controller support and easy setup. Page updated 28 December 2026.",
+    "repo Mugambi-Ian/ps5-14xx-launcher | Cross-platform PS5 14.xx exploit host, automated payload launcher, and homebrew CLI (ps5ctl)",
+    "repo Nadhir-BM/DualStream | 🎮 Play your PS5 and PS4 on Mac — Native macOS Remote Play client (Swift/SwiftUI), optimized for Apple Silicon.",
+    "repo OverkillLabs3/SoS-PS5 | God of War Sons of Sparta Native on Windows",
+    "repo Pharaoh2k/ps5debug-NG | PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore. GPL-3.",
+    "repo Pooldead666/Eloise | Eloise: GTA VI (Xbox Series build) on a Windows PC, with DLSS 5 in percent, a PS5 Pro picture and stability fixes. No game files.",
+    "repo Pooldead666/Eloise-ancien | Eloise: GTA VI (Xbox Series build) on a Windows PC, with DLSS 5 in percent, a PS5 Pro picture and stability fixes. Source code only.",
+    "repo Richie133/Super-Mario-bros-x-port-to-ps5 | Smbx ps5",
+    "repo Zanddigital/Zanddigital-atuloader-ps5 | ",
+    "repo alyelshaeb/ps5-qnb-hybrid-monitor | 24/7 Hybrid PS5 Slim Disc 1TB & QNB Egypt Triple Zero Monitor (Antigravity + GitHub Actions)",
+    "repo coder123456788/Mini-PS5 | ",
+    "repo dikeckaan/gta6-trainer | GTA VI trainer for my own PS5 (data only)",
+    "repo eydang14/My_Playloads | My personal PS5 payload collection.",
+    "repo geeohgeesus/SmashStation-Ultimate | SmashStation Ultimate (SSU) brings OpenSmash-Ultimate to PS5. Build your own backup on the console with DualSense controls, OpenSmash online play and a GameBanana mod browser.",
+    "repo ilgartastepe/ps5-takip | ",
+    "repo klortekhq/SERVER-EMUS-PS5 | ",
+    "repo libre-sce-dev/sdk | Open-source SDK and libraries for PS4 and PS5 homebrew and payloads, built with stock LLVM/Clang. Not affiliated with Sony."
+   ],
+   "menciones_13x_o_superior": [
+    "repo EchoStretch/BD-JB-Relapse | BD-JB Relapse for 13.42 and below by zecoxao, EchoStretch and Claude",
+    "repo cloudx99/ps5-1422-hvdump | PS5 14.22 hypervisor full-region dumper payload (kernel R/W + DMAP)"
+   ],
+   "candidatos_kernel_13x": [
+    "repo EchoStretch/BD-JB-Relapse | BD-JB Relapse for 13.42 and below by zecoxao, EchoStretch and Claude",
+    "repo cloudx99/ps5-1422-hvdump | PS5 14.22 hypervisor full-region dumper payload (kernel R/W + DMAP)"
+   ],
+   "pista_firmware_kernel_mas_alto": {
+    "firmware": "14.22",
+    "linea": "repo cloudx99/ps5-1422-hvdump | PS5 14.22 hypervisor full-region dumper payload (kernel R/W + DMAP)"
+   }
+  },
+  "wololo": {
+   "titulo": "Wololo - PS5 Jailbreak and Custom Firmware",
+   "ver_en": "https://wololo.net/ps5-jailbreak-and-custom-firmware/",
+   "ok": true,
+   "url_usada": "https://wololo.net/ps5-jailbreak-and-custom-firmware/",
+   "primera_vez": false,
+   "lineas": 326,
+   "cambio": false,
+   "lineas_nuevas": [],
+   "lineas_quitadas": [],
+   "menciones_13x_o_superior": [],
+   "candidatos_kernel_13x": [],
+   "pista_firmware_kernel_mas_alto": {
+    "firmware": "7.61",
+    "linea": "For PS5 Firmware up to 7.61 (23.01-07.61.00) , the (usermode only) bd-jb exploit works and allows some limited native execution. That exploit isn’t a Kernel exploit and doesn’t constitute a Jailbreak, but lets you run some native code on the PS5. Details here ."
+   }
+  }
+ }
+}
