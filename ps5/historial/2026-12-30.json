@@ -1,0 +1,143 @@
+{
+ "fecha": "2026-12-30",
+ "generado_utc": "2026-12-30T15:16:59+00:00",
+ "para": "tarea semanal 'Radar PS5 Jailbreak (13.40)' de Claude",
+ "linea_base": {
+  "firmware_del_usuario": "13.40",
+  "ultimo_firmware_conocido": "13.60 (24-jul-2026)",
+  "kernel_publico_hasta": "12.40 / 12.70 (P2JB parchado en 13.00)",
+  "userland_que_sirve_en_13_40": [
+   "LuaC0re",
+   "Y2JB",
+   "WebKit/Slopkit",
+   "BD-JB5 (hasta 13.42)"
+  ]
+ },
+ "fuentes_ok": 2,
+ "fuentes_total": 2,
+ "hay_cambios": true,
+ "fuentes": {
+  "github": {
+   "titulo": "GitHub - repos y releases del scene PS5",
+   "ver_en": "https://github.com/Gezine",
+   "ok": true,
+   "partes_ok": [
+    "users/Gezine/repos?per_page=100&sort=pushed",
+    "users/EchoStretch/repos?per_page=100&sort=pushed",
+    "repos/Gezine/Y2JB/releases?per_page=10",
+    "repos/Gezine/BD-JB5/releases?per_page=10",
+    "repos/matem6/P2JB-Y2JB-Porting/releases?per_page=10",
+    "search/repositories?q=ps5+%28exploit+OR+kernel+OR+jailbreak%29&sort=updated&order=desc&per_page=50"
+   ],
+   "primera_vez": false,
+   "lineas": 156,
+   "cambio": true,
+   "lineas_nuevas": [
+    "repo 7uvss/FrameBridge | Play PS5 HDMI capture on an Apple Silicon Mac with fixed 30-to-60 fps interpolation, native passthrough, and HDMI audio. Built with Metal and VideoToolbox.",
+    "repo AGame43/ViceTuner-zh | PS5 GTA VI 帧率解锁/插帧/画质调优工具 ViceTuner v2.4.4 简体中文版（支持 4.03-14.42）",
+    "repo BaldiTomas/willhaben-ps5-bot | ",
+    "repo BossKnew/Halcyon-Vision | Direct3D 12 video player, HDMI capture & PS4/PS5 LAN streaming app for Windows — featuring up to 4× frame generation (NVIDIA VFG, XeSS-FG, MEMC) with HUD protection, DLSS Neural Rendering, HDR/upscali",
+    "repo DoctorXGR/switch-store | A Switch game storefront for jailbroken PS5s: native console app (PPSA99420) + PC storefront / RomM server.",
+    "repo FerreiraPablo/Godot-PS5-Vulkan | Godot 4.7.2 PS5 Runtime with native Vulkan 1.4 (Forward+ via Mesa RADV), 3D rendering, and Jolt Physics",
+    "repo G8Faelz/ProsperoDrop | ProsperoDrop PS5 v2.2.7 — TorBox CDN Speedtest, Per-Torrent Seeding, Community Hoster Health, 1x Direct PKG Streaming, 7 HD PS5 Themes & Native BitTorrent for PS5 FW 13.00–14.42 | Community: t.me/Pros",
+    "repo JeSaisPaz/Alkaline | 100% AI-friendly, ultra-fast Rust toolbox for Gran Turismo modding and reverse engineering (PS1–PS5)",
+    "repo KizzTheDev/ps5-payloads | Custom source for PS5 Payload Manager",
+    "repo Pragadeesh432007/el-inspect-pi5 | Solar-cell EL defect inspection on Raspberry Pi 5: ONNX Runtime vision + Llama 3.2 1B advisor via ExecuTorch (Arm Bharat AI-SoC Challenge, PS5)",
+    "repo RDX-Sci01/PLDMGR_JSON | Custom Payload Repositories for PS5 Payload Manager",
+    "repo RavelloH/PSGameSpider | 自动爬取所有PlayStationStore中的所有游戏信息，包括封面、描述、价格、评分等，生成网页并索引 # # # Automatically crawl all game infos in all playstationstore, automatically generate web pages and index them",
+    "repo Rudegageanator/RDSE | RDSE: play your own PS5 copy of Demon's Souls on your PC. Our launcher, engine and tools. No game files.",
+    "repo TeeKay87/HEN-Cheats-Collection | The most complete cheats collection for the PS4 and PS5 with interactive cheats index",
+    "repo abrocoma/PS5-OneTap-M2 | One-tap boot Linux on a rejected PS5 M.2 drive, from your phone. Chain pack over BluDroid + azurejelly's bypass.",
+    "repo akiba-tokyo-jp/PS5-MAGI-2 | Native Dual-PS5 Direct-Vulkan (gfx1013 Wave64) + Gen4 NVMe O_DIRECT distributed inference runtime for Sand AI MAGI-2 (482B audio-video DiT)",
+    "repo andrewrduncan/PriSm5 | PriSm5 runs PS5 games natively on Linux and Windows (Vulkan) and macOS (Metal, experimental). Bring your own game.",
+    "repo chu0406/nightcast | Nightcast：《黑夜君臨》（Elden Ring Nightreign）遺物預測工具，支援 PS5 與深夜遺物",
+    "repo danielstam-pixel/PS5-finder | ",
+    "repo dutz-ro/hercules-recompiled-ps5 | Private source-only snapshot: native PS5 homebrew port of Hercules Recompiled (PPSA99222), from upstream obaidr1 PC recompilation with Longshot Oberon PS5 components",
+    "repo eduymy/prosperocodex-app | Prospero Codex: base de conocimiento viva de la scene de PS5",
+    "repo flashierpeak/VIModLoader | Runs PC mods for GTA VI on PS5, as they are. Beta.",
+    "repo h20050907/gt7-daytona-vpad | Headless PS5 virtual analog controller on macOS for GT7 Daytona AFK farming｜macOS 無頭 PS5 虛擬類比搖桿（GT7 掛機刷錢）",
+    "repo harounkhdaidi-alt/galaxy-uart | Galaxy UART Pro · Free PS5 UART diagnostic tool · Diagnostic UART PS5 gratuit · EN FR PT ES",
+    "repo heydemoura/pkg-shelf | Self-hosted library for PS4/PS5 FPKG games with direct install to consoles running PKG Manager",
+    "repo ilgartastepe/ps5-takip | ",
+    "repo jayfek/disc-stream-ps5 | Play your audio CDs from a Windows PC in the jailbroken PS5/any device´s browser, with synced lyrics, cover art, EQ, effects and internet radio. Node.js, no npm packages.",
+    "repo kazunull/JuiceBox | JuiceBox: homebrew music player app for PS5 and PS4. Native Juice WRLD fan project with live radio, lyrics and downloads. PS5 FW 14.42, PS4 FW 14.02 (background playback on PS4).",
+    "repo kornik26/Projekt-PP-ps5 | Projekt na PP Mateusz Harasimczuk temat 4",
+    "repo larsoss/ultimateiptv-ps5 | UltimateTV app for jailbroken Playstation",
+    "repo look198314/ps5torent-plus | ",
+    "repo mancy426-dotcom/ps5-restock-radar | Taiwan PS5 Stock Monitor with Discord Alerts",
+    "repo mateo-cogeanu/ProsperoCraft | Minecraft Java Edition homebrew for PS5. Java runtime port: https://github.com/mateo-cogeanu/ps5-java25-homebrew",
+    "repo owendswang/ps5-web-file-manager | A file manager for PS5 with a web UI.",
+    "repo roleplaypseternel-ps5/Gta | 🔥 ÉTERNEL ROLEPLAY PS5",
+    "repo sam-truscott/jellyfin2plex | Expose your existing Jellyfin server as a Plex Media Server compatible proxy for PS5 and official Plex clients",
+    "repo scarletnx/xspe | Universal meta-recompiler entirely in Common Lisp",
+    "repo ssfly33/openwrt-ps5blu | 在 OpenWrt 25.12 / 24.10 上运行 PS5 Blu-Point 的 LuCI 插件：按 IP/MAC 定向注入、自动 ELF 负载、待机监控与 pldmgr 更新检测。",
+    "repo theafien/dualsense-updater | Aplicativo android para atualização de firmware do dualsense do ps5",
+    "repo theghostonline1/Hitman-PS5 | HITMAN World of Assassination online on a jailbroken PS5, with the server running on the console. No PC needed.",
+    "repo tibelchior/Commandos-PS5 | PS5 port of Commandos: Behind Enemy Lines ",
+    "repo vicnobody/PS5AIStudio | Native macOS Apple Silicon PS5 Remote Play + AI Gameplay Studio (libchiaki 60 FPS + Gemini Action Macro + DualSense Training Mode + LeRobot ACT)"
+   ],
+   "lineas_quitadas": [
+    "repo CurtisB123/PS5-PayloadHub | Curated PS5 homebrew payload catalogue with automated release tracking and integrity checks.",
+    "repo DoctorXGR/ps3-store | ActionSTORE PS3: PS3 PSN store for PS5 (PPSA99424) — one card per game with all regional versions inside, downloads packages + RAP licences into PS5SX3, self-updates from GitHub releases",
+    "repo ErickWG/ps5-monitor | ",
+    "repo Gl0ttis/ps5-blu-point | PS5 DHCPv6 Pre-Authentication Remote Code Execution",
+    "repo LenonART/Todo-en-UNO | Todo en UNO by LenonART: Spotify y radio propia en la rueda de GTA VI (PS5) + ps5debug-NG, Frame Gen NEXT y Leonida en un solo ELF. Créditos a cada autor.",
+    "repo Maksio2019/ps5-spotify-card | Spotify in the PS5's own music card on jailbroken consoles, no PSN needed",
+    "repo MisterTemaki/snes9xPS5 | Port of Snes9x 1.63 for PS5",
+    "repo Movinggun/ps5-native-kfc-store | Open Source Native PS5 store replacement",
+    "repo PXVLOMUSIC/partylink-ps5 | PartyLink — Native PS5 homebrew app & background daemon for PSN Voice Parties, Friends, Messaging & HD Video Clips.",
+    "repo PandaWhoCodes/dualsense-widget | Native macOS desktop widget & menu bar app showing real PS5 DualSense battery via direct IOKit HID (fixes macOS stuck-at-25% bug)",
+    "repo Portablelle/OpenNOW-PS5 | Native GeForce NOW client for PS5 (temporary home while the OpenCloudGaming org is unavailable)",
+    "repo Press5elect/Crux2 | Port of PCSX2 for PS5",
+    "repo Ragowit/psn100 | PSN100 is a trophy tracking website with leaderboards, focusing on merging game stacks and removal of unobtainable trophies",
+    "repo RaminEisapoor/RayanAfzar-PS5-Payload-Manager | ",
+    "repo RogerioSobrinho/PS5_SSX3 | SSX 3 for PlayStation 5 homebrew. No game data included.",
+    "repo SpiderNic96/ps5-scene-wire | ",
+    "repo abhi245y/spotless | Your music. Your console. No PSN required. Independent Spotify integration research for PS5.",
+    "repo apazplayertv/apazplayer-ps5 | ApazPlayer pour PlayStation 5 — Lecteur multimédia natif 4K (OpenGL / DualSense)",
+    "repo arthur-moebios/ProsperoHub | Open-source, local-first PS5 homebrew management suite: saves, profiles, installed games, offline cheats and an informational catalog, served by a single payload ELF.",
+    "repo aryansx/bo2-ps5-patch | Black Ops 2 PS5 4K/60 1440/120 Patch",
+    "repo balliante/ps5-stock-checker | ",
+    "repo cloudx99/ps5-1422-hvdump | PS5 14.22 hypervisor full-region dumper payload (kernel R/W + DMAP)",
+    "repo darkxex/ps5-homebrew-catalog | https://discord.gg/Drx8tsqq3B - https://ProsperoStore.net",
+    "repo davilimaProgram/kstuff-p2k-updater | P2K update catalog for PS5 Payload Manager",
+    "repo hwkaghyseventh-blip/qout-don-7-library | Qout Don 7: A customizable catalog library interface for PS5 and PS4 homebrew, tools, and personal backups with multi-language support, search, category filters, and SHA-256 checks.",
+    "repo idbaliams/ps-app-ci-edition | PS App CI Edition — Native Flutter Android PlayStation Companion App for Côte d'Ivoire (PSN NPSSO sync, LAN PS5/PS4 discovery & wake, FCFA Store, Library & CI Parties).",
+    "repo iwayu24/ps5-musou-game | ",
+    "repo iwayu24/ps5-musou-game-8184 | ",
+    "repo iwayu24/ps5-musou-game-8212 | ",
+    "repo iwayu24/ps5-musou-game-8239 | "
+   ],
+   "menciones_13x_o_superior": [
+    "repo AGame43/ViceTuner-zh | PS5 GTA VI 帧率解锁/插帧/画质调优工具 ViceTuner v2.4.4 简体中文版（支持 4.03-14.42）",
+    "repo EchoStretch/BD-JB-Relapse | BD-JB Relapse for 13.42 and below by zecoxao, EchoStretch and Claude",
+    "repo G8Faelz/ProsperoDrop | ProsperoDrop PS5 v2.2.7 — TorBox CDN Speedtest, Per-Torrent Seeding, Community Hoster Health, 1x Direct PKG Streaming, 7 HD PS5 Themes & Native BitTorrent for PS5 FW 13.00–14.42 | Community: t.me/Pros",
+    "repo kazunull/JuiceBox | JuiceBox: homebrew music player app for PS5 and PS4. Native Juice WRLD fan project with live radio, lyrics and downloads. PS5 FW 14.42, PS4 FW 14.02 (background playback on PS4)."
+   ],
+   "candidatos_kernel_13x": [
+    "repo EchoStretch/BD-JB-Relapse | BD-JB Relapse for 13.42 and below by zecoxao, EchoStretch and Claude"
+   ],
+   "pista_firmware_kernel_mas_alto": {
+    "firmware": "4.51",
+    "linea": "repo EchoStretch/PS5-IPV6-Kernel-Exploit | An experimental webkit-based kernel exploit (Arb. R/W) for the PS5 on <= 4.51FW"
+   }
+  },
+  "wololo": {
+   "titulo": "Wololo - PS5 Jailbreak and Custom Firmware",
+   "ver_en": "https://wololo.net/ps5-jailbreak-and-custom-firmware/",
+   "ok": true,
+   "url_usada": "https://wololo.net/ps5-jailbreak-and-custom-firmware/",
+   "primera_vez": false,
+   "lineas": 326,
+   "cambio": false,
+   "lineas_nuevas": [],
+   "lineas_quitadas": [],
+   "menciones_13x_o_superior": [],
+   "candidatos_kernel_13x": [],
+   "pista_firmware_kernel_mas_alto": {
+    "firmware": "7.61",
+    "linea": "For PS5 Firmware up to 7.61 (23.01-07.61.00) , the (usermode only) bd-jb exploit works and allows some limited native execution. That exploit isn’t a Kernel exploit and doesn’t constitute a Jailbreak, but lets you run some native code on the PS5. Details here ."
+   }
+  }
+ }
+}
